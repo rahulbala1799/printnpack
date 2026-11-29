@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'hand-towels-ireland-zfold-optic-roll-buying-guide',
+    title:
+      'Hand Towels Ireland: Z-Fold vs Optic Roll Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain hand towels in Ireland — Selpak Z-fold 21.5×24 cm from €18.83 ex VAT, 25 cm and 19.5 cm optic rolls, 21 cm sensor towels, vs gloves and refuse sacks, with nationwide delivery from Ashbourne for cafés, restaurants and washrooms.',
+    date: '2026-11-29',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/107067.webp',
+    imageAlt:
+      'Hand towels Ireland — Selpak Z-fold white sheets wholesale for Dublin café washrooms',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'wedding-coasters-ireland-9x9-moq-buying-guide',
     title:
       'Wedding Coasters Ireland: Round 9×9 cm, 8 Ply & MOQ Buying Guide',
