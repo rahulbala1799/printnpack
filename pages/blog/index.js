@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'kraft-wedding-napkins-ireland-eco-sizes-buying-guide',
+    title:
+      'Kraft Wedding Napkins Ireland: Eco Unbleached Sizes & MOQ Buying Guide',
+    excerpt:
+      'How to buy brown kraft wedding napkins in Ireland — unbleached eco-friendly 20 × 20 cm and 10 × 20 cm, custom names date or monogram from 50, vs white airlaid, with nationwide delivery from Ashbourne for Irish couples and planners.',
+    date: '2026-11-30',
+    readTime: '8 min read',
+    image: '/images/wedding/wedding-napkin-20x20-kraft-ar-ireland.jpg',
+    imageAlt:
+      'Kraft wedding napkins Ireland — brown eco-friendly 20 × 20 cm monogram for Dublin receptions',
+    category: 'Wedding Guide',
+  },
+  {
     slug: 'hand-towels-ireland-zfold-optic-roll-buying-guide',
     title:
       'Hand Towels Ireland: Z-Fold vs Optic Roll Wholesale Buying Guide',
