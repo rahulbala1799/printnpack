@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'toilet-paper-ireland-sheet-jumbo-bulk-buying-guide',
+    title:
+      'Toilet Paper Ireland: Sheet Roll vs Jumbo vs Bulk Pack Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain toilet paper in Ireland — Satino Prestige 2-ply 180 and 3-ply 150 sheet rolls from €23.84 ex VAT, WEPA 100 m and Satino 320 m jumbo, WEPA bulk pack 30×300, twin jumbo dispensers, with nationwide delivery from Ashbourne for cafés, restaurants and washrooms.',
+    date: '2026-12-01',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/130013.webp',
+    imageAlt:
+      'Toilet paper Ireland — Satino Prestige 2-ply 180 sheet rolls wholesale for Dublin café washrooms',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'kraft-wedding-napkins-ireland-eco-sizes-buying-guide',
     title:
       'Kraft Wedding Napkins Ireland: Eco Unbleached Sizes & MOQ Buying Guide',
