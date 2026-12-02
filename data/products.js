@@ -8,6 +8,8 @@ import { exhibitionCatalogProduct } from './exhibition-stands';
 import { VINYL_LETTER_GALLERY, VINYL_LETTER_IMAGE, vinylLetterFromPrice } from './vinyl-cut-letters';
 import { ribbonFromPrice, RIBBON_GALLERY } from './ribbons';
 import { ropeBagFromPrice, ROPE_BAG_GALLERY } from './luxury-rope-handle-bags';
+import { BALLOON_PATH } from './printed-balloons';
+import { BEER_MAT_BOARD, BEER_MAT_PATH, BEER_MAT_QTY, formatBeerQty } from './beer-mats';
 
 const products = [
   {
@@ -3285,6 +3287,53 @@ const products = [
     price: 'From €35',
     moq: 100,
     leadTime: '2 days Dublin, 4–6 days rest of Ireland',
+  },
+  {
+    id: 'beer-mats-ireland',
+    name: 'Printed Beer Mats',
+    category: 'Coasters',
+    url: BEER_MAT_PATH,
+    searchAliases: ['beer mats', 'bar mats', 'pub mats', 'printed beer mats', 'custom beer mats', 'logo beer mats'],
+    description: `Custom printed beer mats on ${BEER_MAT_BOARD}. Square, round, oval, heart, bottle cap or a custom shape. Full colour, one side or both, from ${formatBeerQty(BEER_MAT_QTY[0])}. No price on the page.`,
+    features: [
+      BEER_MAT_BOARD,
+      'Square, round, oval, heart, bottle cap or custom',
+      'Full colour, one side or both',
+      'Gold or silver foil on shrink-wrapped mats',
+      `From ${formatBeerQty(BEER_MAT_QTY[0])}`,
+    ],
+    specifications: [
+      { name: 'Board', value: BEER_MAT_BOARD },
+      { name: 'Print', value: 'Full colour, one side or both. 3 mm bleed' },
+      { name: 'Foil', value: 'Gold or silver on the front, shrink-wrapped mats only' },
+      { name: 'Quantities', value: BEER_MAT_QTY.map(formatBeerQty).join(', ') },
+    ],
+    price: 'Quote on request',
+    moq: BEER_MAT_QTY[0],
+    leadTime: 'Confirmed with the quote',
+  },
+  {
+    id: 'printed-balloons-ireland',
+    name: 'Printed Balloons',
+    category: 'Balloons',
+    url: BALLOON_PATH,
+    searchAliases: ['balloons', 'printed balloons', 'logo balloons', 'latex balloons', 'heart balloons', 'promotional balloons'],
+    description: 'Custom printed latex balloons. 33 cm, 60 cm and 90 cm rounds, plus a 44 cm heart, on 1 mm biodegradable latex. Screen printed in one colour, one side or both. No price on the page.',
+    features: [
+      '1 mm biodegradable latex',
+      '33 cm, 60 cm, 90 cm, and a 44 cm heart',
+      'One colour, one side or both',
+      'Ribbons, sticks, pumps and balloon trees',
+      '33 cm from 25. Heart, 60 cm and 90 cm from 5',
+    ],
+    specifications: [
+      { name: 'Material', value: '1 mm biodegradable latex' },
+      { name: 'Print', value: 'Screen printed in one colour' },
+      { name: 'Sizes', value: '33 cm round, heart 44 cm, 60 cm round, 90 cm round' },
+      { name: 'Minimum', value: '25 for 33 cm. 5 for the heart, 60 cm and 90 cm' },
+    ],
+    price: 'Quote on request',
+    leadTime: 'Confirmed with the quote',
   },
   {
     id: 'printed-coasters-ireland',

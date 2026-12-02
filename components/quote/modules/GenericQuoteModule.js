@@ -1,6 +1,14 @@
 import React, { useState } from 'react';
 import { isUkNapkinPath, napkinQuoteMarketOptions } from '../../../data/napkin-uk';
-import { buildCatalogQuoteLine, getModuleFields, quoteOptionError } from '../../../data/quote-modules';
+import {
+  buildCatalogQuoteLine,
+  fieldOptions,
+  getModuleFields,
+  normalizeQuoteValues,
+  quoteFieldMin,
+  quoteOptionError,
+  showsCustomDimensions,
+} from '../../../data/quote-modules';
 import { cn } from '../../../lib/cn';
 import QuantityField from '../QuantityField';
 import QuoteOptionField, { quoteControlClass } from '../QuoteOptionField';
@@ -14,26 +22,25 @@ export default function GenericQuoteModule({ catalogItem, existing, onSave }) {
   const [values, setValues] = useState(() => {
     const next = { ...initial };
     fields.forEach((field) => {
-      if (field.type === 'chips' && next[field.key] == null) next[field.key] = field.options[0];
-      if (field.type === 'qty' && next.qty == null) next.qty = field.min || 1;
+      if (field.type === 'qty' && next.qty == null) next.qty = quoteFieldMin(field, next);
       if (field.type === 'dimensions') {
         if (next.width == null) next.width = '';
         if (next.length == null) next.length = '';
       }
       if ((field.type === 'text' || field.type === 'textarea') && next[field.key] == null) next[field.key] = '';
     });
-    return next;
+    return normalizeQuoteValues(fields, next);
   });
 
   const setField = (key, value) => {
     setError('');
     setValues((prev) => {
       const next = { ...prev, [key]: value };
-      if (key === 'sizePreset' && value !== 'Custom') {
+      if ((key === 'sizePreset' || key === 'size') && !/custom/i.test(String(value))) {
         next.width = '';
         next.length = '';
       }
-      return next;
+      return normalizeQuoteValues(fields, next);
     });
   };
 
@@ -54,24 +61,64 @@ export default function GenericQuoteModule({ catalogItem, existing, onSave }) {
   return (
     <div className="space-y-6">
       {fields.map((field) => {
-        if (field.type === 'chips') {
+        if (field.type === 'chips' || field.type === 'select') {
+          const options = fieldOptions(field, values);
+          if (field.hideWhenSingle && options.length < 2) return null;
+
+          if (field.type === 'select') {
+            const groups = [];
+            options.forEach((option) => {
+              const name = option.group || '';
+              let group = groups.find((item) => item.name === name);
+              if (!group) {
+                group = { name, options: [] };
+                groups.push(group);
+              }
+              group.options.push(option);
+            });
+            return (
+              <QuoteOptionField key={field.key} label={field.label}>
+                {field.hint && <p className="mb-2 max-w-sm text-xs text-stone-500">{field.hint}</p>}
+                <select
+                  value={values[field.key] || ''}
+                  onChange={(event) => setField(field.key, event.target.value)}
+                  className={cn(quoteControlClass, 'w-full max-w-sm')}
+                >
+                  {groups.map((group) => (
+                    group.name ? (
+                      <optgroup key={group.name} label={group.name}>
+                        {group.options.map((option) => (
+                          <option key={option.value} value={option.value}>{option.label}</option>
+                        ))}
+                      </optgroup>
+                    ) : (
+                      group.options.map((option) => (
+                        <option key={option.value} value={option.value}>{option.label}</option>
+                      ))
+                    )
+                  ))}
+                </select>
+              </QuoteOptionField>
+            );
+          }
+
           return (
             <QuoteOptionField key={field.key} label={field.label}>
               {field.hint && <p className="mb-2 max-w-sm text-xs text-stone-500">{field.hint}</p>}
               <div className="flex flex-wrap justify-center gap-1.5">
-                {field.options.map((option) => (
+                {options.map((option) => (
                   <button
-                    key={option}
+                    key={option.value}
                     type="button"
-                    onClick={() => setField(field.key, option)}
+                    onClick={() => setField(field.key, option.value)}
                     className={cn(
                       'h-8 rounded-md border px-2.5 text-xs font-medium',
-                      values[field.key] === option
+                      values[field.key] === option.value
                         ? 'border-stone-900 bg-stone-900 text-white'
                         : 'border-stone-200 bg-white text-stone-700 hover:border-stone-400'
                     )}
                   >
-                    {option}
+                    {option.label}
                   </button>
                 ))}
               </div>
@@ -90,13 +137,14 @@ export default function GenericQuoteModule({ catalogItem, existing, onSave }) {
         if (field.type === 'qty') {
           return (
             <QuoteOptionField key={field.key} label={field.label}>
-              <QuantityField value={values.qty} min={field.min || 1} onCommit={(qty) => setField('qty', qty)} />
+              {field.hint && <p className="mb-2 max-w-sm text-xs text-stone-500">{field.hint}</p>}
+              <QuantityField value={values.qty} min={quoteFieldMin(field, values)} onCommit={(qty) => setField('qty', qty)} />
             </QuoteOptionField>
           );
         }
 
         if (field.type === 'dimensions') {
-          if (field.whenCustom && values.sizePreset !== 'Custom' && values.shape !== 'Custom') {
+          if (!showsCustomDimensions(field, values)) {
             return null;
           }
           const unit = field.unit || 'mm';

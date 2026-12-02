@@ -47,6 +47,8 @@ import {
   SHOP_SIGN_SIDES,
   SHOP_SIGN_TYPES,
 } from './shop-signs';
+import { BALLOON_FIELDS, BALLOON_ID, BALLOON_PATH, buildBalloonQuoteLine } from './printed-balloons';
+import { BEER_MAT_FIELDS, BEER_MAT_ID, BEER_MAT_PATH, buildBeerMatQuoteLine } from './beer-mats';
 
 function productMedia(id, href, fallbackImage) {
   const match = products.find((item) => item.id === id || item.url === href);
@@ -151,6 +153,8 @@ export const QUOTE_CATALOG = [
   withMedia({ id: 'premium-leaflets-ireland', name: 'Premium Leaflets', href: '/premium-leaflets-ireland', moduleId: 'leaflets', configurable: false, group: 'Print' }),
   withMedia({ id: 'business-cards-ireland', name: 'Business Cards', href: '/business-cards-ireland', moduleId: 'business-cards', configurable: false, group: 'Print', price: 'From €35' }),
   withMedia({ id: 'printed-coasters-ireland', name: 'Printed Coasters', href: '/printed-coasters-ireland', moduleId: 'printed-coasters', configurable: false, group: 'Print' }),
+  withMedia({ id: BEER_MAT_ID, name: 'Printed Beer Mats', href: BEER_MAT_PATH, moduleId: 'beer-mats', configurable: true, group: 'Print' }),
+  withMedia({ id: BALLOON_ID, name: 'Printed Balloons', href: BALLOON_PATH, moduleId: 'printed-balloons', configurable: true, group: 'Print' }),
   ...WEDDING_PRODUCTS.map((product) =>
     withMedia({
       id: product.id,
@@ -397,6 +401,8 @@ export const GENERIC_MODULE_FIELDS = {
     { key: 'colour', label: 'Colour', type: 'chips', options: ['Full colour'] },
     { key: 'qty', label: 'Quantity', type: 'qty', min: PRINTED_COASTER_MIN },
   ],
+  'beer-mats': BEER_MAT_FIELDS,
+  'printed-balloons': BALLOON_FIELDS,
   'business-cards': [
     { key: 'spec', label: 'Size & stock', type: 'note', text: `${BUSINESS_CARD_SIZE} · ${BUSINESS_CARD_GSM}` },
     { key: 'quantity', label: 'Quantity', type: 'chips', options: BUSINESS_CARD_QUANTITY_OPTIONS },
@@ -418,21 +424,64 @@ export function getModuleFields(moduleId) {
   ];
 }
 
+export function showsCustomDimensions(field, values = {}) {
+  if (!field?.whenCustom) return true;
+  const preset = `${values.sizePreset || ''} ${values.size || ''} ${values.shape || ''}`;
+  return /custom/i.test(preset);
+}
+
+export function fieldOptions(field, values = {}) {
+  const raw = typeof field.options === 'function' ? field.options(values) : (field.options || []);
+  return raw.map((option) => (
+    typeof option === 'string'
+      ? { value: option, label: option, group: '' }
+      : { value: option.value || option.label, label: option.label, group: option.group || '' }
+  ));
+}
+
+export function quoteFieldMin(field, values = {}) {
+  const min = typeof field.min === 'function' ? field.min(values) : field.min;
+  return min || 1;
+}
+
+export function normalizeQuoteValues(fields, values) {
+  const next = { ...values };
+  fields.forEach((field) => {
+    if (field.type === 'chips' || field.type === 'select') {
+      const options = fieldOptions(field, next);
+      if (!options.length) return;
+      const match = options.find((option) => option.value === next[field.key] || String(option.value) === String(next[field.key]));
+      next[field.key] = match ? match.value : options[0].value;
+    }
+    if (field.type === 'qty') {
+      const min = quoteFieldMin(field, next);
+      const current = Number(next.qty);
+      if (!Number.isFinite(current) || current < min) next.qty = min;
+    }
+  });
+  return next;
+}
+
 export function quoteOptionError(fields, values) {
   for (const field of fields) {
     if (field.type !== 'dimensions') continue;
-    const showing = !field.whenCustom || values.sizePreset === 'Custom' || values.shape === 'Custom';
-    if (!showing) continue;
+    if (!showsCustomDimensions(field, values)) continue;
     const width = Number(values.width);
     const length = Number(values.length);
     const unit = field.unit || 'mm';
     const cross = (field.crossLabel || 'length').toLowerCase();
     if (!(width > 0) || !(length > 0)) return `Enter both width and ${cross}.`;
+    if (field.widthMin != null && width < field.widthMin) {
+      return `Width needs to be at least ${field.widthMin} ${unit}.`;
+    }
+    if (field.lengthMin != null && length < field.lengthMin) {
+      return `${field.crossLabel || 'Length'} needs to be at least ${field.lengthMin} ${unit}.`;
+    }
     if (field.widthMax != null && width > field.widthMax) {
       return `Width can be up to ${field.widthMax} ${unit}.`;
     }
     if (field.lengthMax != null && length > field.lengthMax) {
-      return `Length can be up to ${field.lengthMax} ${unit}.`;
+      return `${field.crossLabel || 'Length'} can be up to ${field.lengthMax} ${unit}.`;
     }
     if (field.sheet) {
       const sheetError = weddingBoardSizeError(width, length);
@@ -443,9 +492,9 @@ export function quoteOptionError(fields, values) {
 }
 
 function fieldSummary(field, options) {
-  if (field.type === 'qty') return null;
+  if (field.type === 'qty' || field.summary === false) return null;
   if (field.type === 'dimensions') {
-    if (field.whenCustom && options.sizePreset !== 'Custom' && options.shape !== 'Custom') return null;
+    if (!showsCustomDimensions(field, options)) return null;
     const width = String(options.width || '').trim();
     const length = String(options.length || '').trim();
     if (!width && !length) return null;
@@ -575,6 +624,13 @@ export function buildCatalogQuoteLine(catalogItem, options = {}) {
     };
   }
 
+  if (catalogItem.moduleId === 'printed-balloons') {
+    return buildBalloonQuoteLine(catalogItem, options);
+  }
+  if (catalogItem.moduleId === 'beer-mats') {
+    return buildBeerMatQuoteLine(catalogItem, options);
+  }
+
   const fields = getModuleFields(catalogItem.moduleId);
   const qtyField = fields.find((field) => field.type === 'qty');
   const minimum = qtyField?.min || 1;
@@ -676,6 +732,24 @@ export function repriceClothingLine(line, qty) {
 }
 
 export function repriceQuoteLine(line, qty) {
+  if (line.moduleId === 'printed-balloons') {
+    return {
+      ...buildBalloonQuoteLine(
+        { href: line.href, image: line.image, images: line.images },
+        { ...(line.options || {}), qty }
+      ),
+      id: line.id,
+    };
+  }
+  if (line.moduleId === 'beer-mats') {
+    return {
+      ...buildBeerMatQuoteLine(
+        { href: line.href, image: line.image, images: line.images },
+        { ...(line.options || {}), qty }
+      ),
+      id: line.id,
+    };
+  }
   if (line.moduleId === 'clothing') {
     return { ...repriceClothingLine(line, qty), id: line.id };
   }

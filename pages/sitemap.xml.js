@@ -191,6 +191,8 @@ const staticPages = [
   { path: '/premium-leaflets-ireland', priority: '0.91', changefreq: 'weekly' },
   { path: '/business-cards-ireland', priority: '0.91', changefreq: 'weekly' },
   { path: '/printed-coasters-ireland', priority: '0.85', changefreq: 'weekly' },
+  { path: '/beer-mats-ireland', priority: '0.85', changefreq: 'weekly' },
+  { path: '/printed-balloons-ireland', priority: '0.85', changefreq: 'weekly' },
   { path: '/ncr-pads-ireland', priority: '0.9', changefreq: 'weekly' },
   { path: '/greaseproof-sheets-ireland', priority: '0.91', changefreq: 'weekly' },
   { path: '/stage-backdrop-banners-ireland', priority: '0.91', changefreq: 'weekly' },

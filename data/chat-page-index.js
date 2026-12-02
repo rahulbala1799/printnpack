@@ -128,6 +128,8 @@ export const PUBLIC_PAGE_PATHS = [
   "/premium-leaflets-ireland",
   "/business-cards-ireland",
   "/printed-coasters-ireland",
+  "/beer-mats-ireland",
+  "/printed-balloons-ireland",
   "/ncr-pads-ireland",
   "/greaseproof-sheets-ireland",
   "/stage-backdrop-banners-ireland",

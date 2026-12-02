@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import Link from 'next/link';
 import { buildCatalogQuoteLine, getQuoteCatalogItem } from '../../data/quote-modules';
 import {
   COASTER_BOARD,
@@ -69,10 +70,10 @@ export default function PrintedCoasterConfigurator() {
       </div>
 
       <div>
-        <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-blue-600">Beer mats</p>
+        <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-blue-600">Drink coasters</p>
         <h1 className="mb-3 text-2xl font-bold text-slate-900 sm:text-3xl">Printed coasters</h1>
         <p className="mb-6 leading-relaxed text-slate-600">
-          Round, 9 × 9 cm, on {COASTER_BOARD} board, printed in full colour. Choose one side or both, and a quantity from {PRINTED_COASTER_MIN}.
+          Round, 9 × 9 cm, on {COASTER_BOARD} board, printed in full colour. Choose one side or both, and a quantity from {PRINTED_COASTER_MIN}. Thicker 1.4 mm bar mats, in more shapes, are on <Link href="/beer-mats-ireland" className="text-blue-600 hover:underline">printed beer mats</Link>.
         </p>
 
         <fieldset className="mb-6">

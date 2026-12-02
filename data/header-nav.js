@@ -258,13 +258,24 @@ export const HEADER_CATEGORIES = [
     ],
   },
   {
+    id: 'balloons',
+    name: 'Balloons',
+    href: '/printed-balloons-ireland',
+    summary: 'Printed latex balloons. One colour logo, no price on the page.',
+    match: ['/printed-balloons'],
+    products: [
+      { name: 'Printed balloons', href: '/printed-balloons-ireland' },
+    ],
+  },
+  {
     id: 'coasters',
     name: 'Coasters',
     href: '/printed-coasters-ireland',
-    summary: 'Printed drink coasters',
-    match: ['/printed-coasters', '/wedding-coasters'],
+    summary: 'Printed drink coasters and 1.4 mm beer mats',
+    match: ['/printed-coasters', '/wedding-coasters', '/beer-mats'],
     products: [
       { name: 'Printed coasters', href: '/printed-coasters-ireland' },
+      { name: 'Printed beer mats', href: '/beer-mats-ireland' },
       { name: 'Wedding coasters', href: '/wedding-coasters-ireland' },
     ],
   },
