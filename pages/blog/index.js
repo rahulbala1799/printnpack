@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'printed-bagasse-burger-boxes-ireland-sizes-moq-buying-guide',
+    title:
+      'Printed Bagasse Burger Boxes Ireland: Sizes, CMYK Logo & MOQ Buying Guide',
+    excerpt:
+      'How to buy printed bagasse burger and meal boxes in Ireland — eight compostable sizes, CMYK logo from 100, 6″ ladder from €0.80 to €0.30 ex VAT, vs plain wholesale, with nationwide delivery from Ashbourne for takeaways and burger kitchens.',
+    date: '2026-12-02',
+    readTime: '8 min read',
+    image: '/images/products/bagasse-burger-box/ember-burger.jpg',
+    imageAlt:
+      'Printed bagasse burger boxes Ireland — Ember Burger logo on compostable 6 inch clamshell for Dublin takeaways',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'toilet-paper-ireland-sheet-jumbo-bulk-buying-guide',
     title:
       'Toilet Paper Ireland: Sheet Roll vs Jumbo vs Bulk Pack Wholesale Buying Guide',

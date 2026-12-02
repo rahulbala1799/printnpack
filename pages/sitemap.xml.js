@@ -198,6 +198,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/printed-bagasse-burger-boxes-ireland-sizes-moq-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/toilet-paper-ireland-sheet-jumbo-bulk-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/kraft-wedding-napkins-ireland-eco-sizes-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/hand-towels-ireland-zfold-optic-roll-buying-guide', priority: '0.88', changefreq: 'monthly' },
