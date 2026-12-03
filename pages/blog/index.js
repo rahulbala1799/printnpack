@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'envirolite-cleaning-cloths-ireland-colours-buying-guide',
+    title:
+      'Envirolite Cleaning Cloths Ireland: Blue, Red, Yellow & Green Colour Buying Guide',
+    excerpt:
+      'How to buy plain Envirolite cleaning cloths in Ireland — blue, red, yellow and green colour-coded 10×50 cases from €44.05 ex VAT, Plus and Envirowipe Plus tiers, with nationwide delivery from Ashbourne for cafés, restaurants and kitchens.',
+    date: '2026-12-03',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/12206.webp',
+    imageAlt:
+      'Envirolite cleaning cloths Ireland — colour-coded blue red yellow green wholesale for Dublin kitchens',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'printed-bagasse-burger-boxes-ireland-sizes-moq-buying-guide',
     title:
       'Printed Bagasse Burger Boxes Ireland: Sizes, CMYK Logo & MOQ Buying Guide',
