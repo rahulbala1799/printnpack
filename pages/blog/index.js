@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'cocktail-napkins-ireland-10x10-moq-buying-guide',
+    title:
+      'Cocktail Napkins Ireland: 10×10 White Paper, MOQ 50 & Artwork Buying Guide',
+    excerpt:
+      'How to buy printed cocktail napkins in Ireland — white paper 10 × 10 cm closed and 20 × 40 cm open, custom logo from 50, vs linen-feel airlaid, with nationwide delivery from Ashbourne for bars, restaurants and weddings.',
+    date: '2026-12-04',
+    readTime: '8 min read',
+    image: '/images/napkins/cocktail-napkin-salty-cod-ireland.jpg',
+    imageAlt:
+      'Cocktail napkins Ireland — white 10 × 10 cm printed napkin with logo for Dublin bars',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'envirolite-cleaning-cloths-ireland-colours-buying-guide',
     title:
       'Envirolite Cleaning Cloths Ireland: Blue, Red, Yellow & Green Colour Buying Guide',
