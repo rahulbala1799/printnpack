@@ -25,6 +25,8 @@ const localPages = [
 ];
 
 const guides = [
+  { href: '/blog/same-day-napkin-printing-ireland', title: 'Same-Day Napkin Printing Ireland', desc: 'Custom napkins printed and delivered in Ireland within a day when you need them quickly.' },
+  { href: '/blog/custom-napkin-printing-ireland-pages', title: 'Every Printed Napkin Page', desc: 'Cocktail, wedding, kraft, pocket and linen-feel, each with a quote builder.' },
   { href: '/blog/custom-printed-napkins', title: 'Custom Printed Napkins', desc: '10 × 10 cm cocktail, white wedding napkins and brown kraft, from 50.' },
   { href: '/napkin-faq-ireland', title: 'Napkin FAQ', desc: '25+ instant answers on pricing, sizes, materials & delivery.' },
   { href: '/blog/custom-napkins-uk-ireland-europe', title: 'Custom Napkins UK, Ireland & Europe', desc: 'Printed napkins for restaurants, weddings and hotels — Ireland, UK and EU delivery.' },

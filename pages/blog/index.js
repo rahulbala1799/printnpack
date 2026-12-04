@@ -6,6 +6,28 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'same-day-napkin-printing-ireland',
+    title: 'Same-Day Napkin Printing Ireland: Custom Napkins Delivered Within a Day',
+    excerpt:
+      'Print n Pack can print custom napkins and deliver them in Ireland within a day when you need them quickly. Cocktail, wedding, kraft and pocket napkins, printed in Ashbourne.',
+    date: '2026-12-04',
+    readTime: '8 min read',
+    image: '/images/napkins/cocktail-napkin-salty-cod-ireland.jpg',
+    imageAlt: 'Same-day napkin printing Ireland — printed cocktail napkin for a Dublin restaurant',
+    category: 'Hospitality Guide',
+  },
+  {
+    slug: 'custom-napkin-printing-ireland-pages',
+    title: 'Custom Napkin Printing Ireland: Every Printed Page and Quote Builder',
+    excerpt:
+      'Every printed napkin page at Print n Pack — cocktail, wedding, kraft, pocket, Christmas and linen-feel — with a direct link to the quote builder. Ireland delivery within a day when required.',
+    date: '2026-12-04',
+    readTime: '9 min read',
+    image: '/images/wedding/wedding-napkins-20x20-airlaid-bar-ireland.jpg',
+    imageAlt: 'Custom napkin printing Ireland — white airlaid napkin with a printed monogram',
+    category: 'Hospitality Guide',
+  },
+  {
     slug: 'cocktail-napkins-ireland-10x10-moq-buying-guide',
     title:
       'Cocktail Napkins Ireland: 10×10 White Paper, MOQ 50 & Artwork Buying Guide',
