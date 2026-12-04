@@ -141,7 +141,7 @@ const ProductDetail = ({ product, relatedProducts }) => {
             <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
               <h2 className="text-2xl font-bold text-gray-900 mb-4">Custom printed napkins for restaurants and caterers</h2>
               <p className="text-gray-600 leading-relaxed mb-8">
-                Custom printed napkins for restaurants, cafés and caterers. We print them in Ashbourne, Co. Meath, Ireland, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, then full colour or 1 colour. The minimum is 25 napkins. The napkins are linen-feel airlaid, printed with your logo. Delivery is confirmed on the quote. Usual print time is 3 to 5 working days after the artwork proof is approved.
+                Custom printed napkins for restaurants, cafés and caterers. We print them in Ashbourne, Co. Meath, Ireland, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, then full colour or 1 colour. The minimum is 25 napkins. The napkins are linen-feel airlaid, printed with your logo. Delivery is confirmed on the quote. Usual print time is 3 to 5 working days after the artwork proof is approved. When napkins are needed quickly in Ireland, Print n Pack can print and deliver them within a day.
               </p>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Prices, ex VAT</h3>
               <div className="mb-8 overflow-x-auto rounded-xl border border-gray-200 bg-white">

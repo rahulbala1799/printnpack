@@ -56,8 +56,8 @@ export const NAPKIN_FAQS = [
     category: 'turnaround',
     q: 'How long does napkin printing take in Ireland?',
     subtitle: 'Standard production and express options',
-    a: 'Standard printed napkin production is 5–7 business days after artwork approval. Premium linen-feel napkins typically take 7–10 business days. Rush turnaround may be available for urgent event orders — call with your deadline and we will confirm availability.',
-    link: { href: '/napkin-printing-ashbourne', label: 'Napkin printing Ashbourne' },
+    a: 'Yes. When napkins are needed quickly in Ireland, Print n Pack can print and deliver them within a day. Call +353 89 415 7369 with the quantity, the artwork and the deadline. Usual linen-feel production is 3 to 5 working days after the proof is approved. Collection from Ashbourne, Co. Meath is the fastest. UK and EU postage is quoted separately.',
+    link: { href: '/blog/same-day-napkin-printing-ireland', label: 'Same-day napkin printing Ireland' },
   },
   {
     id: 'weekly-delivery',

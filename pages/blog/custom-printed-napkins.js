@@ -52,6 +52,10 @@ const faqs = [
     a: 'Yes. Kraft wedding napkins are unbleached brown paper, printed with names, a date or a monogram, in 20 × 20 cm and 10 × 20 cm, from 50.',
   },
   {
+    q: 'Can you deliver printed napkins in Ireland within a day?',
+    a: 'Yes. Usual print time is 3 to 5 working days after the proof is approved. When napkins are needed quickly in Ireland, Print n Pack can print and deliver them within a day. Call +353 89 415 7369 with the quantity, the artwork and the deadline.',
+  },
+  {
     q: 'Do you post printed napkins to the UK and Europe?',
     a: 'Yes. Napkins are printed in Ashbourne, Co. Meath. Delivery covers Ireland, England, Scotland, Wales, Northern Ireland and the EU. Delivery to Great Britain starts at €21. Northern Ireland is priced like Ireland, from €9. Goods sent to Great Britain pass through UK customs, and the quote shows the postage before you confirm.',
   },
@@ -356,7 +360,11 @@ export default function CustomPrintedNapkins() {
         </h2>
         <p className="text-slate-600 leading-relaxed mb-4">
           The napkins are printed in Ashbourne, Co. Meath. Collect them locally, or we deliver across
-          Ireland and post to England, Scotland, Wales, Northern Ireland and the EU. Delivery to Great
+          Ireland and post to England, Scotland, Wales, Northern Ireland and the EU. When they are
+          needed quickly in Ireland, Print n Pack can print and deliver them within a day — see{' '}
+          <Link href="/blog/same-day-napkin-printing-ireland" className="text-amber-700 hover:underline font-medium">same-day napkin printing</Link>.
+          Every printed page and quote builder is listed in the{' '}
+          <Link href="/blog/custom-napkin-printing-ireland-pages" className="text-amber-700 hover:underline font-medium">custom napkin printing guide</Link>.{' '} Delivery to Great
           Britain starts at €21. Northern Ireland is priced like Ireland, from €9. Goods sent from
           Ireland to Great Britain pass through UK customs. The quote shows the postage before you confirm.
         </p>

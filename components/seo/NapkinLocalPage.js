@@ -20,7 +20,7 @@ export default function NapkinLocalPage({ config }) {
     },
     {
       q: 'How long does napkin printing take?',
-      a: 'Standard printed napkins take 5–7 business days after artwork approval. Premium linen-feel napkins typically take 7–10 business days. Rush orders may be available — call with your deadline.',
+      a: 'Usual print time is 3 to 5 working days after the proof is approved. When napkins are needed quickly in Ireland, Print n Pack can print and deliver them within a day. Call +353 89 415 7369 with the quantity, the artwork and the deadline.',
     },
     {
       q: 'Can I collect my napkins locally?',

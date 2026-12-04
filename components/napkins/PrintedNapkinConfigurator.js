@@ -19,7 +19,7 @@ export default function PrintedNapkinConfigurator({
   productId = 'premium-linen-feel-napkins',
   eyebrow = 'Napkin printing',
   heading = 'Custom printed napkins',
-  lead = 'Custom printed napkins with your logo. We print them in Ireland and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25 napkins, full colour or 1 colour. The napkins are linen-feel airlaid. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size. Usual print time is 3 to 5 working days after the artwork proof is approved.',
+  lead = 'Custom printed napkins with your logo. We print them in Ireland and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25 napkins, full colour or 1 colour. The napkins are linen-feel airlaid. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size. Usual print time is 3 to 5 working days after the artwork proof is approved. When napkins are needed quickly in Ireland, we can print and deliver them within a day.',
   images = PRINTED_NAPKIN_IMAGES,
   imageIndex: imageIndexProp,
   onImageIndexChange,
