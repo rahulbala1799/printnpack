@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/salad-octoboxes-clear-bowls-ireland-sizes-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/cocktail-napkins-ireland-10x10-moq-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/envirolite-cleaning-cloths-ireland-colours-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/printed-bagasse-burger-boxes-ireland-sizes-moq-buying-guide', priority: '0.88', changefreq: 'monthly' },
