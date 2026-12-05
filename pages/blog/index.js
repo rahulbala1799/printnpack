@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'salad-octoboxes-clear-bowls-ireland-sizes-buying-guide',
+    title:
+      'Salad Octoboxes & Clear Bowls Ireland: 375–1000cc Sizes Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain salad octoboxes and clear rPET salad bowls in Ireland — 375cc, 500cc and 1000cc octoboxes from €27.64 ex VAT, 1000cc clear bowls, vs hinged salad tubs, with nationwide delivery from Ashbourne for delis, cafés and salad bars.',
+    date: '2026-12-05',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/109482.webp',
+    imageAlt:
+      'Salad octoboxes Ireland — clear 375cc rPET octobox wholesale for Dublin delis',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'cocktail-napkins-ireland-10x10-moq-buying-guide',
     title:
       'Cocktail Napkins Ireland: 10×10 White Paper, MOQ 50 & Artwork Buying Guide',
