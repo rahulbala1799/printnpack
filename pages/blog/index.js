@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'custom-posters-ireland-sizes-gsm-laminate-buying-guide',
+    title:
+      'Custom Posters Ireland: A Sizes vs cm, 170gsm vs 200gsm & Laminate Buying Guide',
+    excerpt:
+      'How to buy custom posters in Ireland — A4–A0 and cm sizes, 170gsm vs 200gsm satin, matt or gloss laminate, vs Foamex boards, from €8 with no minimum and nationwide delivery from Ashbourne for retail, cafés and events.',
+    date: '2026-12-06',
+    readTime: '8 min read',
+    image: '/ifa/product/Poster/single_poster.jpg',
+    imageAlt:
+      'Custom posters Ireland — A1 poster print for Dublin retail windows',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'salad-octoboxes-clear-bowls-ireland-sizes-buying-guide',
     title:
       'Salad Octoboxes & Clear Bowls Ireland: 375–1000cc Sizes Wholesale Buying Guide',
