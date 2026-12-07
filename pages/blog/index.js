@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'disposable-aprons-hairnets-ireland-blue-white-buying-guide',
+    title:
+      'Disposable Aprons & Hairnets Ireland: Blue Roll vs White Spiritpak Buying Guide',
+    excerpt:
+      'How to buy plain disposable aprons and blue hairnets in Ireland — blue aprons on roll from €44.56 ex VAT, Spiritpak white aprons from €32.65, blue hairnets 9×48 from €66.67, with nationwide delivery from Ashbourne for cafés, restaurants and catering kitchens.',
+    date: '2026-12-07',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/2000642H.webp',
+    imageAlt:
+      'Disposable aprons Ireland — blue aprons on roll wholesale for Dublin kitchens',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'custom-posters-ireland-sizes-gsm-laminate-buying-guide',
     title:
       'Custom Posters Ireland: A Sizes vs cm, 170gsm vs 200gsm & Laminate Buying Guide',
