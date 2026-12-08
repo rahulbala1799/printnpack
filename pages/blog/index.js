@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'shop-signs-ireland-fascia-lightbox-aboard-buying-guide',
+    title:
+      'Shop Signs Ireland: Fascia vs Projecting vs Lightbox & A-Board Buying Guide',
+    excerpt:
+      'How to buy shop signs in Ireland — fascia boards, projecting signs, lightboxes, 3D letters, dibond panels and A-boards, Foamex vs dibond vs acrylic, vs vinyl cut letters, sized to your frontage with a quote from Ashbourne for Dublin, Cork and Galway shopfronts.',
+    date: '2026-12-08',
+    readTime: '8 min read',
+    image: '/ifa/product/foamex/sign-boards-1000x1000.webp',
+    imageAlt:
+      'Shop signs Ireland — rigid printed fascia signboard for Dublin high streets',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'disposable-aprons-hairnets-ireland-blue-white-buying-guide',
     title:
       'Disposable Aprons & Hairnets Ireland: Blue Roll vs White Spiritpak Buying Guide',
