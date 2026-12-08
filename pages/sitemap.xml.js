@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/shop-signs-ireland-fascia-lightbox-aboard-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/disposable-aprons-hairnets-ireland-blue-white-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/custom-posters-ireland-sizes-gsm-laminate-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/salad-octoboxes-clear-bowls-ireland-sizes-buying-guide', priority: '0.88', changefreq: 'monthly' },
