@@ -4,7 +4,7 @@ import { QUOTE_CATALOG, getQuoteCategories } from '../../data/quote-modules';
 import { useQuoteCart } from '../../lib/quote-cart-context';
 import { isWeddingRef, trackFunnel, trackWedding } from '../../lib/track-funnel';
 import { UK_DELIVERY_EMAIL_BLOCK, isUkNapkinPath } from '../../data/napkin-uk';
-import { SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_WHATSAPP_URL } from '../../lib/site';
+import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_PHONE_TEL } from '../../lib/site';
 
 const OTHER = '__other';
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -102,7 +102,7 @@ export default function QuoteEnquiryModal() {
       setStatus('sent');
     } catch (err) {
       setStatus('idle');
-      setError(err.message || 'Could not send. Please call or WhatsApp us.');
+      setError(err.message || 'Could not send. Please call or email us.');
     }
   };
 
@@ -210,7 +210,7 @@ export default function QuoteEnquiryModal() {
                 Or call{' '}
                 <a href={`tel:${SITE_PHONE_TEL}`} className="font-semibold text-blue-600">{SITE_PHONE_DISPLAY}</a>
                 {' · '}
-                <a href={SITE_WHATSAPP_URL} className="font-semibold text-blue-600">WhatsApp</a>
+                <a href={`mailto:${SITE_EMAIL}`} className="font-semibold text-blue-600">Email</a>
               </p>
             </div>
           </form>

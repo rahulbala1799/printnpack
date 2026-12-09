@@ -2,11 +2,11 @@ import React, { useEffect, useRef, useState } from 'react';
 import Layout from '../components/layout/Layout';
 import { trackFunnel } from '../lib/track-funnel';
 import Head from 'next/head';
-import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaWhatsapp, FaComment, FaArrowRight, FaHeadset, FaPaperPlane } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaArrowRight, FaHeadset, FaPaperPlane } from 'react-icons/fa';
 import Link from 'next/link';
 import { useFormik } from 'formik';
 import * as Yup from 'yup';
-import { SITE_URL, SITE_WHATSAPP_DISPLAY, SITE_WHATSAPP_URL } from '../lib/site';
+import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_URL } from '../lib/site';
 
 const PAGE_URL = `${SITE_URL}/contact`;
 
@@ -171,41 +171,22 @@ const ContactPage = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-10">Get In Touch <span className="text-blue-600">Instantly</span></h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {/* Live Chat Option */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
             <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
               <div className="bg-blue-600 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
-                <FaComment className="text-white text-2xl" />
+                <FaEnvelope className="text-white text-2xl" />
               </div>
-              <h3 className="text-xl font-bold mb-3">Live Chat</h3>
-              <p className="text-gray-600 mb-5">Chat with our packaging experts right now for immediate assistance</p>
-              <button 
-                onClick={() => alert('Live chat would open here')} 
+              <h3 className="text-xl font-bold mb-3">Email Us</h3>
+              <p className="text-gray-600 mb-5">Send a message and we will reply about your packaging</p>
+              <a
+                href={`mailto:${SITE_EMAIL}`}
                 className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
               >
-                Start Chat Now
-                <FaArrowRight className="ml-2" />
-              </button>
-            </div>
-            
-            {/* WhatsApp Option */}
-            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
-              <div className="bg-green-500 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
-                <FaWhatsapp className="text-white text-2xl" />
-              </div>
-              <h3 className="text-xl font-bold mb-3">WhatsApp</h3>
-              <p className="text-gray-600 mb-5">Message us on WhatsApp for a quick response to your packaging needs</p>
-              <a 
-                href={SITE_WHATSAPP_URL} 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
-              >
-                WhatsApp Us
+                {SITE_EMAIL}
                 <FaArrowRight className="ml-2" />
               </a>
             </div>
-            
+
             {/* Call Option */}
             <div className="bg-gradient-to-br from-amber-50 to-amber-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
               <div className="bg-amber-500 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
@@ -214,10 +195,10 @@ const ContactPage = () => {
               <h3 className="text-xl font-bold mb-3">Call Us</h3>
               <p className="text-gray-600 mb-5">Speak directly with our team for personalized advice and quotes</p>
               <a 
-                href="tel:+353894157369" 
+                href={`tel:${SITE_PHONE_TEL}`} 
                 className="bg-amber-500 hover:bg-amber-600 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
               >
-                +353 89 415 7369
+                {SITE_PHONE_DISPLAY}
                 <FaArrowRight className="ml-2" />
               </a>
             </div>
@@ -274,8 +255,8 @@ const ContactPage = () => {
                   <FaHeadset className="text-blue-300 mr-4 mt-1 text-xl" />
                   <div>
                     <h3 className="font-semibold mb-1">Customer Support</h3>
-                    <p>24/7 Live Chat Support Available</p>
-                    <p>WhatsApp: {SITE_WHATSAPP_DISPLAY}</p>
+                    <p>Call or email during business hours</p>
+                    <p>{SITE_EMAIL}</p>
                   </div>
                 </div>
               </div>
@@ -298,9 +279,6 @@ const ContactPage = () => {
                     <svg className="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
                       <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" />
                     </svg>
-                  </a>
-                  <a href={SITE_WHATSAPP_URL} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" className="bg-white/10 hover:bg-white/20 p-3 rounded-full transition-colors duration-300">
-                    <FaWhatsapp className="h-5 w-5" />
                   </a>
                 </div>
               </div>

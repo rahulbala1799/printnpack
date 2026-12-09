@@ -257,7 +257,7 @@ export default function RollUpBannerPrintingIreland() {
             <li>150–300 dpi for photos; vectors for logos</li>
             <li>20–30 mm extra graphic at the bottom — it tucks into the roll</li>
             <li>Keep phone numbers and logos out of the top 50 mm (pole rail)</li>
-            <li>WhatsApp a logo if that is all you have — we will check it and send a proof</li>
+            <li>Email a logo if that is all you have — we will check it and send a proof</li>
           </ul>
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">Indoor roll ups vs outdoor PVC</h2>

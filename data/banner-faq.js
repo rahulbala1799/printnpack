@@ -154,7 +154,7 @@ export const BANNER_FAQS = [
     category: 'turnaround',
     q: 'Can you print banners for last-minute events?',
     subtitle: 'School events, matches, melas, and markets',
-    a: 'We help with urgent orders whenever possible. For the fastest turnaround, have your size, indoor/outdoor use, and artwork (or logo) ready when you call. WhatsApp logos are fine for a proof — we will advise if resolution needs improving before print.',
+    a: 'We help with urgent orders whenever possible. For the fastest turnaround, have your size, indoor/outdoor use, and artwork (or logo) ready when you call or email. We will advise if resolution needs improving before print.',
   },
 
   // Materials
@@ -215,7 +215,7 @@ export const BANNER_FAQS = [
     category: 'design',
     q: 'Can you design my banner for me?',
     subtitle: 'No print-ready file? No problem',
-    a: 'Yes. Our team can design your banner from your logo, brand colours, and key message. We handle layout, font sizes for readability, and sponsor logo placement for events. Send your logo by email or WhatsApp and we will prepare a proof before printing.',
+    a: 'Yes. Our team can design your banner from your logo, brand colours, and key message. We handle layout, font sizes for readability, and sponsor logo placement for events. Send your logo by email and we will prepare a proof before printing.',
     link: { href: '/quote?product=Vinyl+Banners', label: 'Request design help' },
   },
   {
@@ -230,14 +230,14 @@ export const BANNER_FAQS = [
     category: 'design',
     q: 'Will my logo print clearly on a large banner?',
     subtitle: 'Resolution and enlargement advice',
-    a: 'Logos from vector files (PDF, AI, EPS) print sharply at any size. Low-resolution logos from websites or WhatsApp may look pixelated when enlarged — we check artwork before printing and will ask for a better file or redraw simple logos if needed.',
+    a: 'Logos from vector files (PDF, AI, EPS) print sharply at any size. Low-resolution logos from websites or compressed phone photos may look pixelated when enlarged — we check artwork before printing and will ask for a better file or redraw simple logos if needed.',
   },
   {
-    id: 'whatsapp-logo',
+    id: 'email-logo',
     category: 'design',
-    q: 'Can I send a logo from WhatsApp?',
+    q: 'Can I email a logo?',
     subtitle: 'A common real-world scenario',
-    a: 'Yes — many customers send logos via WhatsApp. We will check resolution and let you know if it is sufficient for your banner size. For best results, also send the original file from your designer or email if available.',
+    a: 'Yes. Email the logo to info@printnpack.ie. We will check resolution and let you know if it is sufficient for your banner size. For best results, send the original file from your designer.',
   },
   {
     id: 'how-much-text',

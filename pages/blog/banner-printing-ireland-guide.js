@@ -175,7 +175,7 @@ export default function BannerPrintingIrelandGuide() {
           <ul className="list-disc pl-6 text-slate-700 mb-6 space-y-2">
             <li>Use <strong>large, bold text</strong> — a headline, one supporting line, and a contact detail</li>
             <li>Supply vector logos (PDF, AI, EPS) for sharp printing at any size</li>
-            <li>WhatsApp logos are often fine — we check resolution before print</li>
+            <li>Emailed logos are often fine — we check resolution before print</li>
             <li>QR codes work well but need to be at least 3–4cm with clear space around them</li>
             <li>Less text beats more text every time</li>
           </ul>

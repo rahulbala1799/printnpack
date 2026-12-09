@@ -1,9 +1,9 @@
 import React, { useState } from 'react';
 import Layout from '../components/layout/Layout';
 import Head from 'next/head';
-import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaWhatsapp, FaComment, FaArrowRight, FaHeadset, FaPaperPlane, FaCalculator } from 'react-icons/fa';
+import { FaMapMarkerAlt, FaPhone, FaEnvelope, FaClock, FaArrowRight, FaPaperPlane, FaCalculator } from 'react-icons/fa';
 import Link from 'next/link';
-import { SITE_WHATSAPP_URL } from '../lib/site';
+import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_PHONE_TEL } from '../lib/site';
 import { useFormik } from 'formik';
 import * as Yup from 'yup';
 
@@ -82,41 +82,22 @@ const QuotePage = () => {
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-center mb-10">Request a <span className="text-blue-600">Quote</span></h2>
           
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
-            {/* Live Chat Option */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
             <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
               <div className="bg-blue-600 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
-                <FaComment className="text-white text-2xl" />
+                <FaEnvelope className="text-white text-2xl" />
               </div>
-              <h3 className="text-xl font-bold mb-3">Live Chat</h3>
-              <p className="text-gray-600 mb-5">Chat with our experts for an instant quote on your packaging needs</p>
-              <button 
-                onClick={() => alert('Live chat would open here')} 
+              <h3 className="text-xl font-bold mb-3">Email Us</h3>
+              <p className="text-gray-600 mb-5">Send the details and we will come back with a quote</p>
+              <a
+                href={`mailto:${SITE_EMAIL}`}
                 className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
               >
-                Start Chat Now
-                <FaArrowRight className="ml-2" />
-              </button>
-            </div>
-            
-            {/* WhatsApp Option */}
-            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
-              <div className="bg-green-500 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
-                <FaWhatsapp className="text-white text-2xl" />
-              </div>
-              <h3 className="text-xl font-bold mb-3">WhatsApp</h3>
-              <p className="text-gray-600 mb-5">Get a quick quote via WhatsApp for faster response</p>
-              <a 
-                href={SITE_WHATSAPP_URL} 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-green-500 hover:bg-green-600 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
-              >
-                WhatsApp Us
+                {SITE_EMAIL}
                 <FaArrowRight className="ml-2" />
               </a>
             </div>
-            
+
             {/* Call Option */}
             <div className="bg-gradient-to-br from-amber-50 to-amber-100 rounded-xl shadow-md p-6 text-center hover:shadow-lg transition-shadow duration-300 transform hover:-translate-y-1">
               <div className="bg-amber-500 w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 shadow-md">
@@ -125,10 +106,10 @@ const QuotePage = () => {
               <h3 className="text-xl font-bold mb-3">Call Us</h3>
               <p className="text-gray-600 mb-5">Get an immediate quote over the phone</p>
               <a 
-                href="tel:+353894157369" 
+                href={`tel:${SITE_PHONE_TEL}`} 
                 className="bg-amber-500 hover:bg-amber-600 text-white font-medium py-3 px-6 rounded-lg transition-colors inline-flex items-center"
               >
-                +353 89 415 7369
+                {SITE_PHONE_DISPLAY}
                 <FaArrowRight className="ml-2" />
               </a>
             </div>

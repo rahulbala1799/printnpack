@@ -365,8 +365,8 @@ export default function EuLanguagePage({ page }) {
               <a href="tel:+353894157369" className="inline-flex items-center text-white font-semibold px-6 py-3 rounded-xl border border-white/40">
                 {page.phone}
               </a>
-              <a href={page.whatsapp} className="inline-flex items-center text-white font-semibold px-6 py-3 rounded-xl border border-white/40">
-                WhatsApp
+              <a href={`mailto:${page.email}`} className="inline-flex items-center text-white font-semibold px-6 py-3 rounded-xl border border-white/40">
+                Email
               </a>
             </div>
           </div>

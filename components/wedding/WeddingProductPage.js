@@ -6,7 +6,7 @@ import WeddingProductConfigurator from './WeddingProductConfigurator';
 import { WEDDING_PRODUCTS } from '../../data/wedding-products';
 import { WEDDING_PAGE_PATH } from '../../data/wedding-printing';
 import { buildProductLd } from '../../lib/schema';
-import { SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_URL, SITE_WHATSAPP_URL } from '../../lib/site';
+import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_URL } from '../../lib/site';
 import UkNapkinFacts from '../napkins/UkNapkinFacts';
 import { display, text } from './wedding-fonts';
 import { useWeddingPageView } from './useWeddingPageView';
@@ -225,8 +225,8 @@ export default function WeddingProductPage({ product }) {
               <a href={`tel:${SITE_PHONE_TEL}`} className="border border-[#3d4c3a] px-5 py-3 text-sm font-semibold text-[#3d4c3a]">
                 {SITE_PHONE_DISPLAY}
               </a>
-              <a href={SITE_WHATSAPP_URL} className="border border-[#3d4c3a] px-5 py-3 text-sm font-semibold text-[#3d4c3a]">
-                WhatsApp
+              <a href={`mailto:${SITE_EMAIL}`} className="border border-[#3d4c3a] px-5 py-3 text-sm font-semibold text-[#3d4c3a]">
+                {SITE_EMAIL}
               </a>
             </div>
           </div>

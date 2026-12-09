@@ -33,7 +33,7 @@ const faqs = [
   { q: 'How quickly can you print a banner?', a: 'Standard turnaround is 3–5 business days after artwork approval. Rush options (24–48 hours) may be available — tell us your deadline.' },
   { q: 'Do you offer banner printing in Ashbourne?', a: 'Yes. PrintNPack is based in Ashbourne, Co. Meath. Local collection is available, and we serve Ratoath, Dunboyne, Dunshaughlin, Dublin, and all of Ireland.' },
   { q: 'What is the best material for an outdoor banner?', a: '510gsm PVC with hemmed edges and eyelets is best for most outdoor use. Mesh PVC is recommended for windy fences and scaffolding.' },
-  { q: 'Can you design the banner for me?', a: 'Yes. Send your logo and message — we prepare a proof before printing. WhatsApp logos are fine; we will check resolution.' },
+  { q: 'Can you design the banner for me?', a: 'Yes. Email your logo and message — we prepare a proof before printing and check the resolution.' },
 ];
 
 const faqLd = {

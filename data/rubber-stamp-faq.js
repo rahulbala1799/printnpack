@@ -126,7 +126,7 @@ export const RUBBER_STAMP_FAQS = [
     category: 'design',
     q: 'What artwork format do I need for a rubber stamp?',
     subtitle: 'File types and design tips',
-    a: 'Send your logo or layout as PDF, PNG, AI, or EPS. For text-only stamps, tell us the exact wording and we lay it out for you. Black-and-white artwork works best — we convert colour logos to a stamp-ready format. WhatsApp photos of sketches are fine for simple text layouts.',
+    a: 'Send your logo or layout as PDF, PNG, AI, or EPS. For text-only stamps, tell us the exact wording and we lay it out for you. Black-and-white artwork works best — we convert colour logos to a stamp-ready format. Emailed photos of sketches are fine for simple text layouts.',
   },
   {
     id: 'design-help',

@@ -2,8 +2,7 @@ import React, { useCallback, useEffect, useId, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { FaWhatsapp } from 'react-icons/fa';
-import { SITE_WHATSAPP_URL } from '../../lib/site';
+import { SITE_PHONE_DISPLAY, SITE_PHONE_TEL } from '../../lib/site';
 import { trackFunnel } from '../../lib/track-funnel';
 
 const PRODUCTS = [
@@ -206,10 +205,6 @@ function HeroContactPanel({ productName, onClose, source, sourceLabel, tone }) {
     };
   }, [onClose, source]);
 
-  const whatsappHref = `${SITE_WHATSAPP_URL}?text=${encodeURIComponent(
-    `Hi PrintNPack, I'm interested in ${productName}.`
-  )}`;
-
   const markStarted = () => {
     if (!startedRef.current) {
       startedRef.current = true;
@@ -366,23 +361,25 @@ function HeroContactPanel({ productName, onClose, source, sourceLabel, tone }) {
               </button>
 
               <a
-                href={whatsappHref}
-                target="_blank"
-                rel="noopener noreferrer"
+                href={`tel:${SITE_PHONE_TEL}`}
                 className={`group flex items-center gap-4 rounded-[22px] border p-4 text-left transition hover:-translate-y-0.5 sm:p-5 ${
                   classic
                     ? 'border-[#e0d6bf] bg-[#f6efe2] hover:border-[#d9c398]'
-                    : 'border-emerald-200/80 bg-gradient-to-br from-emerald-50 to-white hover:border-emerald-300'
+                    : 'border-slate-200 bg-slate-50 hover:border-slate-300'
                 }`}
               >
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#25D366] text-white shadow-[0_10px_24px_-12px_rgba(37,211,102,0.9)]">
-                  <FaWhatsapp className="h-6 w-6" />
+                <span className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-white ${
+                  classic ? 'bg-[#2f3d2d]' : 'bg-slate-900'
+                }`}>
+                  <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-1.548.774a11.042 11.042 0 005.516 5.516l.774-1.548a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
                 </span>
                 <span className="min-w-0 flex-1">
-                  <span className="block text-base font-semibold text-slate-950">WhatsApp</span>
-                  <span className="mt-0.5 block text-sm text-slate-500">We typically reply 24 hrs a day.</span>
+                  <span className="block text-base font-semibold text-slate-950">Call us</span>
+                  <span className="mt-0.5 block text-sm text-slate-500">{SITE_PHONE_DISPLAY}</span>
                 </span>
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-emerald-700 ring-1 ring-emerald-100 transition group-hover:translate-x-0.5">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-slate-700 ring-1 ring-slate-200 transition group-hover:translate-x-0.5">
                   <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
@@ -630,12 +627,10 @@ const HomepageHero = () => {
                   Contact us
                 </button>
                 <a
-                  href={`${SITE_WHATSAPP_URL}?text=${encodeURIComponent(`Hi PrintNPack, I'm interested in ${product.name}.`)}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  href={`tel:${SITE_PHONE_TEL}`}
                   className="rounded-full bg-neutral-950 px-5 py-3 text-[15px] font-semibold text-white"
                 >
-                  WhatsApp
+                  Call us
                 </a>
               </div>
               <div className="mt-3 flex justify-center">

@@ -1,4 +1,4 @@
-import { SITE_PHONE_DISPLAY, SITE_URL, SITE_WHATSAPP_URL } from '../lib/site';
+import { SITE_EMAIL, SITE_PHONE_DISPLAY, SITE_URL } from '../lib/site';
 
 /** Shared commercial facts. Language pages must not invent different prices. */
 const PRODUCTS = {
@@ -97,7 +97,7 @@ const LOCALES = {
 const UI = {
   fr: {
     orderNote:
-      'Les pages de commande sont en anglais. Vous pouvez rédiger votre message en français par e-mail ou WhatsApp : nous suivons le brief, et la réponse est en anglais.',
+      'Les pages de commande sont en anglais. Vous pouvez rédiger votre message en français par e-mail ou par téléphone : nous suivons le brief, et la réponse est en anglais.',
     faqHeading: 'Questions fréquentes',
     rangeHeading: 'La gamme',
     factsHeading: 'En bref',
@@ -108,7 +108,7 @@ const UI = {
   },
   de: {
     orderNote:
-      'Die Bestellseiten sind auf Englisch. Sie können die Anfrage auf Deutsch per E-Mail oder WhatsApp schicken. Wir arbeiten nach diesem Briefing und antworten auf Englisch.',
+      'Die Bestellseiten sind auf Englisch. Sie können die Anfrage auf Deutsch per E-Mail oder telefonisch schicken. Wir arbeiten nach diesem Briefing und antworten auf Englisch.',
     faqHeading: 'Häufige Fragen',
     rangeHeading: 'Das Sortiment',
     factsHeading: 'Kurz gesagt',
@@ -119,7 +119,7 @@ const UI = {
   },
   es: {
     orderNote:
-      'Las páginas de pedido están en inglés. Puede escribir el encargo en español por email o WhatsApp. Seguimos ese briefing y respondemos en inglés.',
+      'Las páginas de pedido están en inglés. Puede escribir el encargo en español por email o por teléfono. Seguimos ese briefing y respondemos en inglés.',
     faqHeading: 'Preguntas frecuentes',
     rangeHeading: 'La gama',
     factsHeading: 'En resumen',
@@ -1001,8 +1001,7 @@ function buildPage(localeId, clusterId) {
     homeLabel: locale.homeLabel,
     country: locale.country,
     phone: SITE_PHONE_DISPLAY,
-    email: 'info@printnpack.ie',
-    whatsapp: SITE_WHATSAPP_URL,
+    email: SITE_EMAIL,
   };
 }
 
@@ -1042,8 +1041,7 @@ function buildIndex(localeId) {
     printedIn: ui.printedIn,
     country: locale.country,
     phone: SITE_PHONE_DISPLAY,
-    email: 'info@printnpack.ie',
-    whatsapp: SITE_WHATSAPP_URL,
+    email: SITE_EMAIL,
   };
 }
 

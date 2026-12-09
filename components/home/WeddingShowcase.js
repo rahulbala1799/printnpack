@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { FaWhatsapp } from 'react-icons/fa';
-import { SITE_WHATSAPP_URL } from '../../lib/site';
+import { SITE_PHONE_TEL } from '../../lib/site';
 import { HeroContactModal } from './HomepageHero';
 
 const BG = '/images/wedding/wedding-table-stationery-napkins-ireland.webp';
@@ -30,9 +29,6 @@ const items = [
 
 const WeddingShowcase = () => {
   const [open, setOpen] = useState(false);
-  const whatsappHref = `${SITE_WHATSAPP_URL}?text=${encodeURIComponent(
-    "Hi PrintNPack, I'm interested in kraft wedding napkins and coasters."
-  )}`;
 
   return (
   <section className="relative overflow-hidden">
@@ -63,13 +59,10 @@ const WeddingShowcase = () => {
             Contact us
           </button>
           <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={`tel:${SITE_PHONE_TEL}`}
             className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-[#e7d7b1]/80 px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-[#f6efe2] transition hover:bg-white/10"
           >
-            <FaWhatsapp className="h-4 w-4 text-[#d9c398]" />
-            WhatsApp
+            Call us
           </a>
         </div>
       </div>

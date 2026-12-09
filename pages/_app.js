@@ -4,8 +4,6 @@ import { useEffect } from 'react';
 import { useRouter } from 'next/router';
 import Script from 'next/script';
 import { QuoteCartProvider } from '../lib/quote-cart-context';
-import SiteChatWidget from '../components/chat/SiteChatWidget';
-import AgentInvite from '../components/chat/AgentInvite';
 import CookieConsent from '../components/consent/CookieConsent';
 
 function MyApp({ Component, pageProps }) {
@@ -70,8 +68,6 @@ function MyApp({ Component, pageProps }) {
       `}</style>
       <QuoteCartProvider>
         <Component {...pageProps} />
-        <AgentInvite />
-        <SiteChatWidget />
         <CookieConsent />
       </QuoteCartProvider>
     </>

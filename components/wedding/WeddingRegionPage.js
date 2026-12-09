@@ -7,7 +7,7 @@ import { WEDDING_PRODUCTS } from '../../data/wedding-products';
 import { WEDDING_IMAGES, WEDDING_PAGE_PATH } from '../../data/wedding-printing';
 import { WEDDING_REGIONS, weddingAlternateLinks } from '../../data/wedding-regions';
 import { PARCEL_RATES, PACKET_RATES, SHIPPING_RATES_CHECKED, ZONE_2_COUNTRIES, ZONE_3_COUNTRIES } from '../../data/shipping-rates';
-import { SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_URL, SITE_WHATSAPP_URL } from '../../lib/site';
+import { SITE_PHONE_DISPLAY, SITE_PHONE_TEL, SITE_URL } from '../../lib/site';
 import { display, script, text } from './wedding-fonts';
 import { useWeddingPageView } from './useWeddingPageView';
 
@@ -486,7 +486,6 @@ export default function WeddingRegionPage({ regionId }) {
                 Message us now
               </button>
               <a href={`tel:${SITE_PHONE_TEL}`} className={`${btnLine} border-[#e3cc9c] text-[#faf7f2] hover:bg-white/10`}>Call {SITE_PHONE_DISPLAY}</a>
-              <a href={SITE_WHATSAPP_URL} className={`${btnLine} border-white/40 text-[#faf7f2] hover:bg-white/10`}>WhatsApp</a>
             </div>
           </div>
         </section>

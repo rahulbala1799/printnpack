@@ -265,7 +265,7 @@ export default function ExhibitionStandsIreland() {
           <p className="mx-auto mt-3 max-w-xl text-gray-600">Send the stand, the size and the artwork you have. We reply with a price, a proof, and whether the date can be met.</p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link href="/quote" className="rounded-md bg-blue-600 px-5 py-2.5 text-sm font-medium text-white transition-colors hover:bg-blue-700">Build a quote</Link>
-            <a href="https://wa.me/353894157369" className="rounded-md border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-800 transition-colors hover:border-blue-600 hover:text-blue-700">WhatsApp your logo</a>
+            <a href="mailto:info@printnpack.ie" className="rounded-md border border-gray-300 px-5 py-2.5 text-sm font-medium text-gray-800 transition-colors hover:border-blue-600 hover:text-blue-700">Email your logo</a>
           </div>
         </div>
       </section>

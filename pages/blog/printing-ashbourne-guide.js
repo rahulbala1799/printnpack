@@ -312,7 +312,7 @@ export default function PrintingAshbourneGuide() {
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">How to Prepare Your Artwork Before Sending It to Print</h2>
           <ul className="list-disc pl-6 text-slate-700 mb-8 space-y-2">
             <li>Send a PDF where possible, especially for posters, flyers, menus, certificates and business cards.</li>
-            <li>Use high-resolution images. Avoid screenshots, compressed WhatsApp images or tiny logos pulled from websites.</li>
+            <li>Use high-resolution images. Avoid screenshots, compressed phone photos or tiny logos pulled from websites.</li>
             <li>Check spelling, phone numbers, dates, prices and QR codes before sending the final file.</li>
             <li>Add bleed if the design goes to the edge of the page. A common print bleed is 3mm.</li>
             <li>Keep important text away from the edge so it does not get trimmed.</li>
