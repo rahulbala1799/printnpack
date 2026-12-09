@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { buildCatalogQuoteLine, getQuoteCatalogItem } from '../../data/quote-modules';
+import { SHOW_PRINTED_NAPKIN_PRICES } from '../../data/printed-napkins';
 import { formatNapkinMoney } from '../../data/napkin-uk';
 import {
   POCKET_NAPKIN_DESIGNS,
@@ -30,8 +31,8 @@ export default function PocketNapkinQuote({
   };
   const image = POCKET_NAPKIN_DESIGNS[imageIndex] || POCKET_NAPKIN_DESIGNS[0];
   const quantity = pocketQuantity(qty);
-  const lineTotal = getPocketNapkinLineTotal(quantity);
-  const unitPrice = getPocketNapkinUnitPrice(quantity);
+  const lineTotal = SHOW_PRINTED_NAPKIN_PRICES ? getPocketNapkinLineTotal(quantity) : null;
+  const unitPrice = SHOW_PRINTED_NAPKIN_PRICES ? getPocketNapkinUnitPrice(quantity) : null;
   const money = (value) => (market === 'uk' ? formatNapkinMoney(value, 'uk') : formatPocketEuro(value));
 
   const addToQuote = () => {
@@ -49,11 +50,16 @@ export default function PocketNapkinQuote({
 
   return (
     <div id="quote-builder" className="scroll-mt-24 rounded-3xl border border-slate-200 bg-slate-950 p-5 text-white sm:p-8">
-      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#d9c398]">Your pocket napkin price</p>
-      <p className="mt-2 text-3xl font-semibold">{money(lineTotal)} <span className="text-base font-normal text-slate-300">ex VAT{market === 'uk' ? ' · GBP' : ''}</span></p>
+      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#d9c398]">Your pocket napkin quote</p>
+      {lineTotal != null && (
+        <p className="mt-2 text-3xl font-semibold">{money(lineTotal)} <span className="text-base font-normal text-slate-300">ex VAT{market === 'uk' ? ' · GBP' : ''}</span></p>
+      )}
+      <p className="mt-2 text-lg font-semibold">
+        {quantity.toLocaleString('en-IE')} pocket napkins · {image.name}
+      </p>
       <p className="mt-1 text-sm text-slate-300">
-        {quantity.toLocaleString('en-IE')} pocket napkins · {money(unitPrice)} each · {image.name}
-        {market === 'uk' ? ' · UK delivery extra' : ''}
+        {unitPrice != null ? `${money(unitPrice)} each · ` : ''}
+        We price this when we reply{market === 'uk' ? '. UK delivery is extra' : ''}.
       </p>
       <div className="mt-5 flex flex-wrap gap-2">
         {POCKET_NAPKIN_QTY.map((value) => (
@@ -108,8 +114,7 @@ export default function PocketNapkinQuote({
       </div>
       {added && (
         <p className="mt-3 text-sm text-slate-300">
-          Added — {money(lineTotal)} ex VAT for {quantity.toLocaleString('en-IE')} pocket napkins.
-          {market === 'uk' ? ' The email is marked UK Delivery.' : ''}
+          Added — {quantity.toLocaleString('en-IE')} pocket napkins. We will price them{market === 'uk' ? '. The email is marked UK Delivery' : ''}.
         </p>
       )}
     </div>

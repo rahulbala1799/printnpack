@@ -3,12 +3,9 @@ import Link from 'next/link';
 import {
   POCKET_NAPKIN_DESIGNS,
   POCKET_NAPKIN_PATH,
-  POCKET_NAPKIN_PRICE_ROWS,
-  formatPocketEuro,
 } from '../../data/pocket-napkins';
 
 const featured = POCKET_NAPKIN_DESIGNS.slice(0, 4);
-const fiveHundred = POCKET_NAPKIN_PRICE_ROWS.find((row) => row.qty === 500);
 
 export default function ChristmasNapkinShowcase() {
   return (
@@ -21,14 +18,14 @@ export default function ChristmasNapkinShowcase() {
               Printed pocket napkins for the Christmas table
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-white/80 sm:text-base">
-              A folded pocket for the fork and knife, printed with your name. 500 pocket napkins are {formatPocketEuro(fiveHundred.total)} ex VAT, 10% above our cocktail napkins. Printed in Ashbourne.
+              A folded pocket for the fork and knife, printed with your name. Choose a quantity and send a quote. Printed in Ashbourne.
             </p>
           </div>
           <Link
             href={POCKET_NAPKIN_PATH}
             className="inline-flex h-12 shrink-0 items-center justify-center rounded-full bg-[#f6efe2] px-7 text-[12px] font-semibold uppercase tracking-[0.18em] text-[#1c3a2e] transition hover:bg-white"
           >
-            See pocket napkin prices
+            Send a pocket napkin quote
           </Link>
         </div>
 

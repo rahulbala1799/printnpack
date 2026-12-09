@@ -12,8 +12,8 @@ const PAGE_URL = `${SITE_URL}/napkins-ireland`;
 const HERO_IMAGE = '/images/napkins/cocktail-napkin-salty-cod-ireland.webp';
 
 const napkinTypes = [
-  { title: 'Personalised Napkins', desc: 'Custom printed napkins for restaurants, cafés and weddings. 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25.', href: '/custom-printed-napkins', price: '0.24', priceLabel: 'From €0.24' },
-  { title: 'Pocket Napkins', desc: 'Printed napkins folded for a fork and knife. Priced at the cocktail napkin total plus 10%. 500 are €286 ex VAT.', href: '/pocket-napkins-ireland', price: '0.29', priceLabel: '500 for €286' },
+  { title: 'Personalised Napkins', desc: 'Custom printed napkins for restaurants, cafés and weddings. 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25.', href: '/custom-printed-napkins', priceLabel: 'Send a quote' },
+  { title: 'Pocket Napkins', desc: 'Printed napkins folded for a fork and knife. Choose a quantity and send a quote.', href: '/pocket-napkins-ireland', priceLabel: 'Send a quote' },
   { title: 'Cocktail Napkins', desc: 'White logo napkins for restaurants, bars and cafés. 10 × 10 cm closed, 20 × 40 cm open.', href: '/products/cocktail-napkins', priceLabel: '10 × 10 cm' },
   { title: 'Luxury Tissue Paper', desc: 'Plain acid-free colour tissue, 500 × 750 mm. 480 sheets per case, 15 colours.', href: '/luxury-tissue-paper-ireland', price: '29.99', priceLabel: '€29.99 + VAT per case' },
   { title: 'Plain Wholesale Napkins', desc: 'Bulk white napkins without printing, sold by the case.', href: '/plain-napkins-tableware-ireland', priceLabel: 'Priced by the case' },
@@ -65,7 +65,7 @@ const faqLd = {
 export default function NapkinsIreland() {
   const title = 'Personalised Napkins Ireland | Custom Printed Napkins | Print n Pack';
   const description =
-    'Personalised napkins and custom printed napkins for restaurants, cafés and weddings. Printed in Ashbourne and shipped across Ireland and Europe. From 25 napkins, from €0.24.';
+    'Personalised napkins and custom printed napkins for restaurants, cafés and weddings. Printed in Ashbourne and shipped across Ireland and Europe. From 25 napkins. Send a quote and we will price it.';
 
   return (
     <Layout>
@@ -231,7 +231,7 @@ export default function NapkinsIreland() {
       <section className="py-12 lg:py-16 bg-amber-600">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
           <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">Ready to order branded napkins?</h2>
-          <p className="text-amber-100 mb-6">From €0.24. The price depends on the quantity and the design. From 25 napkins.</p>
+          <p className="text-amber-100 mb-6">Choose a size and quantity, from 25 napkins. We price the quote before printing.</p>
           <div className="flex flex-wrap justify-center gap-3">
             <Link href="/custom-printed-napkins" className="inline-flex items-center bg-white text-amber-600 font-semibold px-6 py-3 rounded-xl hover:bg-amber-50 transition-colors">Custom printed napkins</Link>
             <a href="tel:+353894157369" className="inline-flex items-center bg-amber-500 text-white font-semibold px-6 py-3 rounded-xl border border-amber-400 hover:bg-amber-400 transition-colors">Call +353 89 415 7369</a>

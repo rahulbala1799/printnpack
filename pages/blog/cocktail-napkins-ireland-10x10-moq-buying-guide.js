@@ -65,7 +65,7 @@ const faqLd = {
       name: 'Should I choose white paper cocktail napkins or linen-feel airlaid?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Choose white paper cocktail napkins for everyday bar and café drinks service, from 50. Choose linen-feel airlaid when you want a cloth-like 10 × 10 cm cocktail napkin from 25 — that line starts from €0.24 and the price depends on quantity and design. Many Irish venues run both.',
+        text: 'Choose white paper cocktail napkins for everyday bar and café drinks service, from 50. Choose linen-feel airlaid when you want a cloth-like 10 × 10 cm cocktail napkin from 25 — that line is priced on the quote. Many Irish venues run both.',
       },
     },
     {
@@ -371,15 +371,15 @@ export default function CocktailNapkinsIreland10x10MoqBuyingGuide() {
             </table>
           </div>
           <p className="text-slate-700 leading-relaxed mb-8">
-            Need a cutlery pocket instead of a flat cocktail square? Pocket napkins are priced as the
-            10 × 10 cm cocktail napkin total plus 10%, ex VAT, from 25 — full detail sits in the{' '}
+            Need a cutlery pocket instead of a flat cocktail square? Pocket napkins start from 25.
+            Send a quote and we will price it. The guide is the{' '}
             <Link
               href="/blog/pocket-napkins-ireland-cutlery-moq-buying-guide"
               className="text-blue-600 hover:underline"
             >
               pocket napkins buying guide
             </Link>
-            . Do not quote a pocket rate as a plain cocktail napkin price.
+            .
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
@@ -416,7 +416,7 @@ export default function CocktailNapkinsIreland10x10MoqBuyingGuide() {
                   <span className="text-slate-400">→</span>You need from 25 napkins
                 </li>
                 <li className="flex gap-2">
-                  <span className="text-slate-400">→</span>Catalogue pricing starts from €0.24 (depends on qty and design)
+                  <span className="text-slate-400">→</span>Catalogue orders are priced on the quote
                 </li>
                 <li className="flex gap-2">
                   <span className="text-slate-400">→</span>You also need 10 × 20 through 20 × 20 cm covers
@@ -523,7 +523,7 @@ export default function CocktailNapkinsIreland10x10MoqBuyingGuide() {
           </p>
           <ul className="list-disc pl-6 text-slate-700 space-y-2 mb-8">
             <li>
-              <strong>Linen-feel airlaid</strong> — cloth-like hand, from 25, from €0.24 depending on
+              <strong>Linen-feel airlaid</strong> — cloth-like hand, from 25, priced on the quote, depending on
               quantity and design, sizes from 10 × 10 cm cocktail through 20 × 20 cm
             </li>
             <li>
@@ -597,7 +597,7 @@ export default function CocktailNapkinsIreland10x10MoqBuyingGuide() {
               },
               {
                 q: 'Should I choose white paper cocktail napkins or linen-feel airlaid?',
-                a: 'Choose white paper cocktail napkins for everyday bar and café drinks service, from 50. Choose linen-feel airlaid when you want a cloth-like 10 × 10 cm cocktail napkin from 25 — that line starts from €0.24 and the price depends on quantity and design. Many Irish venues run both.',
+                a: 'Choose white paper cocktail napkins for everyday bar and café drinks service, from 50. Choose linen-feel airlaid when you want a cloth-like 10 × 10 cm cocktail napkin from 25 — that line is priced on the quote. Many Irish venues run both.',
               },
               {
                 q: 'Can cocktail napkins be printed for a wedding and for a restaurant?',

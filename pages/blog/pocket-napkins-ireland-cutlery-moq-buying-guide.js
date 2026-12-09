@@ -3,6 +3,7 @@ import Link from 'next/link';
 import Image from 'next/image';
 import Layout from '../../components/layout/Layout';
 import { SITE_URL as siteUrl } from '../../lib/site';
+import { SHOW_PRINTED_NAPKIN_PRICES } from '../../data/printed-napkins';
 
 const PAGE_URL = `${siteUrl}/blog/pocket-napkins-ireland-cutlery-moq-buying-guide`;
 const HUB_HREF = '/pocket-napkins-ireland';
@@ -56,7 +57,9 @@ const faqLd = {
       name: 'How much are printed pocket napkins in Ireland?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Pocket napkins are priced at 10% above the 10 × 10 cm cocktail napkin total for the same quantity, ex VAT. 25 are €36.03. 100 are €92.40. 500 are €286.00. 1,000 are €478.50. 10,000 are €2,860.00. Full colour and 1 colour use the same price. The full table is on the pocket napkins Ireland page.',
+        text: SHOW_PRINTED_NAPKIN_PRICES
+          ? 'Pocket napkins are priced at 10% above the 10 × 10 cm cocktail napkin total for the same quantity, ex VAT. 25 are €36.03. 100 are €92.40. 500 are €286.00. 1,000 are €478.50. 10,000 are €2,860.00. Full colour and 1 colour use the same price. The full table is on the pocket napkins Ireland page.'
+          : 'Choose the quantity and send a quote. We price pocket napkins before printing. Full colour and 1 colour are quoted the same way.',
       },
     },
     {
@@ -132,7 +135,7 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
   const title =
     'Pocket Napkins Ireland: Cutlery Pocket Fold, MOQ & Price Buying Guide';
   const description =
-    'Buy printed pocket napkins in Ireland with confidence — linen-feel cutlery pocket fold, MOQ from 25, priced 10% above 10 × 10 cm cocktail napkins (€36.03 / €286 / €478.50), with delivery to Dublin, Cork, Galway and nationwide from Ashbourne.';
+    'Buy printed pocket napkins in Ireland with confidence — linen-feel cutlery pocket fold, MOQ from 25. Send a quote and we will price it, with delivery to Dublin, Cork, Galway and nationwide from Ashbourne.';
 
   return (
     <Layout>
@@ -247,13 +250,12 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
               printed pocket napkins in Ireland
             </Link>{' '}
             — linen-feel airlaid stock folded so a fork and knife sit in the pocket, with your name on
-            the front, from 25 pieces, priced clearly against cocktail napkins.
+            the front, from 25 pieces. Send a quote and we will price it.
           </p>
           <p className="text-slate-700 leading-relaxed mb-8">
             PrintNPack prints them in Ashbourne, Co. Meath and delivers to Dublin, Cork, Galway and
-            every county. Europe shipping is available when the quote confirms it. The figures below
-            come from the live pocket napkin price table — do not invent or reuse rates from other
-            printers.
+            every county. Europe shipping is available when the quote confirms it. Send the quantity
+            and we will price the order.
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
@@ -267,15 +269,16 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
             small logo card.
           </p>
           <p className="text-slate-700 leading-relaxed mb-8">
-            Pricing is tied to our{' '}
+            The size matches our{' '}
             <Link href="/products/cocktail-napkins" className="text-blue-600 hover:underline">
               10 × 10 cm cocktail napkin
             </Link>
-            : take that order total for the same quantity and add 10%. Full colour and 1 colour use
-            the same pocket price. Keep artwork in the middle of the pocket so the fold edge does not
+            . Choose a quantity and send a quote. We will price it. Keep artwork in the middle of the pocket so the fold edge does not
             cut the name off.
           </p>
 
+          {SHOW_PRINTED_NAPKIN_PRICES && (
+          <>
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
             Pocket napkin prices in Ireland (ex VAT)
           </h2>
@@ -313,6 +316,17 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
             page. Type another quantity in the quote builder and the total still follows the same
             cocktail-plus-10% rule.
           </p>
+          </>
+          )}
+          {!SHOW_PRINTED_NAPKIN_PRICES && (
+            <p className="text-slate-700 leading-relaxed mb-8">
+              Choose a quantity on the{' '}
+              <Link href={HUB_HREF} className="text-blue-600 hover:underline">
+                pocket napkins Ireland
+              </Link>{' '}
+              page and send the quote. We will price it.
+            </p>
+          )}
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
             Pocket vs cocktail vs linen-feel napkins
@@ -323,12 +337,12 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
           </p>
           <ul className="list-disc pl-6 text-slate-700 space-y-2 mb-6">
             <li>
-              <strong>Pocket napkins</strong> — cutlery in the fold, name on the front; priced 10%
-              above cocktail for the same quantity
+              <strong>Pocket napkins</strong> — cutlery in the fold, name on the front. Send a quote
+              and we will price it
             </li>
             <li>
               <strong>Cocktail / beverage napkins</strong> — flat 10 × 10 cm closed (20 × 40 cm
-              open); the price base pocket napkins sit on — see our{' '}
+              open) — see our{' '}
               <Link href="/blog/custom-printed-napkins" className="text-blue-600 hover:underline">
                 custom printed napkins guide
               </Link>
@@ -528,7 +542,7 @@ export default function PocketNapkinsIrelandCutleryMoqBuyingGuide() {
               },
               {
                 q: 'How much are printed pocket napkins in Ireland?',
-                a: 'Pocket napkins are priced at 10% above the 10 × 10 cm cocktail napkin total for the same quantity, ex VAT. 25 are €36.03. 100 are €92.40. 500 are €286.00. 1,000 are €478.50. 10,000 are €2,860.00. Full colour and 1 colour use the same price. The full table is on the pocket napkins Ireland page.',
+                a: 'Choose the quantity and send a quote. We price pocket napkins before printing. Full colour and 1 colour are quoted the same way.',
               },
               {
                 q: 'What is a pocket napkin?',

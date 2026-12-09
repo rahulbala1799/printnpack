@@ -245,7 +245,7 @@ const guides = [
   {
     href: '/pocket-napkins-ireland',
     title: 'Pocket Napkins',
-    description: 'Printed cutlery pocket napkins. 500 are €286 ex VAT, 10% above cocktail napkins.',
+    description: 'Printed cutlery pocket napkins. Choose a quantity and send a quote.',
     image: '/images/hero/napkin.svg',
     cta: 'See pocket napkins',
   },

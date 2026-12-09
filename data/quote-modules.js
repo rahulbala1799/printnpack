@@ -18,7 +18,7 @@ import {
 import { LUXURY_TISSUE_HREF, LUXURY_TISSUE_ID, repriceTissueLine } from './luxury-tissue-paper';
 import { COASTER_BOARD, COASTER_SIDES, COASTER_SIZES, PRINTED_COASTER_MIN } from './coasters-options';
 import { COCKTAIL_NAPKIN_PRODUCT } from './cocktail-napkins';
-import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_PRINT, PRINTED_NAPKIN_SIZES, getNapkinLineTotal, getNapkinUnitPrice } from './printed-napkins';
+import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_PRINT, PRINTED_NAPKIN_SIZES, SHOW_PRINTED_NAPKIN_PRICES, getNapkinLineTotal, getNapkinUnitPrice } from './printed-napkins';
 import { UK_DELIVERY_EMAIL_BLOCK, isUkDeliveryQuote } from './napkin-uk';
 import { POCKET_NAPKIN_MIN, getPocketNapkinLineTotal, pocketQuantity } from './pocket-napkins';
 import { buildPopupWallQuoteLine } from './popup-walls';
@@ -173,7 +173,7 @@ export const QUOTE_CATALOG = [
     moduleId: 'printed-napkins',
     configurable: false,
     group: 'Napkins',
-    price: 'From €0.24',
+    price: 'Priced on request',
   }),
   withMedia({
     id: 'pocket-napkins',
@@ -183,7 +183,7 @@ export const QUOTE_CATALOG = [
     moduleId: 'pocket-napkins',
     configurable: false,
     group: 'Napkins',
-    price: 'From €0.29',
+    price: 'Priced on request',
   }),
   withMedia({
     id: COCKTAIL_NAPKIN_PRODUCT.id,
@@ -505,8 +505,19 @@ function fieldSummary(field, options) {
   return options[field.key] || null;
 }
 
+/** Napkin rates stay in the data files. While prices are hidden, quotes are priced by the team. */
+export function stripPrintedNapkinPrice(line) {
+  if (SHOW_PRINTED_NAPKIN_PRICES || !line) return line;
+  const withheld = line.moduleId === 'printed-napkins'
+    || line.moduleId === 'pocket-napkins'
+    || line.options?.napkinPrice === 'cocktail'
+    || line.options?.napkinPrice === 'standard';
+  if (!withheld) return line;
+  return { ...line, unitPrice: null, lineTotal: null };
+}
+
 function applyQuoteMarket(line, options = {}) {
-  if (options.market !== 'uk') return line;
+  if (options.market !== 'uk') return stripPrintedNapkinPrice(line);
   const next = {
     ...line,
     currency: 'GBP',
@@ -515,12 +526,12 @@ function applyQuoteMarket(line, options = {}) {
     href: options.href || line.href,
     options: { ...(line.options || {}), market: 'uk', delivery: 'UK Delivery' },
   };
-  if (next.unitPrice == null && (options.napkinPrice === 'cocktail' || options.napkinPrice === 'standard')) {
+  if (SHOW_PRINTED_NAPKIN_PRICES && next.unitPrice == null && (options.napkinPrice === 'cocktail' || options.napkinPrice === 'standard')) {
     const sizeId = options.napkinPrice === 'cocktail' ? '10x10' : '10x20';
     next.unitPrice = getNapkinUnitPrice(sizeId, next.qty);
     next.lineTotal = getNapkinLineTotal(sizeId, next.qty);
   }
-  return next;
+  return stripPrintedNapkinPrice(next);
 }
 
 export function buildCatalogQuoteLine(catalogItem, options = {}) {
@@ -559,14 +570,14 @@ export function buildCatalogQuoteLine(catalogItem, options = {}) {
   }
   if (catalogItem.moduleId === 'pocket-napkins') {
     const qty = pocketQuantity(options.qty);
-    const lineTotal = getPocketNapkinLineTotal(qty);
+    const lineTotal = SHOW_PRINTED_NAPKIN_PRICES ? getPocketNapkinLineTotal(qty) : null;
     return applyQuoteMarket({
       moduleId: catalogItem.moduleId,
       productId: catalogItem.id,
       name: catalogItem.name,
       href: catalogItem.href,
       qty,
-      unitPrice: lineTotal / qty,
+      unitPrice: lineTotal == null ? null : lineTotal / qty,
       lineTotal,
       image: options.image || catalogItem.image || null,
       images: options.image ? [options.image] : (catalogItem.images || (catalogItem.image ? [catalogItem.image] : [])),
@@ -579,7 +590,7 @@ export function buildCatalogQuoteLine(catalogItem, options = {}) {
     const entered = Number(options.qty);
     const qty = Math.max(PRINTED_NAPKIN_MIN, Number.isFinite(entered) && entered > 0 ? Math.round(entered) : PRINTED_NAPKIN_MIN);
     const size = PRINTED_NAPKIN_SIZES.find((item) => item.chip === options.sizePreset) || PRINTED_NAPKIN_SIZES[0];
-    const unit = getNapkinUnitPrice(size.id, qty);
+    const unit = SHOW_PRINTED_NAPKIN_PRICES ? getNapkinUnitPrice(size.id, qty) : null;
     return applyQuoteMarket({
       moduleId: catalogItem.moduleId,
       productId: catalogItem.id,
@@ -587,7 +598,7 @@ export function buildCatalogQuoteLine(catalogItem, options = {}) {
       href: catalogItem.href,
       qty,
       unitPrice: unit,
-      lineTotal: getNapkinLineTotal(size.id, qty),
+      lineTotal: SHOW_PRINTED_NAPKIN_PRICES ? getNapkinLineTotal(size.id, qty) : null,
       image: options.image || catalogItem.image || null,
       images: options.image ? [options.image] : (catalogItem.images || (catalogItem.image ? [catalogItem.image] : [])),
       summary: [size.chip, options.print || PRINTED_NAPKIN_PRINT[0], options.design].filter(Boolean).join(' · '),
@@ -822,36 +833,36 @@ export function repriceQuoteLine(line, qty) {
     );
     return next ? { ...next, id: line.id } : { ...line, qty };
   }
-  if (line.market === 'uk' && line.moduleId === 'printed-napkins') {
-    const size = PRINTED_NAPKIN_SIZES.find((item) => item.chip === line.options?.sizePreset) || PRINTED_NAPKIN_SIZES[0];
+  if (line.moduleId === 'printed-napkins') {
     const nextQty = Math.max(PRINTED_NAPKIN_MIN, Number(qty) || PRINTED_NAPKIN_MIN);
-    return {
+    const size = PRINTED_NAPKIN_SIZES.find((item) => item.chip === line.options?.sizePreset) || PRINTED_NAPKIN_SIZES[0];
+    return stripPrintedNapkinPrice({
       ...line,
       qty: nextQty,
-      unitPrice: getNapkinUnitPrice(size.id, nextQty),
-      lineTotal: getNapkinLineTotal(size.id, nextQty),
-    };
+      unitPrice: SHOW_PRINTED_NAPKIN_PRICES ? getNapkinUnitPrice(size.id, nextQty) : null,
+      lineTotal: SHOW_PRINTED_NAPKIN_PRICES ? getNapkinLineTotal(size.id, nextQty) : null,
+    });
   }
-  if (line.market === 'uk' && (line.options?.napkinPrice === 'standard' || line.options?.napkinPrice === 'cocktail')) {
+  if (line.options?.napkinPrice === 'standard' || line.options?.napkinPrice === 'cocktail') {
     const sizeId = line.options.napkinPrice === 'cocktail' ? '10x10' : '10x20';
     const nextQty = Math.max(1, Number(qty) || 1);
-    return {
+    return stripPrintedNapkinPrice({
       ...line,
       qty: nextQty,
-      unitPrice: getNapkinUnitPrice(sizeId, nextQty),
-      lineTotal: getNapkinLineTotal(sizeId, nextQty),
-    };
+      unitPrice: SHOW_PRINTED_NAPKIN_PRICES ? getNapkinUnitPrice(sizeId, nextQty) : null,
+      lineTotal: SHOW_PRINTED_NAPKIN_PRICES ? getNapkinLineTotal(sizeId, nextQty) : null,
+    });
   }
   if (line.moduleId === 'pocket-napkins') {
     const nextQty = pocketQuantity(qty);
-    const lineTotal = getPocketNapkinLineTotal(nextQty);
-    return {
+    const lineTotal = SHOW_PRINTED_NAPKIN_PRICES ? getPocketNapkinLineTotal(nextQty) : null;
+    return stripPrintedNapkinPrice({
       ...line,
       id: line.id,
       qty: nextQty,
-      unitPrice: lineTotal / nextQty,
+      unitPrice: lineTotal == null ? null : lineTotal / nextQty,
       lineTotal,
-    };
+    });
   }
   if (line.moduleId === 'business-cards') {
     const safeQty = Math.max(1, Number(qty) || 1);
@@ -879,6 +890,7 @@ function quoteMoney(amount, currency) {
 }
 
 export function formatQuoteMessage(items, notes) {
+  items = items.map(stripPrintedNapkinPrice);
   const uk = isUkDeliveryQuote(items);
   const lines = items.map((item, index) => {
     const currency = item.currency === 'GBP' ? 'GBP' : 'EUR';

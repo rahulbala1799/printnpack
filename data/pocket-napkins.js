@@ -1,6 +1,6 @@
 /** Printed pocket napkins. Every total is the 10 × 10 cm cocktail napkin total plus 10%. */
 
-import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_QTY, getNapkinLineTotal } from './printed-napkins';
+import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_QTY, SHOW_PRINTED_NAPKIN_PRICES, getNapkinLineTotal } from './printed-napkins';
 
 export const POCKET_NAPKIN_PATH = '/pocket-napkins-ireland';
 export const POCKET_NAPKIN_PRODUCT_ID = 'pocket-napkins';
@@ -106,11 +106,13 @@ export function formatPocketEuro(value) {
 export const POCKET_NAPKIN_FAQS = [
   {
     q: 'How much are printed pocket napkins?',
-    a: 'Pocket napkins are priced at 10% above the 10 × 10 cm cocktail napkin, ex VAT. 25 are €36.03. 100 are €92.40. 500 are €286.00. 1,000 are €478.50. 10,000 are €2,860.00. The full table is on this page. The order total is the price.',
+    a: SHOW_PRINTED_NAPKIN_PRICES
+      ? 'Pocket napkins are priced at 10% above the 10 × 10 cm cocktail napkin, ex VAT. 25 are €36.03. 100 are €92.40. 500 are €286.00. 1,000 are €478.50. 10,000 are €2,860.00. The full table is on this page. The order total is the price.'
+      : 'Choose the quantity and send the quote. We price pocket napkins before printing. The minimum is 25.',
   },
   {
     q: 'Why do pocket napkins cost more than cocktail napkins?',
-    a: 'A pocket napkin is folded to hold a fork and knife. The price is the cocktail napkin price plus 10% at the same quantity. Full colour and 1 colour use the same price.',
+    a: 'A pocket napkin is folded to hold a fork and knife. Send a quote and we will price it. Full colour and 1 colour are quoted the same way.',
   },
   {
     q: 'What is a pocket napkin?',

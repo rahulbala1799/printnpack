@@ -18,9 +18,9 @@ const WEDDING_IMAGE = '/images/wedding/wedding-napkins-20x20-airlaid-bar-ireland
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: 'Premium Linen-Feel Napkins Ireland: Sizes, From €0.24',
+  headline: 'Premium Linen-Feel Napkins Ireland: Sizes and Quotes',
   description:
-    'How to buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from €0.24 and from 25. The price depends on the quantity and the design.',
+    'How to buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. We price the quote. The price depends on the quantity and the design.',
   image: `${siteUrl}${HERO_IMAGE}`,
   author: { '@type': 'Organization', name: 'PrintNPack Ireland', url: siteUrl },
   publisher: {
@@ -66,7 +66,7 @@ const faqLd = {
       name: 'How much do linen-feel napkins cost in Ireland?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'From €0.24. The price depends on the quantity and the design. Add the size and quantity to the quote and we confirm it before printing.',
+        text: 'Add the size and quantity to the quote and we price it before printing.',
       },
     },
     {
@@ -82,7 +82,7 @@ const faqLd = {
       name: 'How do linen-feel napkins differ from 10 × 10 cm cocktail paper napkins?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Linen-feel napkins include a 10 × 10 cm cocktail size, plus 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25 and from €0.24. The separate cocktail napkin page is the white 10 × 10 cm napkin, open 20 × 40 cm, from 50, with no price on the page.',
+        text: 'Linen-feel napkins include a 10 × 10 cm cocktail size, plus 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. We price the quote. The separate cocktail napkin page is the white 10 × 10 cm napkin, open 20 × 40 cm, from 50, with no price on the page.',
       },
     },
   ],
@@ -120,9 +120,9 @@ const foldRows = [
 
 export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
   const title =
-    'Premium Linen-Feel Napkins Ireland: Sizes, From €0.24';
+    'Premium Linen-Feel Napkins Ireland: Sizes and Quotes';
   const description =
-    'Buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from €0.24 and from 25. The price depends on the quantity and the design.';
+    'Buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. We price the quote. The price depends on the quantity and the design.';
 
   return (
     <Layout>
@@ -193,7 +193,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
         </div>
 
         <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 leading-tight mb-6">
-          Premium Linen-Feel Napkins Ireland: five sizes, from €0.24
+          Premium Linen-Feel Napkins Ireland: five sizes. We price the quote
         </h1>
 
         <div className="grid grid-cols-3 gap-3 mb-8">
@@ -241,7 +241,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
             <Link href={HUB_HREF} className="text-blue-600 hover:underline">
               premium linen-feel napkins in Ireland
             </Link>{' '}
-            — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from €0.24 and from 25.
+            — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. We price the quote.
             The price depends on the quantity and the design. The separate cocktail napkin page stays up for the white 10 × 10 cm napkin.
           </p>
 
@@ -315,7 +315,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
             <strong>10 × 20, 12 × 20 and 15 × 20 cm</strong> cover cafés, lunch service and restaurant covers.
           </p>
           <p className="text-slate-700 leading-relaxed mb-8">
-            <strong>20 × 20 cm</strong> is the dinner and wedding size. From €0.24, and the price depends on the quantity and the design.
+            <strong>20 × 20 cm</strong> is the dinner and wedding size. Send a quote and we will price it.
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
@@ -350,7 +350,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
           </h2>
           <p className="text-slate-700 leading-relaxed mb-4">
             Minimum order is <strong>25 napkins</strong>. Pricing starts at{' '}
-            <strong>€0.24</strong>. The price depends on the quantity and the design.
+            <strong>priced on the quote</strong>. Choose the size and quantity and we will price it.
             Add the size and quantity on the product page and we confirm it before printing.
           </p>
           <p className="text-slate-700 leading-relaxed mb-8">
@@ -359,7 +359,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
             <Link href="/blog/custom-printed-napkins" className="text-blue-600 hover:underline">
               custom printed napkins
             </Link>{' '}
-            line (10 × 10 cm closed). Linen-feel is the same family of sizes, from 25, with a starting price of €0.24.
+            line (10 × 10 cm closed). Linen-feel is the same family of sizes, from 25, and we price the quote.
           </p>
 
           <h2 className="text-2xl font-bold text-slate-900 mt-10 mb-4">
@@ -410,7 +410,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
             <li>Choose size — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm</li>
             <li>Pick colour (white, cream, black, company blue or custom) and fold style</li>
             <li>Decide plain airlaid or up to 4-colour logo print</li>
-            <li>Order from 25. The price starts at €0.24 and depends on the quantity and the design</li>
+            <li>Order from 25. We price the quote from the size and quantity</li>
             <li>
               Order via the{' '}
               <Link href={HUB_HREF} className="text-blue-600 hover:underline">
@@ -424,7 +424,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
           <div className="bg-slate-900 rounded-xl p-6 mb-8 text-white not-prose">
             <p className="font-semibold mb-1">Ready to order linen-feel napkins?</p>
             <p className="text-slate-400 text-sm mb-4">
-              Five sizes, from €0.24 and from 25. The price depends on the quantity and the design.
+              Five sizes, from 25. We price the quote. The price depends on the quantity and the design.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link
@@ -465,7 +465,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
               },
               {
                 q: 'How much do linen-feel napkins cost in Ireland?',
-                a: 'From €0.24. The price depends on the quantity and the design. Add the size and quantity to the quote and we confirm it before printing.',
+                a: 'Add the size and quantity to the quote and we price it before printing.',
               },
               {
                 q: 'Can I print a logo on airlaid linen-feel napkins?',
@@ -473,7 +473,7 @@ export default function PremiumLinenFeelNapkinsIrelandSizesBuyingGuide() {
               },
               {
                 q: 'How do linen-feel napkins differ from 10 × 10 cm cocktail paper napkins?',
-                a: 'Linen-feel napkins include a 10 × 10 cm cocktail size, plus 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25 and from €0.24. The separate cocktail napkin page is the white 10 × 10 cm napkin, from 50, with no price on the page.',
+                a: 'Linen-feel napkins include a 10 × 10 cm cocktail size, plus 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. We price the quote. The separate cocktail napkin page is the white 10 × 10 cm napkin, from 50, with no price on the page.',
               },
             ].map(({ q, a }) => (
               <div key={q} className="border-l-4 border-slate-400 pl-5">

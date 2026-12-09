@@ -247,7 +247,7 @@ export default function CustomNapkinsUkIrelandEurope() {
             <p className="text-gray-600 leading-relaxed">
               PrintNPack prints them in Ireland and delivers across the island, into the UK, and to EU addresses
               on request. If you already know the spec you need, start with{' '}
-              <Link href="/custom-printed-napkins-uk" className="text-amber-600 hover:underline">UK napkin prices in GBP</Link>
+              <Link href="/custom-printed-napkins-uk" className="text-amber-600 hover:underline">UK napkin quotes</Link>
               {', '}
               <Link href="/custom-printed-napkins" className="text-amber-600 hover:underline">printed napkins</Link>
               {' '}or{' '}
@@ -340,7 +340,7 @@ export default function CustomNapkinsUkIrelandEurope() {
             <p className="text-gray-600 leading-relaxed">
               <strong>Linen-feel napkins</strong> use airlaid paper with a cloth-like texture. They are thicker,
               more absorbent, and photograph like fabric — which is why hotels from Dublin to Amsterdam specify
-              them for restaurants and events. They start from €0.24. The price depends on the quantity and the design.{' '}
+              them for restaurants and events. Choose a size and quantity and we will price the quote.{' '}
               <Link href="/custom-printed-napkins" className="text-amber-600 hover:underline">
                 View linen-feel napkins
               </Link>
@@ -507,7 +507,7 @@ export default function CustomNapkinsUkIrelandEurope() {
                   </tr>
                   <tr className="bg-gray-50">
                     <td className="px-4 py-3 font-medium text-gray-900">Premium linen-feel napkins</td>
-                    <td className="px-4 py-3 text-gray-600">From €0.24</td>
+                    <td className="px-4 py-3 text-gray-600">Priced on the quote</td>
                     <td className="px-4 py-3 text-gray-600">25</td>
                   </tr>
                   <tr className="bg-white">

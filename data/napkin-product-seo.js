@@ -1,10 +1,10 @@
 import { NAPKIN_FAQS } from './napkin-faq';
-import { PRINTED_NAPKIN_FAQS } from './printed-napkins';
+import { PRINTED_NAPKIN_FAQS, SHOW_PRINTED_NAPKIN_PRICES } from './printed-napkins';
 
 const byId = (id) => NAPKIN_FAQS.find((faq) => faq.id === id);
 
 const SHARED_LINKS = [
-  { href: '/pocket-napkins-ireland', label: 'Pocket Napkins', desc: 'Cutlery pocket napkins, cocktail price plus 10%' },
+  { href: '/pocket-napkins-ireland', label: 'Pocket Napkins', desc: 'Cutlery pocket napkins. Send a quote' },
   { href: '/napkins-ireland', label: 'Napkins Ireland', desc: 'Complete napkin printing hub' },
   { href: '/napkin-faq-ireland', label: 'Napkin FAQ', desc: '25+ instant answers' },
   { href: '/blog/custom-printed-napkins', label: 'Custom Printed Napkins', desc: '10 × 10 cm cocktail, wedding napkins and kraft, from 50' },
@@ -72,14 +72,15 @@ export const NAPKIN_PRODUCT_SEO = {
   },
   'premium-linen-feel-napkins': {
     title: 'Custom Printed Napkins | Personalised Napkins Ireland | Print n Pack',
-    description:
-      'Custom printed napkins, printed in Ireland and shipped across Ireland and Europe. 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. 500 napkins from €240 ex VAT. Quote on this page.',
+    description: SHOW_PRINTED_NAPKIN_PRICES
+      ? 'Custom printed napkins, printed in Ireland and shipped across Ireland and Europe. 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. 500 napkins from €240 ex VAT. Quote on this page.'
+      : 'Custom printed napkins, printed in Ireland and shipped across Ireland and Europe. 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. Send a quote and we will price it.',
     keywords: 'custom printed napkins, custom printed napkins ireland, printed napkins ireland, personalised napkins ireland, branded napkins, cocktail napkins, napkin printing ireland, restaurant napkins, custom napkins europe, 500 napkins',
     h1: 'Custom Printed Napkins',
-    intro: 'Custom printed napkins with your logo. We print them in Ashbourne, Co. Meath, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25. 500 napkins are €240 ex VAT for the larger sizes.',
-    price: '0.24',
-    lowPrice: '0.24',
-    highPrice: '1.31',
+    intro: SHOW_PRINTED_NAPKIN_PRICES
+      ? 'Custom printed napkins with your logo. We print them in Ashbourne, Co. Meath, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25. 500 napkins are €240 ex VAT for the larger sizes.'
+      : 'Custom printed napkins with your logo. We print them in Ashbourne, Co. Meath, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25. Send the size and quantity and we will price it.',
+    ...(SHOW_PRINTED_NAPKIN_PRICES ? { price: '0.24', lowPrice: '0.24', highPrice: '1.31' } : {}),
     productFaqs: PRINTED_NAPKIN_FAQS,
     relatedLinks: [
       { href: '/products/cocktail-napkins', label: 'Cocktail Napkins', desc: 'The 10 × 10 cm cocktail napkin page' },

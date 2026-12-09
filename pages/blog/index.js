@@ -270,7 +270,7 @@ const posts = [
     title:
       'Pocket Napkins Ireland: Cutlery Pocket Fold, MOQ & Price Buying Guide',
     excerpt:
-      'How to buy printed pocket napkins in Ireland — linen-feel cutlery pocket fold, MOQ from 25, priced 10% above 10 × 10 cm cocktail napkins from €36.03 ex VAT, with nationwide delivery from Ashbourne for restaurants, hotels and Christmas tables.',
+      'How to buy printed pocket napkins in Ireland — linen-feel cutlery pocket fold, MOQ from 25, send a quote and we will price it, with nationwide delivery from Ashbourne for restaurants, hotels and Christmas tables.',
     date: '2026-11-18',
     readTime: '8 min read',
     image: '/images/pocket-napkins/pocket-napkin-riverdale-christmas-ireland.jpg',
@@ -664,7 +664,7 @@ const posts = [
     slug: 'premium-linen-feel-napkins-ireland-sizes-buying-guide',
     title: 'Premium Linen-Feel Napkins Ireland: 25×25–48×48 cm Sizes & MOQ Buying Guide',
     excerpt:
-      'How to buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from €0.24 and from 25. The price depends on the quantity and the design.',
+      'How to buy premium linen-feel napkins in Ireland — 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm, from 25. Send a quote and we will price it.',
     date: '2026-10-16',
     readTime: '8 min read',
     image: '/images/products/premium-linen-feel-napkins/airlaid-kinetic-labs-ireland.jpg',

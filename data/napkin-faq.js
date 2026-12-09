@@ -1,3 +1,9 @@
+import { SHOW_PRINTED_NAPKIN_PRICES } from './printed-napkins';
+
+const LINEN_PRICE_ANSWER = SHOW_PRINTED_NAPKIN_PRICES
+  ? 'Linen-feel napkins start from €0.24. The price depends on the quantity and the design. The minimum is 25 napkins.'
+  : 'Choose the size and quantity and send the quote. We price linen-feel napkins before printing. The minimum is 25 napkins.';
+
 export const NAPKIN_FAQ_CATEGORIES = [
   { id: 'pricing', label: 'Pricing & budget', description: 'Costs, MOQs, and what affects napkin prices' },
   { id: 'turnaround', label: 'Turnaround & delivery', description: 'Production time, weekly delivery, and collection' },
@@ -14,7 +20,7 @@ export const NAPKIN_FAQS = [
     category: 'pricing',
     q: 'How much do printed napkins cost in Ireland?',
     subtitle: 'Understanding napkin pricing for your budget',
-    a: 'Linen-feel napkins start from €0.24. The price depends on the quantity and the design. The minimum is 25 napkins.',
+    a: LINEN_PRICE_ANSWER,
     link: { href: '/custom-printed-napkins', label: 'Get a napkin quote' },
   },
   {
@@ -30,7 +36,9 @@ export const NAPKIN_FAQS = [
     category: 'pricing',
     q: 'How much do linen-feel napkins cost?',
     subtitle: 'Premium airlaid napkin pricing',
-    a: 'Linen-feel napkins start from €0.24. The price depends on the quantity and the design. The minimum is 25 napkins, in 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm.',
+    a: SHOW_PRINTED_NAPKIN_PRICES
+      ? 'Linen-feel napkins start from €0.24. The price depends on the quantity and the design. The minimum is 25 napkins, in 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm.'
+      : 'Choose the size and quantity and send the quote. We price linen-feel napkins before printing. The minimum is 25 napkins, in 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm.',
     link: { href: '/custom-printed-napkins', label: 'View linen-feel napkins' },
   },
   {

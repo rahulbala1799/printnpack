@@ -1,4 +1,6 @@
-/** Christmas napkin showcase. Same linen-feel stock, sizes and prices as custom printed napkins. Artwork files can be swapped when final designs arrive. */
+import { SHOW_PRINTED_NAPKIN_PRICES } from './printed-napkins';
+
+/** Christmas napkin showcase. Same linen-feel stock and sizes as custom printed napkins. Artwork files can be swapped when final designs arrive. Rates stay in the printed-napkin data. */
 
 export const CHRISTMAS_NAPKIN_PATH = '/christmas-napkins-ireland';
 export const CHRISTMAS_NAPKIN_PRODUCT_ID = 'christmas-napkins';
@@ -66,7 +68,9 @@ export const CHRISTMAS_NAPKIN_DESIGNS = [
 export const CHRISTMAS_NAPKIN_FAQS = [
   {
     q: 'Are Christmas napkins the same price as your other printed napkins?',
-    a: 'Yes. Christmas napkins use the same linen-feel airlaid, the same sizes and the same prices as custom printed napkins. From €0.24 ex VAT. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size.',
+    a: SHOW_PRINTED_NAPKIN_PRICES
+      ? 'Yes. Christmas napkins use the same linen-feel airlaid, the same sizes and the same prices as custom printed napkins. From €0.24 ex VAT. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size.'
+      : 'Yes. Christmas napkins use the same linen-feel airlaid and the same sizes as custom printed napkins. Choose the size and quantity and send the quote. We price it before printing.',
   },
   {
     q: 'Can I send my own Christmas design?',

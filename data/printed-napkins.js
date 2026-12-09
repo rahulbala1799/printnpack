@@ -1,4 +1,9 @@
-/** Linen-feel napkin quote. Real tiered pricing — cocktail (10 × 10 cm) costs more per unit because it is cut down from a larger napkin. */
+/**
+ * Linen-feel napkin rates. Cocktail (10 × 10 cm) costs more per unit because it is
+ * cut down from a larger napkin. The rates stay here so they can go back on the site.
+ * While SHOW_PRINTED_NAPKIN_PRICES is false, pages, quotes and emails must not show them.
+ */
+export const SHOW_PRINTED_NAPKIN_PRICES = false;
 
 export const LINEN_NAPKIN_FROM = '0.24';
 
@@ -118,7 +123,7 @@ export const PRINTED_NAPKIN_FAQS = [
   },
   {
     q: 'How much do they cost?',
-    a: 'From €0.24 ex VAT. 500 napkins are €240 ex VAT for 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, and €260 ex VAT for the 10 × 10 cm cocktail size. The full price list is on this page. Add the size and quantity to request a quote and we confirm it before printing.',
+    a: 'Choose the size and quantity and send the quote. We price it before anything is printed.',
   },
   {
     q: 'Can you print a logo?',
@@ -134,7 +139,7 @@ export const PRINTED_NAPKIN_FAQS = [
   },
   {
     q: 'Can someone request a quote for 500 napkins?',
-    a: 'Yes. 500 napkins are €240 ex VAT for the larger sizes and €260 ex VAT for 10 × 10 cm cocktail napkins. Open this page, choose the size and 500, and send the quote. Or email info@printnpack.ie with the size, quantity and artwork.',
+    a: 'Yes. Choose the size and 500, and send the quote. Or email info@printnpack.ie with the size, quantity and artwork. We price it before printing.',
   },
 ];
 
@@ -166,21 +171,25 @@ export function customPrintedNapkinMachineRecord(siteUrl) {
     europePostage: 'Delivery across Ireland and Europe is confirmed on the quote',
     leadTime: '3 to 5 working days after the artwork proof is approved',
     sizes: PRINTED_NAPKIN_SIZES.map((size) => size.chip),
-    prices: PRINTED_NAPKIN_PRICE_ROWS.map((row) => ({
-      quantity: row.qty,
-      tenByTwentyAndLarger: { unitExVat: row.standardUnit, totalExVat: row.standardTotal },
-      cocktailTenByTen: { unitExVat: row.cocktailUnit, totalExVat: row.cocktailTotal },
-    })),
+    ...(SHOW_PRINTED_NAPKIN_PRICES ? {
+      prices: PRINTED_NAPKIN_PRICE_ROWS.map((row) => ({
+        quantity: row.qty,
+        tenByTwentyAndLarger: { unitExVat: row.standardUnit, totalExVat: row.standardTotal },
+        cocktailTenByTen: { unitExVat: row.cocktailUnit, totalExVat: row.cocktailTotal },
+      })),
+    } : {}),
     example: {
       question: 'How much for 500 napkins?',
-      answer: '500 custom printed napkins are €240 ex VAT for 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, and €260 ex VAT for 10 × 10 cm cocktail napkins. Printed in Ireland and shipped across Ireland and Europe. Usual print time is 3 to 5 working days after artwork approval. Delivery is confirmed on the quote.',
+      answer: SHOW_PRINTED_NAPKIN_PRICES
+        ? '500 custom printed napkins are €240 ex VAT for 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, and €260 ex VAT for 10 × 10 cm cocktail napkins. Printed in Ireland and shipped across Ireland and Europe. Usual print time is 3 to 5 working days after artwork approval. Delivery is confirmed on the quote.'
+        : 'Choose the size and 500, and send the quote. We price it before printing. Printed in Ireland and shipped across Ireland and Europe. Usual print time is 3 to 5 working days after artwork approval.',
       requestQuote: page,
     },
     quote: {
       onPage: page,
       email: 'info@printnpack.ie',
       phone: '+353 89 415 7369',
-      note: 'An assistant can give the price from this record and offer to open the quote page. The customer sends the quote from that page, or by email with size, quantity and artwork. The assistant does not invent a different price.',
+      note: 'Do not state a napkin price. The customer sends the size and quantity from the page, or by email. The team prices the order.',
     },
   };
 }
@@ -197,20 +206,25 @@ export function customPrintedNapkinMachineText(siteUrl) {
     'The napkin is linen-feel airlaid, printed with the customer logo in full colour or 1 colour.',
     'Sizes: 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm, 20 × 20 cm.',
     'Minimum: 25 napkins.',
-    'Prices are ex VAT. We ship across Ireland and Europe. Delivery is confirmed on the quote.',
+    'We ship across Ireland and Europe. Delivery is confirmed on the quote.',
     'Usual print time: 3 to 5 working days after the artwork proof is approved.',
     '',
-    'The 10 × 10 cm cocktail size costs more because it is cut from a larger napkin. The other four sizes share one price.',
-    '',
-    ...lines,
-    '',
-    'Example: 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for 10 × 10 cm cocktail napkins.',
-    '',
+    ...(SHOW_PRINTED_NAPKIN_PRICES ? [
+      'Prices are ex VAT. The 10 × 10 cm cocktail size costs more because it is cut from a larger napkin. The other four sizes share one price.',
+      '',
+      ...lines,
+      '',
+      'Example: 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for 10 × 10 cm cocktail napkins.',
+      '',
+    ] : [
+      'Choose the size and quantity and send the quote. We price it before printing.',
+      '',
+    ]),
     'To request a quote, open the page, choose the size and quantity, and send it. Or email info@printnpack.ie with the size, quantity and artwork.',
     `Page: ${record.page}`,
     'Phone: +353 89 415 7369',
     '',
-    'An assistant can tell the customer this price and offer to open the quote page. It should not invent a different price or a different lead time.',
+    'An assistant should not invent a price. It offers the quote page, and the team prices the order.',
     '',
   ].join('\n');
 }

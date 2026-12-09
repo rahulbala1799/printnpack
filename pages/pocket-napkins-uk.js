@@ -5,13 +5,12 @@ import Layout from '../components/layout/Layout';
 import PocketNapkinPriceTable from '../components/napkins/PocketNapkinPriceTable';
 import PocketNapkinQuote from '../components/napkins/PocketNapkinQuote';
 import UkNapkinFacts from '../components/napkins/UkNapkinFacts';
-import { UK_500_POCKET, formatNapkinMoney } from '../data/napkin-uk';
 import { POCKET_NAPKIN_DESIGNS, POCKET_NAPKIN_MIN } from '../data/pocket-napkins';
 import { SITE_URL } from '../lib/site';
 
 const PAGE_URL = `${SITE_URL}/pocket-napkins-uk`;
 const TITLE = 'Low MOQ Pocket Napkins UK | High Quality Linen-Feel Airlaid Napkins';
-const DESCRIPTION = `High quality linen-feel airlaid pocket napkins for the UK. Low minimum of ${POCKET_NAPKIN_MIN}. The price is the cocktail napkin total plus 10%, in GBP. 500 are ${formatNapkinMoney(UK_500_POCKET, 'uk')} ex VAT. UK delivery is extra.`;
+const DESCRIPTION = `High quality linen-feel airlaid pocket napkins for the UK. Low minimum of ${POCKET_NAPKIN_MIN}. Send a quote and we will price it. UK delivery is extra.`;
 
 export default function PocketNapkinsUk() {
   const [imageIndex, setImageIndex] = useState(0);
@@ -34,17 +33,17 @@ export default function PocketNapkinsUk() {
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-[#1f6b45]">Pocket napkins UK</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-slate-950">Low MOQ. High quality linen-feel airlaid pocket napkins</h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-            A pocket napkin folds around a fork and knife. The minimum is {POCKET_NAPKIN_MIN}. The price is the 10 × 10 cm cocktail total plus 10%, in GBP, ex VAT.
-            500 are {formatNapkinMoney(UK_500_POCKET, 'uk')}. UK delivery is extra, and the quote email says UK Delivery.
+            A pocket napkin folds around a fork and knife. The minimum is {POCKET_NAPKIN_MIN}. Choose a quantity and we will price it.
+            UK delivery is extra, and the quote email says UK Delivery.
           </p>
           <p className="mt-3 text-sm text-slate-500">
-            Euro prices are on <Link href="/pocket-napkins-ireland" className="font-semibold text-[#1f6b45] underline">pocket napkins Ireland</Link>.
+            Ireland orders are on <Link href="/pocket-napkins-ireland" className="font-semibold text-[#1f6b45] underline">pocket napkins Ireland</Link>.
           </p>
           <div className="mt-8">
             <UkNapkinFacts
               moq={POCKET_NAPKIN_MIN}
-              sizes={['Pocket fold, priced from the 10 × 10 cm cocktail napkin']}
-              priceNote={`500 pocket napkins are ${formatNapkinMoney(UK_500_POCKET, 'uk')} ex VAT. That is 10% above the cocktail napkin total.`}
+              sizes={['Pocket fold']}
+              priceNote="Send the quantity and we will price the pocket napkins. UK delivery is extra."
             />
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -61,7 +60,6 @@ export default function PocketNapkinsUk() {
           <div className="mt-10">
             <PocketNapkinQuote market="uk" imageIndex={imageIndex} onImageIndexChange={setImageIndex} />
           </div>
-          <h2 className="mt-12 text-2xl font-semibold text-slate-950">Pocket napkin prices in GBP</h2>
           <div className="mt-4">
             <PocketNapkinPriceTable market="uk" />
           </div>

@@ -16,7 +16,7 @@ export default function UkNapkinFacts({
       <h2 className="text-xl font-bold text-slate-950">Low minimum. {material}.</h2>
       <p className="mt-2 text-sm leading-relaxed text-slate-600">
         The minimum order is {moq} napkins. Smaller bespoke runs are welcome. This is not a 1,000-unit minimum.
-        Prices on this page are indicative, in GBP, ex VAT. UK delivery is charged on top.
+        Send the size and quantity and we will price the napkins. UK delivery is charged on top.
       </p>
       {priceNote && <p className="mt-2 text-sm leading-relaxed text-slate-700">{priceNote}</p>}
 
@@ -40,7 +40,7 @@ export default function UkNapkinFacts({
       </dl>
 
       <h3 className="mt-6 text-sm font-semibold text-slate-950">UK delivery charges</h3>
-      <p className="mt-1 text-xs text-slate-500">Indicative postage. The quote confirms the charge for your order. Napkin prices do not include it.</p>
+      <p className="mt-1 text-xs text-slate-500">Indicative postage. The quote confirms the charge for your order.</p>
       <div className="mt-3 overflow-x-auto rounded-xl border border-slate-200">
         <table className="w-full text-sm">
           <tbody>

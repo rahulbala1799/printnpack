@@ -135,7 +135,7 @@ export default function PersonalisedNapkinsIrelandGuide() {
             and look significantly more upscale — popular for hotels, fine dining, and wedding receptions.
             Order them as{' '}
             <Link href="/custom-printed-napkins" className="text-amber-600 hover:underline">personalised napkins</Link>.
-            From €0.24. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 for the 10 × 10 cm cocktail size.
+            Choose the size and quantity and send a quote. We will price the napkins.
           </p>
 
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">Branded napkins for restaurants and cafes</h2>
@@ -170,7 +170,7 @@ export default function PersonalisedNapkinsIrelandGuide() {
           <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">How much do personalised napkins cost?</h2>
           <p className="text-gray-600 leading-relaxed">
             <Link href="/custom-printed-napkins" className="text-amber-600 hover:underline">Personalised napkins</Link> start from 25.
-            500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 for the 10 × 10 cm cocktail size.
+            Choose the size and quantity and send a quote. We will price the napkins.
             The price depends on size and quantity, and we confirm it before printing.
           </p>
 

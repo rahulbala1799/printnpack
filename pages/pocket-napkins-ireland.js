@@ -10,25 +10,18 @@ import {
   POCKET_NAPKIN_FAQS,
   POCKET_NAPKIN_MIN,
   POCKET_NAPKIN_PATH,
-  POCKET_NAPKIN_PRICE_ROWS,
-  formatPocketEuro,
 } from '../data/pocket-napkins';
 import { SITE_URL } from '../lib/site';
 import { buildProductLd } from '../lib/schema';
 
 const PAGE_URL = `${SITE_URL}${POCKET_NAPKIN_PATH}`;
-const row = (qty) => POCKET_NAPKIN_PRICE_ROWS.find((item) => item.qty === qty);
-const fiveHundred = row(500);
-const twentyFive = row(25);
-const oneThousand = row(1000);
-const tenThousand = row(10000);
 
 const TITLE = 'Pocket Napkins Ireland | Printed Cutlery Pocket Napkins | Print n Pack';
-const DESCRIPTION = `Printed pocket napkins in Ireland for restaurants, hotels and Christmas tables. Folded to hold a fork and knife. 500 are ${formatPocketEuro(fiveHundred.total)} ex VAT, 10% above our cocktail napkin. From ${POCKET_NAPKIN_MIN}. Printed in Ashbourne.`;
+const DESCRIPTION = `Printed pocket napkins in Ireland for restaurants, hotels and Christmas tables. Folded to hold a fork and knife. From ${POCKET_NAPKIN_MIN}. Send a quote and we will price it. Printed in Ashbourne.`;
 
 const relatedLinks = [
-  { href: '/custom-printed-napkins', label: 'Custom Printed Napkins', desc: 'Cocktail and larger linen-feel napkins, from €0.24' },
-  { href: '/products/cocktail-napkins', label: 'Cocktail Napkins', desc: 'The 10 × 10 cm price that pocket napkins sit 10% above' },
+  { href: '/custom-printed-napkins', label: 'Custom Printed Napkins', desc: 'Cocktail and larger linen-feel napkins. Send a quote' },
+  { href: '/products/cocktail-napkins', label: 'Cocktail Napkins', desc: 'The 10 × 10 cm cocktail napkin' },
   { href: '/napkins-ireland', label: 'Napkins Ireland', desc: 'Cocktail, linen-feel and wholesale napkins' },
 ];
 
@@ -41,7 +34,6 @@ export default function PocketNapkinsIreland() {
     description: DESCRIPTION,
     image: `${SITE_URL}${POCKET_NAPKIN_DESIGNS[0].web}`,
     url: PAGE_URL,
-    price: tenThousand.unit.toFixed(2),
     category: 'Hospitality Products',
   });
 
@@ -106,20 +98,8 @@ export default function PocketNapkinsIreland() {
               A pocket napkin is folded so a fork and knife sit in the pocket, with your name on the front. Restaurants, hotels and Christmas tables use them in place of a loose napkin. We print them in Ashbourne, Co. Meath, and ship across Ireland and Europe. For UK delivery in pounds, use the <Link href="/pocket-napkins-uk" className="font-semibold text-[#1f6b45] underline">GBP pocket napkin page</Link>.
             </p>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">
-              The price is simple. Take the 10 × 10 cm cocktail napkin total for the same quantity and add 10%. {twentyFive.qty} pocket napkins are {formatPocketEuro(twentyFive.total)} ex VAT. 500 are {formatPocketEuro(fiveHundred.total)}. 1,000 are {formatPocketEuro(oneThousand.total)}.
+              Choose a quantity from {POCKET_NAPKIN_MIN} and send the quote. We price the pocket napkins before printing.
             </p>
-            <dl className="mt-6 grid grid-cols-3 gap-3">
-              {[
-                ['25', formatPocketEuro(twentyFive.total)],
-                ['500', formatPocketEuro(fiveHundred.total)],
-                ['1,000', formatPocketEuro(oneThousand.total)],
-              ].map(([label, price]) => (
-                <div key={label} className="rounded-2xl bg-slate-950 px-3 py-4 text-white">
-                  <dt className="text-xs uppercase tracking-wide text-slate-300">{label} napkins</dt>
-                  <dd className="mt-1 text-xl font-semibold">{price}</dd>
-                </div>
-              ))}
-            </dl>
           </div>
           <button type="button" onClick={() => setImageIndex(0)} className="overflow-hidden rounded-3xl bg-[#f3efe6] text-left">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -130,9 +110,9 @@ export default function PocketNapkinsIreland() {
 
       <section className="border-t border-slate-200 bg-[#f7f4ee] py-12 lg:py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-semibold tracking-tight text-slate-950">Pocket napkin price list</h2>
+          <h2 className="text-3xl font-semibold tracking-tight text-slate-950">Send a pocket napkin quote</h2>
           <p className="mt-3 max-w-3xl text-slate-600">
-            Prices are ex VAT. The pocket napkin column is the amount to pay. It is always 10% more than the cocktail napkin total beside it. Full colour and 1 colour are the same price. Another quantity uses the same rule.
+            Pick a quantity and a design. We price the order when we reply. Full colour and 1 colour are quoted the same way.
           </p>
           <div className="mt-8">
             <PocketNapkinPriceTable />

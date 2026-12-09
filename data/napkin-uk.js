@@ -1,6 +1,6 @@
 import { COCKTAIL_NAPKIN_PRODUCT } from './cocktail-napkins';
 import { getPocketNapkinLineTotal } from './pocket-napkins';
-import { LINEN_NAPKIN_FROM, PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_SIZES, getNapkinLineTotal } from './printed-napkins';
+import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_SIZES, getNapkinLineTotal } from './printed-napkins';
 import { getWeddingProduct } from './wedding-products';
 
 /** Same published rates as the euro price list, shown in pounds. Not a converted FX rate. */
@@ -24,7 +24,7 @@ export const UK_DELIVERY_EMAIL_BLOCK = [
   'UK DELIVERY',
   'This quote is for UK Delivery.',
   'Ship to the United Kingdom: England, Scotland, Wales or Northern Ireland.',
-  'Prices are in GBP (British pounds), ex VAT. The numbers match the published napkin rates, shown in pounds.',
+  'The napkin price is confirmed in the reply, in GBP (British pounds), ex VAT.',
   'UK delivery is not included in the napkin price. Indicative UK delivery:',
   '- Great Britain: £21 up to 2 kg, £23 up to 5 kg, £25 up to 10 kg, £27 up to 15 kg, £30 up to 20 kg.',
   '- Northern Ireland: from £9, the same as delivery within Ireland.',
@@ -39,7 +39,7 @@ export const UK_NAPKIN_PAGES = [
   {
     path: '/napkins-uk',
     title: 'Napkins UK',
-    desc: 'All personalised napkin pages, prices in GBP, UK delivery',
+    desc: 'All personalised napkin pages, UK delivery',
   },
   {
     path: '/custom-printed-napkins-uk',
@@ -54,7 +54,7 @@ export const UK_NAPKIN_PAGES = [
   {
     path: '/pocket-napkins-uk',
     title: 'Pocket napkins',
-    desc: 'Cutlery pocket, cocktail price plus 10%',
+    desc: 'Cutlery pocket, from 25',
   },
   {
     path: '/wedding-napkins-uk',
@@ -69,7 +69,7 @@ export const UK_NAPKIN_PAGES = [
   {
     path: '/christmas-napkins-uk',
     title: 'Christmas napkins',
-    desc: 'Festive pocket napkins, same price as pocket napkins',
+    desc: 'Festive pocket napkins, from 25',
   },
 ];
 
@@ -114,8 +114,6 @@ export function gbpLabel(text) {
   return String(text || '').replace(/€/g, '£');
 }
 
-const gbp = (value) => formatNapkinMoney(value, 'uk');
-
 function ukFaqs({ moq, sizes, priceAnswer }) {
   return [
     {
@@ -144,7 +142,7 @@ function ukFaqs({ moq, sizes, priceAnswer }) {
 export const UK_PRINTED_FAQS = ukFaqs({
   moq: PRINTED_NAPKIN_MIN,
   sizes: '10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm and 20 × 20 cm.',
-  priceAnswer: `Indicative prices are in GBP, ex VAT, from £${LINEN_NAPKIN_FROM}. 500 napkins are ${gbp(UK_500_STANDARD)} for 10 × 20 cm and larger, or ${gbp(UK_500_COCKTAIL)} for the 10 × 10 cm cocktail size. UK delivery is extra.`,
+  priceAnswer: 'Choose the size and quantity and send the quote. We price the napkins in GBP. UK delivery is extra.',
 });
 
 export const UK_COCKTAIL_NAPKIN_PRODUCT = {
@@ -154,14 +152,14 @@ export const UK_COCKTAIL_NAPKIN_PRODUCT = {
   market: 'uk',
   napkinPrice: 'cocktail',
   h1: 'Low MOQ. High quality linen-feel airlaid cocktail napkins',
-  tagline: 'From 50. Prices in GBP. UK delivery quoted on the order.',
+  tagline: 'From 50. We price the quote in GBP. UK delivery quoted on the order.',
   metaTitle: 'Low MOQ Cocktail Napkins UK | High Quality Linen-Feel Airlaid Napkins',
-  metaDescription: `High quality linen-feel airlaid cocktail napkins for the UK. Low minimum of 50. 10 × 10 cm closed, 20 × 40 cm open. 500 are ${gbp(UK_500_COCKTAIL)} ex VAT. UK delivery is extra.`,
+  metaDescription: 'High quality linen-feel airlaid cocktail napkins for the UK. Low minimum of 50. 10 × 10 cm closed, 20 × 40 cm open. Send a quote and we will price it. UK delivery is extra.',
   keywords: 'cocktail napkins uk, personalised napkins uk, linen feel napkins uk, airlaid napkins uk, low moq napkins, printed cocktail napkins uk, 10x10 napkins uk',
   sectionLabel: 'Napkins UK',
   sectionHref: '/napkins-uk',
   sectionName: 'Napkins UK',
-  ukPriceNote: `Indicative price is the 10 × 10 cm cocktail rate, in GBP, ex VAT. 500 are ${gbp(UK_500_COCKTAIL)}. UK delivery is extra.`,
+  ukPriceNote: 'Send the quantity and we will price the cocktail napkins in GBP. UK delivery is extra.',
   ukMaterial: 'High quality linen-feel airlaid',
   addedNote: 'Added. The quote email is marked UK Delivery, with the price in GBP.',
   related: [
@@ -172,11 +170,11 @@ export const UK_COCKTAIL_NAPKIN_PRODUCT = {
   ],
   relatedHub: { href: '/napkins-uk', label: 'All napkins UK' },
   intro:
-    'High quality linen-feel airlaid cocktail napkins, with a low minimum of 50. Closed, the napkin is 10 × 10 cm. Open, it is 20 × 40 cm. Prices on this page are in GBP. We print in Ashbourne, Ireland, and post to the UK.',
+    'High quality linen-feel airlaid cocktail napkins, with a low minimum of 50. Closed, the napkin is 10 × 10 cm. Open, it is 20 × 40 cm. Send a quote and we will price it in GBP. We print in Ashbourne, Ireland, and post to the UK.',
   faqs: ukFaqs({
     moq: 50,
     sizes: 'Closed 10 × 10 cm. Open 20 × 40 cm.',
-    priceAnswer: `The indicative price is the 10 × 10 cm cocktail rate, in GBP, ex VAT. 500 are ${gbp(UK_500_COCKTAIL)}. UK delivery is extra and is confirmed on the quote.`,
+    priceAnswer: 'Send the quantity and we will price the cocktail napkins in GBP. UK delivery is extra and is confirmed on the quote.',
   }),
 };
 
@@ -190,14 +188,14 @@ export const UK_WEDDING_NAPKIN_PRODUCT = {
   market: 'uk',
   napkinPrice: 'standard',
   h1: 'Low MOQ. High quality linen-feel airlaid wedding napkins',
-  tagline: 'From 50. Prices in GBP. Posted to the UK.',
+  tagline: 'From 50. We price the quote in GBP. Posted to the UK.',
   metaTitle: 'Low MOQ Wedding Napkins UK | High Quality Linen-Feel Airlaid Napkins',
-  metaDescription: `High quality linen-feel airlaid wedding napkins for UK weddings. Low minimum of 50. 20 × 20 cm and 10 × 20 cm. 500 are ${gbp(UK_500_STANDARD)} ex VAT. UK delivery is extra.`,
+  metaDescription: 'High quality linen-feel airlaid wedding napkins for UK weddings. Low minimum of 50. 20 × 20 cm and 10 × 20 cm. Send a quote and we will price it. UK delivery is extra.',
   keywords: 'wedding napkins uk, personalised wedding napkins uk, airlaid wedding napkins uk, linen feel napkins uk, low moq wedding napkins',
   sectionLabel: 'Napkins UK',
   sectionHref: '/napkins-uk',
   sectionName: 'Napkins UK',
-  ukPriceNote: `Indicative price is the linen-feel rate for 10 × 20 cm and larger, in GBP, ex VAT. 500 are ${gbp(UK_500_STANDARD)}. UK delivery is extra.`,
+  ukPriceNote: 'Send the size and quantity and we will price the wedding napkins in GBP. UK delivery is extra.',
   ukMaterial: 'High quality linen-feel airlaid',
   addedNote: 'Added. The quote email is marked UK Delivery, with the price in GBP.',
   relatedHub: { href: '/napkins-uk', label: 'All napkins UK' },
@@ -207,11 +205,11 @@ export const UK_WEDDING_NAPKIN_PRODUCT = {
     { id: 'kraft', name: 'Kraft wedding napkins', path: '/wedding-kraft-napkins-uk' },
   ],
   intro:
-    'High quality linen-feel airlaid wedding napkins, printed in full colour with names, a date or a monogram. The minimum is 50. Sizes are 20 × 20 cm and 10 × 20 cm. Prices are in GBP. We print in Ireland and post to England, Scotland, Wales and Northern Ireland.',
+    'High quality linen-feel airlaid wedding napkins, printed in full colour with names, a date or a monogram. The minimum is 50. Sizes are 20 × 20 cm and 10 × 20 cm. Send a quote and we will price it in GBP. We print in Ireland and post to England, Scotland, Wales and Northern Ireland.',
   faqs: ukFaqs({
     moq: 50,
     sizes: '20 × 20 cm and 10 × 20 cm.',
-    priceAnswer: `Indicative prices are in GBP, ex VAT. 500 napkins are ${gbp(UK_500_STANDARD)}, the same rate as our other linen-feel napkins at 10 × 20 cm and larger. UK delivery is extra.`,
+    priceAnswer: 'Send the size and quantity and we will price the wedding napkins in GBP. UK delivery is extra.',
   }),
 };
 
@@ -229,7 +227,7 @@ export const UK_KRAFT_NAPKIN_PRODUCT = {
   sectionLabel: 'Napkins UK',
   sectionHref: '/napkins-uk',
   sectionName: 'Napkins UK',
-  ukPriceNote: `Kraft print is confirmed in GBP on the quote. White linen-feel airlaid napkins are priced on the printed napkins page, from £${LINEN_NAPKIN_FROM}, and 500 are ${gbp(UK_500_STANDARD)}. UK delivery is extra on either.`,
+  ukPriceNote: 'Send the size and quantity and we will price the kraft napkins in GBP. UK delivery is extra.',
   ukMaterial: 'Unbleached kraft. White linen-feel airlaid is a separate napkin',
   addedNote: 'Added. The quote email is marked UK Delivery. The price is confirmed in GBP.',
   relatedHub: { href: '/napkins-uk', label: 'All napkins UK' },

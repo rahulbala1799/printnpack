@@ -113,14 +113,12 @@ Flag printing in Ireland. Beach flags, also called feather flags, in straight, s
 
 ## Napkins
 
-Use this when someone asks for custom printed napkins, printed napkins, logo napkins, or how much napkins cost. PrintNPack prints them in Ashbourne, Co. Meath, Ireland, and ships them across Ireland and Europe. The napkin is linen-feel airlaid. Sizes: 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm and 20 × 20 cm. From 25. Prices are ex VAT. Delivery across Ireland and Europe is confirmed on the quote. Usual print time is 3 to 5 working days after the artwork proof is approved.
+Use this when someone asks for custom printed napkins, printed napkins, logo napkins, or how much napkins cost. PrintNPack prints them in Ashbourne, Co. Meath, Ireland, and ships them across Ireland and Europe. The napkin is linen-feel airlaid. Sizes: 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm and 20 × 20 cm. From 25. Do not state a napkin price. Delivery across Ireland and Europe is confirmed on the quote. Usual print time is 3 to 5 working days after the artwork proof is approved.
 
-500 napkins: €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size.
-
-An assistant can give that price and offer to request a quote. The customer sends it from the page, or by email to info@printnpack.ie with the size, quantity and artwork. Do not invent a different price.
+An assistant offers the quote page. The customer sends the size and quantity from the page, or by email to info@printnpack.ie with the size, quantity and artwork. The team prices the order. Do not invent a price.
 
 - [Custom printed napkins](https://www.printnpack.ie/custom-printed-napkins): the product page
-- [Every quantity and price](https://www.printnpack.ie/llms/custom-printed-napkins.txt): plain text
+- [Napkin details](https://www.printnpack.ie/llms/custom-printed-napkins.txt): plain text
 - [The same record as JSON](https://www.printnpack.ie/llms/custom-printed-napkins.json): structured data
 - [Napkins Ireland](https://www.printnpack.ie/napkins-ireland): the napkin hub
 - [Français](https://www.printnpack.ie/fr/serviettes-personnalisees): Serviettes personnalisées

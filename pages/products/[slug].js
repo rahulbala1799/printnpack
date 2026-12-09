@@ -8,7 +8,7 @@ import CocktailNapkinConfigurator from '../../components/napkins/CocktailNapkinC
 import PrintedNapkinConfigurator from '../../components/napkins/PrintedNapkinConfigurator';
 import RelatedSeoLinks from '../../components/seo/RelatedSeoLinks';
 import { NAPKIN_PRODUCT_SEO } from '../../data/napkin-product-seo';
-import { PRINTED_NAPKIN_PRICE_ROWS } from '../../data/printed-napkins';
+import { PRINTED_NAPKIN_PRICE_ROWS, SHOW_PRINTED_NAPKIN_PRICES } from '../../data/printed-napkins';
 import { SITE_URL } from '../../lib/site';
 import { buildProductLd, parsePriceString, shippingFromLeadTime } from '../../lib/schema';
 
@@ -143,6 +143,8 @@ const ProductDetail = ({ product, relatedProducts }) => {
               <p className="text-gray-600 leading-relaxed mb-8">
                 Custom printed napkins for restaurants, cafés and caterers. We print them in Ashbourne, Co. Meath, Ireland, and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm or 20 × 20 cm, then full colour or 1 colour. The minimum is 25 napkins. The napkins are linen-feel airlaid, printed with your logo. Delivery is confirmed on the quote. Usual print time is 3 to 5 working days after the artwork proof is approved.
               </p>
+              {SHOW_PRINTED_NAPKIN_PRICES && (
+              <>
               <h3 className="text-lg font-semibold text-gray-900 mb-3">Prices, ex VAT</h3>
               <div className="mb-8 overflow-x-auto rounded-xl border border-gray-200 bg-white">
                 <table className="min-w-full text-sm">
@@ -164,6 +166,8 @@ const ProductDetail = ({ product, relatedProducts }) => {
                   </tbody>
                 </table>
               </div>
+              </>
+              )}
               <div className="grid gap-8 sm:grid-cols-2">
                 <div>
                   <h3 className="text-lg font-semibold text-gray-900 mb-3">What's included</h3>

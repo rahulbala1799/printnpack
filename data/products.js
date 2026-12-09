@@ -2102,9 +2102,9 @@ const products = [
     category: 'Hospitality Products',
     url: '/custom-printed-napkins',
     searchAliases: ['custom printed napkins', 'printed napkins', 'personalised napkins', 'branded napkins', 'logo napkins', 'linen feel napkins', 'linen-feel napkins'],
-    description: 'Custom printed napkins in 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm. From 25 napkins, from €0.24. The price is confirmed on the quote.',
+    description: 'Custom printed napkins in 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm. From 25 napkins. Send a quote and we will price it.',
     features: [
-      'From €0.24',
+      'Priced on the quote',
       '10 × 10 cm cocktail napkins',
       '10 × 20, 12 × 20, 15 × 20 and 20 × 20 cm',
       'Full colour or 1 colour',
@@ -2116,8 +2116,7 @@ const products = [
       { name: 'Material', value: 'Linen-feel airlaid' },
       { name: 'Sizes', value: '10 × 10 cm cocktail, 10 × 20 cm, 12 × 20 cm, 15 × 20 cm, 20 × 20 cm' },
       { name: 'Print', value: 'Full colour or 1 colour' },
-      { name: 'From', value: '€0.24' },
-      { name: 'Price', value: 'Depends on the quantity and the design' },
+      { name: 'Price', value: 'Confirmed on the quote' },
       { name: 'Minimum order', value: '25 napkins' },
     ],
     images: [
@@ -2135,7 +2134,7 @@ const products = [
       'Custom printed napkin with the Nova Dental logo',
     ],
     imageSrc: '/images/products/premium-linen-feel-napkins/airlaid-kinetic-labs-ireland.jpg',
-    price: 'From €0.24',
+    price: 'Priced on request',
     moq: 25,
     leadTime: 'Quoted with the order',
     weeklyDelivery: 'Our weekly delivery service is ideal for hospitality businesses that need a consistent supply of premium napkins. We establish a regular delivery schedule tailored to your needs, ensuring you always have sufficient stock without requiring large storage areas. Our account team monitors your usage patterns to optimize order quantities, helping you maintain efficiency and reduce costs. This reliable branded napkin service enhances your professional image while simplifying operations.'

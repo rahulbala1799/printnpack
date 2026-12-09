@@ -9,6 +9,7 @@ import {
   PRINTED_NAPKIN_PRINT,
   PRINTED_NAPKIN_QTY,
   PRINTED_NAPKIN_SIZES,
+  SHOW_PRINTED_NAPKIN_PRICES,
   getNapkinLineTotal,
   getNapkinUnitPrice,
 } from '../../data/printed-napkins';
@@ -19,7 +20,7 @@ export default function PrintedNapkinConfigurator({
   productId = 'premium-linen-feel-napkins',
   eyebrow = 'Napkin printing',
   heading = 'Custom printed napkins',
-  lead = 'Custom printed napkins with your logo. We print them in Ireland and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25 napkins, full colour or 1 colour. The napkins are linen-feel airlaid. 500 napkins are €240 ex VAT for 10 × 20 cm and larger, or €260 ex VAT for the 10 × 10 cm cocktail size. Usual print time is 3 to 5 working days after the artwork proof is approved.',
+  lead = 'Custom printed napkins with your logo. We print them in Ireland and ship across Ireland and Europe. Choose 10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 or 20 × 20 cm, from 25 napkins, full colour or 1 colour. The napkins are linen-feel airlaid. Send the size and quantity and we will price it. Usual print time is 3 to 5 working days after the artwork proof is approved.',
   images = PRINTED_NAPKIN_IMAGES,
   imageIndex: imageIndexProp,
   onImageIndexChange,
@@ -41,8 +42,8 @@ export default function PrintedNapkinConfigurator({
   const size = PRINTED_NAPKIN_SIZES.find((item) => item.id === sizeId) || PRINTED_NAPKIN_SIZES[0];
   const quantity = Math.max(PRINTED_NAPKIN_MIN, Number(qty) || PRINTED_NAPKIN_MIN);
   const image = images[imageIndex] || images[0];
-  const unitPrice = getNapkinUnitPrice(size.id, quantity);
-  const lineTotal = getNapkinLineTotal(size.id, quantity);
+  const unitPrice = SHOW_PRINTED_NAPKIN_PRICES ? getNapkinUnitPrice(size.id, quantity) : null;
+  const lineTotal = SHOW_PRINTED_NAPKIN_PRICES ? getNapkinLineTotal(size.id, quantity) : null;
   const symbol = market === 'uk' ? '£' : '€';
   const TitleTag = titleTag === 'h2' ? 'h2' : 'h1';
 
@@ -91,12 +92,14 @@ export default function PrintedNapkinConfigurator({
       <div>
         <p className="mb-2 text-sm font-semibold uppercase tracking-wider text-blue-600">{eyebrow}</p>
         <TitleTag className="mb-3 text-2xl font-bold text-slate-900 sm:text-3xl">{heading}</TitleTag>
-        <p className="mb-2 text-2xl font-bold text-slate-900">From {symbol}{LINEN_NAPKIN_FROM}</p>
+        {SHOW_PRINTED_NAPKIN_PRICES && (
+          <p className="mb-2 text-2xl font-bold text-slate-900">From {symbol}{LINEN_NAPKIN_FROM}</p>
+        )}
         {market === 'uk' ? (
-          <p className="mb-4 text-sm font-semibold text-slate-800">Prices in GBP. The quote email is marked UK Delivery. Postage is extra.</p>
+          <p className="mb-4 text-sm font-semibold text-slate-800">The quote email is marked UK Delivery. Postage is extra. We price the order when we reply.</p>
         ) : (
           <p className="mb-4 text-sm text-slate-600">
-            Ordering to the UK? <Link href="/custom-printed-napkins-uk" className="font-semibold text-blue-700 underline">See GBP prices and UK delivery</Link>.
+            Ordering to the UK? <Link href="/custom-printed-napkins-uk" className="font-semibold text-blue-700 underline">UK delivery</Link>.
           </p>
         )}
         <p className="mb-6 leading-relaxed text-slate-600">{lead}</p>
@@ -185,8 +188,10 @@ export default function PrintedNapkinConfigurator({
         <div className="rounded-2xl bg-slate-900 p-4 text-white">
           <p className="text-xs font-semibold uppercase tracking-wide text-slate-300">Your quote</p>
           <p className="mt-1 text-lg font-semibold">{size.chip} · {quantity} napkins</p>
-          <p className="mt-1 text-sm text-slate-300">{print} · {symbol}{unitPrice.toFixed(2)} per napkin{market === 'uk' ? ' · GBP' : ''}</p>
-          <p className="mt-2 text-2xl font-bold">{symbol}{lineTotal.toFixed(2)} <span className="text-sm font-normal text-slate-300">ex VAT{market === 'uk' ? ' · UK delivery extra' : ''}</span></p>
+          <p className="mt-1 text-sm text-slate-300">{print}{market === 'uk' ? ' · UK delivery extra' : ''}. We price this when we reply.</p>
+          {lineTotal != null && (
+            <p className="mt-2 text-2xl font-bold">{symbol}{lineTotal.toFixed(2)} <span className="text-sm font-normal text-slate-300">ex VAT · {symbol}{unitPrice.toFixed(2)} each{market === 'uk' ? ' · UK delivery extra' : ''}</span></p>
+          )}
           <div className="mt-4 flex flex-wrap items-center gap-4">
             <button type="button" onClick={addToQuote} className="rounded-lg bg-white px-5 py-3 text-sm font-semibold text-slate-900 hover:bg-slate-100">
               Add to quote
@@ -197,13 +202,13 @@ export default function PrintedNapkinConfigurator({
           </div>
           {added && (
             <p className="mt-3 text-xs text-slate-300">
-              Added — {symbol}{lineTotal.toFixed(2)} ex VAT for {quantity} napkins.
-              {market === 'uk' ? ' The email is marked UK Delivery.' : ''}
+              Added — {quantity} napkins. We will price them{market === 'uk' ? '. The email is marked UK Delivery' : ''}.
             </p>
           )}
         </div>
       </div>
 
+      {SHOW_PRINTED_NAPKIN_PRICES && (
       <div className="lg:col-span-2 mt-8">
         <h2 className="mb-4 text-lg font-bold text-slate-900">Napkin prices by quantity (ex VAT)</h2>
         <div className="overflow-x-auto rounded-xl border border-slate-200">
@@ -231,6 +236,7 @@ export default function PrintedNapkinConfigurator({
           {market === 'uk' ? ' UK delivery is extra and is written on the quote email.' : ' Final price is confirmed when artwork is reviewed.'}
         </p>
       </div>
+      )}
     </div>
   );
 }

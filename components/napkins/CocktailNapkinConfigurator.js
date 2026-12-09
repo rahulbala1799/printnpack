@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { buildCatalogQuoteLine, getQuoteCatalogItem } from '../../data/quote-modules';
-import { getNapkinLineTotal, getNapkinUnitPrice } from '../../data/printed-napkins';
+import { SHOW_PRINTED_NAPKIN_PRICES, getNapkinLineTotal, getNapkinUnitPrice } from '../../data/printed-napkins';
 import { cn } from '../../lib/cn';
 import { useQuoteCart } from '../../lib/quote-cart-context';
 
@@ -15,8 +15,8 @@ export default function CocktailNapkinConfigurator({ market = 'ie' }) {
   const [qty, setQty] = useState(MIN_QTY);
   const [added, setAdded] = useState(false);
   const quantity = Math.max(MIN_QTY, Number(qty) || MIN_QTY);
-  const unitPrice = market === 'uk' ? getNapkinUnitPrice('10x10', quantity) : null;
-  const lineTotal = market === 'uk' ? getNapkinLineTotal('10x10', quantity) : null;
+  const unitPrice = SHOW_PRINTED_NAPKIN_PRICES && market === 'uk' ? getNapkinUnitPrice('10x10', quantity) : null;
+  const lineTotal = SHOW_PRINTED_NAPKIN_PRICES && market === 'uk' ? getNapkinLineTotal('10x10', quantity) : null;
 
   const addToQuote = () => {
     const catalogItem = getQuoteCatalogItem('cocktail-napkins');
@@ -39,9 +39,9 @@ export default function CocktailNapkinConfigurator({ market = 'ie' }) {
         <p className="mb-6 text-sm leading-relaxed text-gray-600">
           One white cocktail napkin. Closed it is 10 × 10 cm. Open it is 20 × 40 cm. The minimum is 50, not 1,000.
           {market === 'uk'
-            ? ' The price is in GBP. UK delivery is extra, and the quote email says UK Delivery.'
+            ? ' UK delivery is extra, and the quote email says UK Delivery. We price the order when we reply.'
             : ' Ordering to the UK? '}
-          {market !== 'uk' && <Link href="/cocktail-napkins-uk" className="font-semibold text-blue-700 underline">See GBP prices and UK delivery</Link>}
+          {market !== 'uk' && <Link href="/cocktail-napkins-uk" className="font-semibold text-blue-700 underline">UK delivery</Link>}
         </p>
 
         <div className="mb-6 grid gap-3 sm:grid-cols-2">
@@ -118,7 +118,7 @@ export default function CocktailNapkinConfigurator({ market = 'ie' }) {
           {added && (
             <p className="mt-3 text-xs text-slate-300">
               {market === 'uk'
-                ? `Added. £${lineTotal.toFixed(2)} ex VAT. The email is marked UK Delivery.`
+                ? 'Added. The email is marked UK Delivery. We will price the napkins.'
                 : 'Added. We will price the cocktail napkins and confirm delivery.'}
             </p>
           )}

@@ -5,21 +5,19 @@ import Layout from '../components/layout/Layout';
 import PrintedNapkinConfigurator from '../components/napkins/PrintedNapkinConfigurator';
 import UkNapkinFacts from '../components/napkins/UkNapkinFacts';
 import {
-  UK_500_COCKTAIL,
-  UK_500_STANDARD,
   UK_NAPKIN_PAGES,
   UK_PRINTED_FAQS,
   UK_PRINTED_SIZES,
   formatNapkinMoney,
 } from '../data/napkin-uk';
-import { LINEN_NAPKIN_FROM, PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_PRICE_ROWS } from '../data/printed-napkins';
+import { PRINTED_NAPKIN_MIN, PRINTED_NAPKIN_PRICE_ROWS, SHOW_PRINTED_NAPKIN_PRICES } from '../data/printed-napkins';
 import { SITE_URL } from '../lib/site';
 
 const PATH = '/custom-printed-napkins-uk';
 const PAGE_URL = `${SITE_URL}${PATH}`;
 const gbp = (value) => formatNapkinMoney(value, 'uk');
 const TITLE = 'Low MOQ Printed Napkins UK | High Quality Linen-Feel Airlaid Napkins';
-const DESCRIPTION = `High quality linen-feel airlaid napkins for the UK. Low minimum of ${PRINTED_NAPKIN_MIN}, not 1,000. Five sizes. From £${LINEN_NAPKIN_FROM} ex VAT. 500 are ${gbp(UK_500_STANDARD)}. UK delivery is extra. Production is 3 to 5 working days after the proof; delivery time is separate.`;
+const DESCRIPTION = `High quality linen-feel airlaid napkins for the UK. Low minimum of ${PRINTED_NAPKIN_MIN}, not 1,000. Five sizes. Send a quote and we will price it. UK delivery is extra. Production is 3 to 5 working days after the proof; delivery time is separate.`;
 
 const productLd = {
   '@context': 'https://schema.org',
@@ -28,24 +26,16 @@ const productLd = {
   description: DESCRIPTION,
   url: PAGE_URL,
   brand: { '@type': 'Brand', name: 'PrintNPack' },
-  offers: {
-    '@type': 'AggregateOffer',
-    priceCurrency: 'GBP',
-    lowPrice: LINEN_NAPKIN_FROM,
-    highPrice: '1.31',
-    offerCount: String(PRINTED_NAPKIN_PRICE_ROWS.length),
-    url: PAGE_URL,
-    shippingDetails: {
-      '@type': 'OfferShippingDetails',
-      shippingRate: { '@type': 'MonetaryAmount', value: '21.00', currency: 'GBP' },
-      shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'GB' },
-      deliveryTime: {
-        '@type': 'ShippingDeliveryTime',
-        handlingTime: { '@type': 'QuantitativeValue', minValue: 3, maxValue: 5, unitCode: 'DAY' },
-        transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 5, unitCode: 'DAY' },
-      },
+  ...(SHOW_PRINTED_NAPKIN_PRICES ? {
+    offers: {
+      '@type': 'AggregateOffer',
+      priceCurrency: 'GBP',
+      lowPrice: '0.24',
+      highPrice: '1.31',
+      offerCount: String(PRINTED_NAPKIN_PRICE_ROWS.length),
+      url: PAGE_URL,
     },
-  },
+  } : {}),
 };
 
 export default function CustomPrintedNapkinsUk() {
@@ -79,18 +69,17 @@ export default function CustomPrintedNapkinsUk() {
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-slate-950">Low MOQ. High quality linen-feel airlaid napkins</h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
             Printed napkins for UK restaurants, cafés, hotels and events. The minimum is {PRINTED_NAPKIN_MIN} napkins, including smaller bespoke orders. It is not 1,000.
-            Sizes are {UK_PRINTED_SIZES.join(', ')}. Indicative prices are in GBP, from £{LINEN_NAPKIN_FROM} ex VAT.
-            500 napkins are {gbp(UK_500_STANDARD)} for 10 × 20 cm and larger, or {gbp(UK_500_COCKTAIL)} for the 10 × 10 cm cocktail size.
+            Sizes are {UK_PRINTED_SIZES.join(', ')}. Choose a size and quantity and we will price the napkins.
             UK delivery is extra. Production is 3 to 5 working days after you approve the proof. Delivery time starts after that.
           </p>
           <p className="mt-3 text-sm text-slate-500">
-            Ireland and euro prices are on <Link href="/custom-printed-napkins" className="font-semibold text-blue-700 underline">the Ireland napkin page</Link>.
+            Ireland orders are on <Link href="/custom-printed-napkins" className="font-semibold text-blue-700 underline">the Ireland napkin page</Link>.
           </p>
           <div className="mt-8">
             <UkNapkinFacts
               moq={PRINTED_NAPKIN_MIN}
               sizes={UK_PRINTED_SIZES}
-              priceNote={`500 napkins are ${gbp(UK_500_STANDARD)} ex VAT for 10 × 20 cm and larger, or ${gbp(UK_500_COCKTAIL)} for cocktail napkins. UK delivery is extra.`}
+              priceNote="Send the size and quantity and we will price the napkins. UK delivery is extra."
             />
           </div>
           <div className="mt-12">
@@ -99,9 +88,11 @@ export default function CustomPrintedNapkinsUk() {
               titleTag="h2"
               eyebrow="GBP quote"
               heading="Build a UK napkin quote"
-              lead="Choose a size and a quantity. The price is the same rate as our euro list, shown in pounds, ex VAT. Add it to the quote and the email is marked UK Delivery."
+              lead="Choose a size and a quantity. We will price it. Add it to the quote and the email is marked UK Delivery."
             />
           </div>
+          {SHOW_PRINTED_NAPKIN_PRICES && (
+          <>
           <h2 className="mt-12 text-2xl font-semibold text-slate-950">Order totals in GBP, ex VAT</h2>
           <div className="mt-4 overflow-x-auto rounded-xl border border-slate-200">
             <table className="min-w-full text-sm">
@@ -123,6 +114,8 @@ export default function CustomPrintedNapkinsUk() {
               </tbody>
             </table>
           </div>
+          </>
+          )}
           <h2 className="mt-12 text-2xl font-semibold text-slate-950">Questions</h2>
           <div className="mt-4 space-y-3">
             {UK_PRINTED_FAQS.map((faq) => (

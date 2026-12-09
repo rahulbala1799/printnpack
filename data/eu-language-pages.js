@@ -13,7 +13,7 @@ const PRODUCTS = {
   flags: { href: '/custom-printed-flags-ireland', price: null, from: null },
   cocktail: { href: '/products/cocktail-napkins', price: null, from: null },
   printed: { href: '/custom-printed-napkins', price: null, from: null },
-  linen: { href: '/custom-printed-napkins', price: '0.24', from: '€0.24' },
+  linen: { href: '/custom-printed-napkins', price: null, from: null },
   plain: { href: '/plain-napkins-tableware-ireland', price: null, from: null },
   wedding: { href: '/wedding-napkins-ireland', price: null, from: null },
   kraft: { href: '/wedding-kraft-napkins-ireland', price: null, from: null },
@@ -206,13 +206,13 @@ const COPY = {
       shortLabel: 'Serviettes',
       title: 'Serviettes personnalisées | Cocktail, restaurant et mariage | France',
       description:
-        'Serviettes en papier personnalisées pour la France. Cocktail 10 × 10 cm dès 50 pièces, serviettes effet lin dès 0,24 €. Imprimées en Irlande, livrées dans l’UE.',
+        'Serviettes en papier personnalisées pour la France. Cocktail 10 × 10 cm dès 50 pièces, serviettes effet lin sur devis. Imprimées en Irlande, livrées dans l’UE.',
       keywords:
         'serviettes personnalisées, serviettes en papier avec logo, serviettes cocktail, serviettes de table imprimées, serviettes mariage, serviettes restaurant, airlaid, impression serviettes France',
       eyebrow: 'Serviettes, tous types',
       h1: 'Serviettes personnalisées pour la France',
       heroAlt: 'Serviette cocktail imprimée avec un logo de restaurant',
-      lead: 'PrintNPack imprime des serviettes personnalisées à Ashbourne, en Irlande, pour les restaurants, bars, hôtels et mariages en France. Serviette cocktail blanche, 10 × 10 cm fermée et 20 × 40 cm ouverte, dès 50 pièces. Serviettes effet lin dès 0,24 €, dès 25 pièces. Le prix dépend de la quantité et du motif. Le port vers la France est chiffré avec le devis.',
+      lead: 'PrintNPack imprime des serviettes personnalisées à Ashbourne, en Irlande, pour les restaurants, bars, hôtels et mariages en France. Serviette cocktail blanche, 10 × 10 cm fermée et 20 × 40 cm ouverte, dès 50 pièces. Serviettes effet lin sur devis, dès 25 pièces. Le prix dépend de la quantité et du motif. Le port vers la France est chiffré avec le devis.',
       cta: 'Voir les serviettes cocktail',
       sections: [
         {
@@ -225,7 +225,7 @@ const COPY = {
         {
           heading: 'Restaurants, mariages et envoi',
           paragraphs: [
-            'Les serviettes effet lin partent de 25 pièces, dès 0,24 €. Le prix dépend de la quantité et du motif. Les serviettes blanches sans impression se commandent à la caisse, au prix du carton. Le papier de soie couleur, 500 × 750 mm, est vendu par boîte de 480 feuilles.',
+            'Les serviettes effet lin partent de 25 pièces, sur devis. Le prix dépend de la quantité et du motif. Les serviettes blanches sans impression se commandent à la caisse, au prix du carton. Le papier de soie couleur, 500 × 750 mm, est vendu par boîte de 480 feuilles.',
             'Nous imprimons en Irlande et expédions en France, en Belgique et en Suisse. Comptez le transport dans le devis, surtout pour un mariage daté : passez commande trois à quatre semaines avant. Les fiches produit sont en anglais.',
           ],
         },
@@ -233,7 +233,7 @@ const COPY = {
       facts: [
         { label: 'Cocktail', value: '10 × 10 cm fermé, dès 50' },
         { label: 'Ouverte', value: '20 × 40 cm' },
-        { label: 'Effet lin', value: 'Dès 0,24 €, dès 25' },
+        { label: 'Effet lin', value: 'Prix sur devis, dès 25' },
         { label: 'Quantité', value: 'Dès 25 pièces' },
         { label: 'Sans impression', value: 'Au prix du carton' },
         { label: 'Déjeuner / dîner', value: '33 cm et 40 cm' },
@@ -242,7 +242,7 @@ const COPY = {
       products: {
         cocktail: { title: 'Serviettes cocktail', desc: 'Blanches, 10 × 10 cm fermées. Logo ou faire-part. Dès 50.' },
         printed: { title: 'Serviettes papier logo', desc: '10 × 10 cm cocktail, 10 × 20, 12 × 20, 15 × 20 et 20 × 20 cm. Dès 25 pièces, prix sur devis.' },
-        linen: { title: 'Effet lin', desc: 'Dès 0,24 €. Le prix dépend de la quantité et du motif. Dès 25 pièces.' },
+        linen: { title: 'Effet lin', desc: 'Prix sur devis. Le prix dépend de la quantité et du motif. Dès 25 pièces.' },
         plain: { title: 'Serviettes en gros', desc: 'Blanches sans impression, vendues au carton.' },
         wedding: { title: 'Serviettes de mariage', desc: 'Prénoms, date ou monogramme sur papier ou effet lin.' },
         kraft: { title: 'Kraft mariage', desc: 'Papier écru non blanchi, noms ou monogramme.' },
@@ -250,7 +250,7 @@ const COPY = {
       faqs: [
         { q: 'Livrez-vous des serviettes personnalisées en France ?', a: 'Oui. Elles sont imprimées à Ashbourne, en Irlande, et expédiées en France, en Belgique et en Suisse. Le port est confirmé sur le devis. L’envoi reste dans l’UE.' },
         { q: 'Quel est le minimum pour des serviettes cocktail ?', a: '50 pièces. Fermées, elles mesurent 10 × 10 cm. Ouvertes, 20 × 40 cm. Convient à un bar, un restaurant ou un vin d’honneur.' },
-        { q: 'Quel est le prix d’une serviette avec logo ?', a: 'Les serviettes effet lin partent de 0,24 €. Le prix dépend de la quantité et du motif. Minimum 25 pièces. Le cocktail personnalisé part de 50 pièces.' },
+        { q: 'Quel est le prix d’une serviette avec logo ?', a: 'Les serviettes effet lin sont chiffrées sur devis. Le prix dépend de la quantité et du motif. Minimum 25 pièces. Le cocktail personnalisé part de 50 pièces.' },
         { q: 'Quelle taille pour un restaurant ?', a: 'Le 33 cm 2 plis couvre le café et la brasserie. Le cocktail va sous le verre. Le 40 cm va à l’hôtel, à la gastronomie et au dîner de mariage.' },
         { q: 'Peut-on imprimer un mariage ?', a: 'Oui. Prénoms, date ou monogramme, sur papier blanc, effet lin ou kraft écru. Commandez trois à quatre semaines avant la date. Le port vers le lieu en France est au devis.' },
         { q: 'Les serviettes sans logo existent-elles ?', a: 'Oui. Serviettes blanches en gros, vendues au carton, pour la restauration à fort volume.' },
@@ -439,13 +439,13 @@ const COPY = {
       shortLabel: 'Servietten',
       title: 'Servietten bedrucken | Cocktail, Restaurant und Hochzeit | Deutschland',
       description:
-        'Papierservietten mit Logo für Deutschland. Cocktailservietten 10 × 10 cm ab 50 Stück, Servietten in Leinenoptik ab 0,24 €. Gedruckt in Irland, Versand in der EU.',
+        'Papierservietten mit Logo für Deutschland. Cocktailservietten 10 × 10 cm ab 50 Stück, Servietten in Leinenoptik auf Anfrage. Gedruckt in Irland, Versand in der EU.',
       keywords:
         'Servietten bedrucken, Papierservietten mit Logo, Cocktailservietten, Servietten personalisiert, Hochzeitsservietten, Restaurant Servietten, Airlaid, Serviettendruck Deutschland',
       eyebrow: 'Servietten, alle Arten',
       h1: 'Servietten bedrucken für Deutschland',
       heroAlt: 'Bedruckte Cocktailserviette mit Restaurantlogo',
-      lead: 'PrintNPack bedruckt Servietten in Ashbourne, Irland, für Restaurants, Bars, Hotels und Hochzeiten in Deutschland. Weiße Cocktailserviette, geschlossen 10 × 10 cm und offen 20 × 40 cm, ab 50 Stück. Servietten in Leinenoptik ab 0,24 €, ab 25 Stück. Der Preis hängt von Menge und Motiv ab. Der Versand nach Deutschland wird im Angebot genannt.',
+      lead: 'PrintNPack bedruckt Servietten in Ashbourne, Irland, für Restaurants, Bars, Hotels und Hochzeiten in Deutschland. Weiße Cocktailserviette, geschlossen 10 × 10 cm und offen 20 × 40 cm, ab 50 Stück. Servietten in Leinenoptik auf Anfrage, ab 25 Stück. Der Preis hängt von Menge und Motiv ab. Der Versand nach Deutschland wird im Angebot genannt.',
       cta: 'Cocktailservietten ansehen',
       sections: [
         {
@@ -458,7 +458,7 @@ const COPY = {
         {
           heading: 'Gastronomie, Hochzeit, Versand',
           paragraphs: [
-            'Servietten in Leinenoptik starten bei 25 Stück, ab 0,24 €. Der Preis hängt von Menge und Motiv ab. Weiße Servietten ohne Druck gibt es im Karton, zum Kartonpreis. Farbiges Seidenpapier, 500 × 750 mm, kommt mit 480 Bogen je Karton.',
+            'Servietten in Leinenoptik starten bei 25 Stück, auf Anfrage. Der Preis hängt von Menge und Motiv ab. Weiße Servietten ohne Druck gibt es im Karton, zum Kartonpreis. Farbiges Seidenpapier, 500 × 750 mm, kommt mit 480 Bogen je Karton.',
             'Wir drucken in Irland und liefern nach Deutschland, Österreich und in die Schweiz. Die Fracht gehört ins Angebot, besonders bei einem festen Hochzeitstermin: drei bis vier Wochen vorher bestellen. Die Produktseiten sind auf Englisch.',
           ],
         },
@@ -466,7 +466,7 @@ const COPY = {
       facts: [
         { label: 'Cocktail', value: '10 × 10 cm geschlossen, ab 50' },
         { label: 'Offen', value: '20 × 40 cm' },
-        { label: 'Leinenoptik', value: 'Ab 0,24 €, ab 25' },
+        { label: 'Leinenoptik', value: 'Preis auf Anfrage, ab 25' },
         { label: 'Menge', value: 'Ab 25 Stück' },
         { label: 'Unbedruckt', value: 'Zum Kartonpreis' },
         { label: 'Lunch / Dinner', value: '33 cm und 40 cm' },
@@ -475,7 +475,7 @@ const COPY = {
       products: {
         cocktail: { title: 'Cocktailservietten', desc: 'Weiß, 10 × 10 cm geschlossen. Logo oder Namen. Ab 50.' },
         printed: { title: 'Papierservietten mit Logo', desc: '10 × 10 cm Cocktail, 10 × 20, 12 × 20, 15 × 20 und 20 × 20 cm. Ab 25 Stück, Preis auf Anfrage.' },
-        linen: { title: 'Leinenoptik', desc: 'Ab 0,24 €. Der Preis hängt von Menge und Motiv ab. Ab 25 Stück.' },
+        linen: { title: 'Leinenoptik', desc: 'Preis auf Anfrage. Der Preis hängt von Menge und Motiv ab. Ab 25 Stück.' },
         plain: { title: 'Servietten im Karton', desc: 'Weiß, ohne Druck, zum Kartonpreis.' },
         wedding: { title: 'Hochzeitsservietten', desc: 'Namen, Datum oder Monogramm auf Papier oder Airlaid.' },
         kraft: { title: 'Kraft, Hochzeit', desc: 'Ungebleichtes Papier, Namen oder Monogramm.' },
@@ -483,7 +483,7 @@ const COPY = {
       faqs: [
         { q: 'Liefern Sie bedruckte Servietten nach Deutschland?', a: 'Ja. Sie werden in Ashbourne, Irland, gedruckt und nach Deutschland, Österreich und in die Schweiz versendet. Die Fracht steht im Angebot. Der Versand bleibt in der EU.' },
         { q: 'Wie viele Cocktailservietten sind das Minimum?', a: '50 Stück. Geschlossen 10 × 10 cm, offen 20 × 40 cm. Für Bar, Restaurant oder Empfang.' },
-        { q: 'Was kostet eine Serviette mit Logo?', a: 'Servietten in Leinenoptik beginnen bei 0,24 €. Der Preis hängt von Menge und Motiv ab. Minimum 25 Stück. Personalisierte Cocktailservietten gibt es ab 50 Stück.' },
+        { q: 'Was kostet eine Serviette mit Logo?', a: 'Servietten in Leinenoptik werden auf Anfrage berechnet. Der Preis hängt von Menge und Motiv ab. Minimum 25 Stück. Personalisierte Cocktailservietten gibt es ab 50 Stück.' },
         { q: 'Welche Größe für ein Restaurant?', a: '33 cm, 2-lagig, für Café und Alltag. Cocktail unter dem Glas. 40 cm für Hotel, Fine Dining und das Hochzeitsessen.' },
         { q: 'Geht eine Hochzeit?', a: 'Ja. Namen, Datum oder Monogramm auf Weiß, Leinenoptik oder Kraft. Drei bis vier Wochen vor dem Termin bestellen. Die Fracht zur Location in Deutschland wird angeboten.' },
         { q: 'Gibt es Servietten ohne Logo?', a: 'Ja. Weiße Großmengen im Karton, zum Kartonpreis, für viel Frequenz in der Gastronomie.' },
@@ -672,13 +672,13 @@ const COPY = {
       shortLabel: 'Servilletas',
       title: 'Servilletas personalizadas | Cóctel, restaurante y boda | España',
       description:
-        'Servilletas de papel personalizadas para España. Cóctel de 10 × 10 cm desde 50 unidades, efecto lino desde 0,24 €. Impresas en Irlanda, envío en la UE.',
+        'Servilletas de papel personalizadas para España. Cóctel de 10 × 10 cm desde 50 unidades, efecto lino bajo presupuesto. Impresas en Irlanda, envío en la UE.',
       keywords:
         'servilletas personalizadas, servilletas de papel con logo, servilletas de cóctel, servilletas impresas, servilletas de boda, servilletas para restaurante, airlaid, España',
       eyebrow: 'Servilletas, todos los tipos',
       h1: 'Servilletas personalizadas para España',
       heroAlt: 'Servilleta de cóctel impresa con el logo de un restaurante',
-      lead: 'PrintNPack imprime servilletas personalizadas en Ashbourne, Irlanda, para restaurantes, bares, hoteles y bodas en España. Servilleta de cóctel blanca, 10 × 10 cm cerrada y 20 × 40 cm abierta, desde 50 unidades. Servilletas efecto lino desde 0,24 €, desde 25 unidades. El precio depende de la cantidad y del diseño. El porte a España se confirma con el presupuesto.',
+      lead: 'PrintNPack imprime servilletas personalizadas en Ashbourne, Irlanda, para restaurantes, bares, hoteles y bodas en España. Servilleta de cóctel blanca, 10 × 10 cm cerrada y 20 × 40 cm abierta, desde 50 unidades. Servilletas efecto lino bajo presupuesto, desde 25 unidades. El precio depende de la cantidad y del diseño. El porte a España se confirma con el presupuesto.',
       cta: 'Ver servilletas de cóctel',
       sections: [
         {
@@ -691,7 +691,7 @@ const COPY = {
         {
           heading: 'Restaurantes, bodas y envío',
           paragraphs: [
-            'Las servilletas efecto lino empiezan en 25 unidades, desde 0,24 €. El precio depende de la cantidad y del diseño. Las blancas sin impresión se piden por caja, al precio de la caja. El papel de seda de color, 500 × 750 mm, va en cajas de 480 hojas.',
+            'Las servilletas efecto lino empiezan en 25 unidades, bajo presupuesto. El precio depende de la cantidad y del diseño. Las blancas sin impresión se piden por caja, al precio de la caja. El papel de seda de color, 500 × 750 mm, va en cajas de 480 hojas.',
             'Imprimimos en Irlanda y enviamos a España. Cuente el transporte en el presupuesto, sobre todo si la boda tiene fecha: pida con tres o cuatro semanas. Las fichas de producto están en inglés.',
           ],
         },
@@ -699,7 +699,7 @@ const COPY = {
       facts: [
         { label: 'Cóctel', value: '10 × 10 cm cerrada, desde 50' },
         { label: 'Abierta', value: '20 × 40 cm' },
-        { label: 'Efecto lino', value: 'Desde 0,24 €, desde 25' },
+        { label: 'Efecto lino', value: 'Precio bajo presupuesto, desde 25' },
         { label: 'Cantidad', value: 'Desde 25 unidades' },
         { label: 'Sin impresión', value: 'Al precio de la caja' },
         { label: 'Lunch / cena', value: '33 cm y 40 cm' },
@@ -708,7 +708,7 @@ const COPY = {
       products: {
         cocktail: { title: 'Servilletas de cóctel', desc: 'Blancas, 10 × 10 cm cerradas. Logo o nombres. Desde 50.' },
         printed: { title: 'Papel con logo', desc: 'Cóctel 10 × 10 cm, 10 × 20, 12 × 20, 15 × 20 y 20 × 20 cm. Desde 25 unidades, precio bajo presupuesto.' },
-        linen: { title: 'Efecto lino', desc: 'Desde 0,24 €. El precio depende de la cantidad y del diseño. Desde 25.' },
+        linen: { title: 'Efecto lino', desc: 'Precio bajo presupuesto. El precio depende de la cantidad y del diseño. Desde 25.' },
         plain: { title: 'Servilletas al por mayor', desc: 'Blancas sin impresión, al precio de la caja.' },
         wedding: { title: 'Servilletas de boda', desc: 'Nombres, fecha o monograma en papel o efecto lino.' },
         kraft: { title: 'Kraft de boda', desc: 'Papel crudo sin blanquear, nombres o monograma.' },
@@ -716,7 +716,7 @@ const COPY = {
       faqs: [
         { q: '¿Envían servilletas personalizadas a España?', a: 'Sí. Se imprimen en Ashbourne, Irlanda, y se envían a España. El porte se confirma en el presupuesto. El envío sigue dentro de la UE.' },
         { q: '¿Cuál es el mínimo de servilletas de cóctel?', a: '50 unidades. Cerradas miden 10 × 10 cm. Abiertas, 20 × 40 cm. Sirven para un bar, un restaurante o un cóctel.' },
-        { q: '¿Cuánto cuesta una servilleta con logo?', a: 'El efecto lino empieza en 0,24 €. El precio depende de la cantidad y del diseño. Mínimo 25 unidades. El cóctel personalizado sale desde 50 unidades.' },
+        { q: '¿Cuánto cuesta una servilleta con logo?', a: 'El efecto lino se cotiza bajo presupuesto. El precio depende de la cantidad y del diseño. Mínimo 25 unidades. El cóctel personalizado sale desde 50 unidades.' },
         { q: '¿Qué tamaño para un restaurante?', a: '33 cm y 2 capas para cafetería y servicio diario. Cóctel bajo el vaso. 40 cm para hotel, alta cocina y cena de boda.' },
         { q: '¿Se puede imprimir una boda?', a: 'Sí. Nombres, fecha o monograma en blanco, efecto lino o kraft. Pida con tres o cuatro semanas. El porte al lugar en España va en el presupuesto.' },
         { q: '¿Hay servilletas sin logo?', a: 'Sí. Blancas al por mayor, al precio de la caja, para hostelería de mucho volumen.' },

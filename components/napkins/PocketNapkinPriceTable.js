@@ -1,8 +1,10 @@
 import React from 'react';
 import { formatNapkinMoney } from '../../data/napkin-uk';
+import { SHOW_PRINTED_NAPKIN_PRICES } from '../../data/printed-napkins';
 import { POCKET_NAPKIN_PRICE_ROWS, formatPocketEuro } from '../../data/pocket-napkins';
 
 export default function PocketNapkinPriceTable({ market = 'ie' }) {
+  if (!SHOW_PRINTED_NAPKIN_PRICES) return null;
   const money = (value) => (market === 'uk' ? formatNapkinMoney(value, 'uk') : formatPocketEuro(value));
   return (
     <div className="overflow-x-auto rounded-2xl border border-slate-300 bg-white shadow-sm">

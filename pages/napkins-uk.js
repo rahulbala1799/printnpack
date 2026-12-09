@@ -4,20 +4,15 @@ import Link from 'next/link';
 import Layout from '../components/layout/Layout';
 import UkNapkinFacts from '../components/napkins/UkNapkinFacts';
 import {
-  UK_500_COCKTAIL,
-  UK_500_POCKET,
-  UK_500_STANDARD,
   UK_NAPKIN_PAGES,
   UK_PRINTED_SIZES,
-  formatNapkinMoney,
 } from '../data/napkin-uk';
-import { LINEN_NAPKIN_FROM, PRINTED_NAPKIN_MIN } from '../data/printed-napkins';
+import { PRINTED_NAPKIN_MIN } from '../data/printed-napkins';
 import { SITE_URL } from '../lib/site';
 
 const PAGE_URL = `${SITE_URL}/napkins-uk`;
-const gbp = (value) => formatNapkinMoney(value, 'uk');
 const TITLE = 'Low MOQ Napkins UK | High Quality Linen-Feel Airlaid Napkins';
-const DESCRIPTION = `High quality linen-feel airlaid napkins for the UK. Low minimum, from ${PRINTED_NAPKIN_MIN}. Prices in GBP. UK delivery charges, production time and delivery time are on each page.`;
+const DESCRIPTION = `High quality linen-feel airlaid napkins for the UK. Low minimum, from ${PRINTED_NAPKIN_MIN}. Send a quote and we will price it. UK delivery charges, production time and delivery time are on each page.`;
 
 export default function NapkinsUk() {
   return (
@@ -39,12 +34,11 @@ export default function NapkinsUk() {
           <p className="text-sm font-semibold uppercase tracking-[0.18em] text-blue-700">Napkins UK</p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-slate-950">Low MOQ. High quality linen-feel airlaid napkins</h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
-            Every personalised napkin page for UK delivery is in GBP. The minimum on printed napkins is {PRINTED_NAPKIN_MIN}, not 1,000.
-            From £{LINEN_NAPKIN_FROM} ex VAT. 500 linen-feel napkins are {gbp(UK_500_STANDARD)}. 500 cocktail napkins are {gbp(UK_500_COCKTAIL)}. 500 pocket napkins are {gbp(UK_500_POCKET)}.
+            Every personalised napkin page for UK delivery asks for a quote, and we price it in GBP. The minimum on printed napkins is {PRINTED_NAPKIN_MIN}, not 1,000.
             UK delivery is extra. A quote sent from these pages is emailed as UK Delivery.
           </p>
           <p className="mt-3 text-sm text-slate-500">
-            Euro prices for Ireland are on <Link href="/napkins-ireland" className="font-semibold text-blue-700 underline">Napkins Ireland</Link>.
+            Ireland orders are on <Link href="/napkins-ireland" className="font-semibold text-blue-700 underline">Napkins Ireland</Link>.
           </p>
           <div className="mt-8 max-w-3xl">
             <UkNapkinFacts

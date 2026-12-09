@@ -4,13 +4,12 @@ import Link from 'next/link';
 import Layout from '../components/layout/Layout';
 import PocketNapkinPriceTable from '../components/napkins/PocketNapkinPriceTable';
 import UkNapkinFacts from '../components/napkins/UkNapkinFacts';
-import { UK_500_POCKET, formatNapkinMoney } from '../data/napkin-uk';
 import { POCKET_NAPKIN_DESIGNS, POCKET_NAPKIN_MIN } from '../data/pocket-napkins';
 import { SITE_URL } from '../lib/site';
 
 const PAGE_URL = `${SITE_URL}/christmas-napkins-uk`;
 const TITLE = 'Low MOQ Christmas Napkins UK | High Quality Linen-Feel Airlaid Napkins';
-const DESCRIPTION = `Christmas pocket napkins for UK restaurants and hotels. High quality linen-feel airlaid, low minimum of ${POCKET_NAPKIN_MIN}. 500 are ${formatNapkinMoney(UK_500_POCKET, 'uk')} ex VAT. Prices in GBP. UK delivery is extra.`;
+const DESCRIPTION = `Christmas pocket napkins for UK restaurants and hotels. High quality linen-feel airlaid, low minimum of ${POCKET_NAPKIN_MIN}. Send a quote and we will price it. UK delivery is extra.`;
 
 export default function ChristmasNapkinsUk() {
   return (
@@ -34,13 +33,13 @@ export default function ChristmasNapkinsUk() {
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold tracking-tight text-slate-950">Low MOQ. High quality linen-feel airlaid Christmas napkins</h1>
           <p className="mt-4 max-w-3xl text-lg leading-relaxed text-slate-600">
             These Christmas napkins are pocket napkins. The fold holds a fork and knife. The minimum is {POCKET_NAPKIN_MIN}.
-            The price is the cocktail napkin total plus 10%, in GBP. 500 are {formatNapkinMoney(UK_500_POCKET, 'uk')} ex VAT. UK delivery is extra.
+            Choose a quantity and we will price it. UK delivery is extra.
           </p>
           <div className="mt-8">
             <UkNapkinFacts
               moq={POCKET_NAPKIN_MIN}
               sizes={['Christmas pocket fold']}
-              priceNote={`Same GBP price as pocket napkins. 500 are ${formatNapkinMoney(UK_500_POCKET, 'uk')} ex VAT.`}
+              priceNote="Send the quantity and we will price the Christmas napkins. UK delivery is extra."
             />
           </div>
           <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -54,12 +53,11 @@ export default function ChristmasNapkinsUk() {
               </figure>
             ))}
           </div>
-          <h2 className="mt-12 text-2xl font-semibold text-slate-950">Christmas pocket napkin prices in GBP</h2>
           <div className="mt-6">
             <PocketNapkinPriceTable market="uk" />
           </div>
           <Link href="/pocket-napkins-uk#quote-builder" className="mt-8 inline-flex rounded-full bg-slate-950 px-6 py-3 text-sm font-semibold text-white">
-            Price a UK pocket napkin order
+            Send a UK pocket napkin quote
           </Link>
         </div>
       </article>

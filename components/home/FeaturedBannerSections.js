@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { HeroContactModal } from './HomepageHero';
-import { POCKET_NAPKIN_PATH, POCKET_NAPKIN_PRICE_ROWS, formatPocketEuro } from '../../data/pocket-napkins';
+import { POCKET_NAPKIN_PATH } from '../../data/pocket-napkins';
 
 const xxlSizes = [
   { id: 'xl', label: 'XL', detail: '200 cm wide', note: '€398.96', popular: true },
@@ -87,18 +87,13 @@ function ChoiceButton({ selected, onClick, children }) {
   );
 }
 
-const pocketQuantities = [25, 100, 500, 1000];
-
 function PocketSection({ onQuote }) {
-  const [qty, setQty] = useState(500);
-  const row = POCKET_NAPKIN_PRICE_ROWS.find((item) => item.qty === qty) || POCKET_NAPKIN_PRICE_ROWS[0];
-
   return (
     <SplitSection
       imageOnRight
       eyebrow="Pocket napkins"
       title="A pocket for the fork and knife"
-      body="Printed linen-feel napkins, folded so the cutlery sits in the pocket. The price is the cocktail napkin total plus 10%."
+      body="Printed linen-feel napkins, folded so the cutlery sits in the pocket. Choose a quantity and send a quote."
       image="/images/pocket-napkins/pocket-napkin-riverdale-christmas-ireland.jpg"
       alt="Printed pocket napkin holding a fork and knife on a restaurant table"
       href={POCKET_NAPKIN_PATH}
@@ -106,21 +101,7 @@ function PocketSection({ onQuote }) {
       onQuote={onQuote}
       focus="object-center"
       priority
-    >
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Pocket napkin quantities">
-        {pocketQuantities.map((amount) => (
-          <ChoiceButton key={amount} selected={amount === qty} onClick={() => setQty(amount)}>
-            {amount.toLocaleString('en-IE')}
-            {amount === 500 ? ' · Popular' : ''}
-          </ChoiceButton>
-        ))}
-      </div>
-      <p className="mt-3 text-sm text-stone-700">
-        <span className="font-semibold text-neutral-950">{formatPocketEuro(row.total)} ex VAT</span>
-        <span className="text-stone-400"> · </span>
-        {qty.toLocaleString('en-IE')} napkins
-      </p>
-    </SplitSection>
+    />
   );
 }
 
