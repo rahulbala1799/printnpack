@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'hot-breakfast-bap-film-ireland-sizes-buying-guide',
+    title:
+      'Hot Breakfast Bap Bags Ireland: 228×200 Film Window Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain hot breakfast bap bags with film in Ireland — 228×200 mm kraft film-window packs, 500 per case from €78.59 ex VAT, vs kraft baguette and bloomer film packs, with nationwide delivery from Ashbourne for cafés, delis and breakfast counters.',
+    date: '2026-12-10',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/220037.webp',
+    imageAlt:
+      'Hot breakfast bap bags Ireland — kraft film-window pack wholesale for Dublin cafés',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'shop-signs-ireland-fascia-lightbox-aboard-buying-guide',
     title:
       'Shop Signs Ireland: Fascia vs Projecting vs Lightbox & A-Board Buying Guide',
