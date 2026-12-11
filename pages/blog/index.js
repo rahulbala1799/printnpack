@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'rocker-stamps-ireland-bags-vs-printed-buying-guide',
+    title:
+      'Rocker Stamps Ireland: Brand Plain Bags vs Printed Packaging Buying Guide',
+    excerpt:
+      'How to buy a custom rocker stamp in Ireland — typically €50–€80 to brand plain kraft bags and boxes, vs printed flat-handle bags from 25 at €0.80/€1.00, vs self-inking loyalty stamps from €15, with nationwide delivery from Ashbourne for cafés and boutiques.',
+    date: '2026-12-11',
+    readTime: '8 min read',
+    image: '/images/rubber-stamps/RubberStamp_10.jpg',
+    imageAlt:
+      'Rocker stamps Ireland — custom packaging stamp for branding kraft bags in Dublin cafés',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'hot-breakfast-bap-film-ireland-sizes-buying-guide',
     title:
       'Hot Breakfast Bap Bags Ireland: 228×200 Film Window Wholesale Buying Guide',
