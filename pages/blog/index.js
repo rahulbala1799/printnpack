@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'white-crepe-food-cones-ireland-sizes-buying-guide',
+    title:
+      'White Crepe Food Cones Ireland: 33/146×151 mm Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain white crepe food cones in Ireland — 33/146 × 151 mm sleeves, 1,000 per case from €187.58 ex VAT, vs kraft food trays, watercones and ice cream cups, with nationwide delivery from Ashbourne for crepe stalls, waffle vans and festivals.',
+    date: '2026-12-12',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/120156.webp',
+    imageAlt:
+      'White crepe food cones Ireland — plain 33/146 × 151 mm sleeve wholesale for Dublin crepe stalls',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'rocker-stamps-ireland-bags-vs-printed-buying-guide',
     title:
       'Rocker Stamps Ireland: Brand Plain Bags vs Printed Packaging Buying Guide',
