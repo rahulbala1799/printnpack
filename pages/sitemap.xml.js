@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/white-crepe-food-cones-ireland-sizes-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/rocker-stamps-ireland-bags-vs-printed-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/hot-breakfast-bap-film-ireland-sizes-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/shop-signs-ireland-fascia-lightbox-aboard-buying-guide', priority: '0.88', changefreq: 'monthly' },
