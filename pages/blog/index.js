@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'loyalty-card-stamps-ireland-10-12mm-buying-guide',
+    title:
+      'Loyalty Card Stamps Ireland: 10–12mm Café Till Buying Guide',
+    excerpt:
+      'How to buy a loyalty card stamp in Ireland — 10–12mm self-inking till stamps from around €15 for café and salon reward cards, vs rocker stamps €50–€80 and company self-inking stamps, with nationwide delivery from Ashbourne.',
+    date: '2026-12-13',
+    readTime: '8 min read',
+    image: '/images/rubber-stamps/RubberStamp_13.jpg',
+    imageAlt:
+      'Loyalty card stamps Ireland — 10–12mm self-inking café till stamp for Dublin reward cards',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'white-crepe-food-cones-ireland-sizes-buying-guide',
     title:
       'White Crepe Food Cones Ireland: 33/146×151 mm Wholesale Buying Guide',
