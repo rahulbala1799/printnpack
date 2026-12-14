@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'kraft-paper-cutlery-ireland-vs-wooden-buying-guide',
+    title:
+      'Kraft Paper Cutlery Ireland: Heavy Duty vs Wooden Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain heavy duty kraft paper cutlery in Ireland — fork, spoon and knife in 10×100 cases from €45.77 ex VAT, vs Greenspirit wooden cutlery and chip forks, with nationwide delivery from Ashbourne for takeaways and catering kitchens.',
+    date: '2026-12-14',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/140092.webp',
+    imageAlt:
+      'Kraft paper cutlery Ireland — heavy duty kraft paper fork wholesale for Dublin takeaways',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'loyalty-card-stamps-ireland-10-12mm-buying-guide',
     title:
       'Loyalty Card Stamps Ireland: 10–12mm Café Till Buying Guide',
