@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'clothing-name-stamps-ireland-school-uniform-buying-guide',
+    title:
+      'Clothing Name Stamps Ireland: School Uniform & Kit Labelling Buying Guide',
+    excerpt:
+      'How to buy a clothing name stamp in Ireland — school uniform labels, PE kit and lunch bags from around €15–€25, July–August back-to-school rush, vs loyalty and company stamps, with nationwide delivery from Ashbourne for Dublin, Cork and Galway families.',
+    date: '2026-12-15',
+    readTime: '8 min read',
+    image: '/images/rubber-stamps/RubberStamp_14.jpg',
+    imageAlt:
+      'Clothing name stamps Ireland — school uniform name stamp for Dublin back-to-school labels',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'kraft-paper-cutlery-ireland-vs-wooden-buying-guide',
     title:
       'Kraft Paper Cutlery Ireland: Heavy Duty vs Wooden Wholesale Buying Guide',
