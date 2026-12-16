@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'dry-wax-pop-up-deli-sheets-ireland-buying-guide',
+    title:
+      'Dry Wax Pop-Up Deli Sheets Ireland: 6×10.75″ Compostable Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain dry wax compostable pop-up deli sheets in Ireland — 6×10.75″, 12×500 per case from €73.58 ex VAT, vs greaseproof sheets and burger wraps, with nationwide delivery from Ashbourne for Dublin, Cork and Galway delis.',
+    date: '2026-12-16',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/220032.webp',
+    imageAlt:
+      'Dry wax pop-up deli sheets Ireland — 6×10.75″ compostable wholesale for Dublin sandwich counters',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'clothing-name-stamps-ireland-school-uniform-buying-guide',
     title:
       'Clothing Name Stamps Ireland: School Uniform & Kit Labelling Buying Guide',
