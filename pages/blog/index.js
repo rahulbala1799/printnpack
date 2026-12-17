@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'company-seal-stamps-ireland-solicitor-buying-guide',
+    title:
+      'Company Seal Stamps Ireland: Solicitor & Accountant Buying Guide',
+    excerpt:
+      'How to buy company seal and solicitor stamps in Ireland — certified true copy, signature and heavy wooden seals from around €20–€45 or €50–€80, same-day dispatch from Ashbourne for Dublin, Cork and Galway practices.',
+    date: '2026-12-17',
+    readTime: '8 min read',
+    image: '/images/rubber-stamps/RubberStamp_10.jpg',
+    imageAlt:
+      'Company seal stamps Ireland — solicitor and accountant rubber stamp for Dublin practices',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'dry-wax-pop-up-deli-sheets-ireland-buying-guide',
     title:
       'Dry Wax Pop-Up Deli Sheets Ireland: 6×10.75″ Compostable Wholesale Buying Guide',
