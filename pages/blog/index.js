@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'spray-wipe-cleaners-ireland-hard-surface-glass-buying-guide',
+    title:
+      'Spray & Wipe Cleaners Ireland: Hard Surface vs Glass & Stainless Steel Buying Guide',
+    excerpt:
+      'How to buy plain Spray & Wipe cleaners in Ireland — hard surface T001 from €17.70 ex VAT, glass & VDU T006 from €18.98, stainless steel polish T008 from €23.32, plus bleach and floor care, with nationwide delivery from Ashbourne for Dublin, Cork and Galway kitchens.',
+    date: '2026-12-18',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/120853.webp',
+    imageAlt:
+      'Spray & Wipe hard surface cleaner Ireland — T001 6×750ml wholesale for Dublin cafés',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'company-seal-stamps-ireland-solicitor-buying-guide',
     title:
       'Company Seal Stamps Ireland: Solicitor & Accountant Buying Guide',
