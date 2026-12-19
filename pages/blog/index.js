@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'company-logo-stamps-ireland-invoice-artwork-buying-guide',
+    title:
+      'Company Logo Stamps Ireland: Invoice & Letterhead Artwork Buying Guide',
+    excerpt:
+      'How to buy a company logo stamp in Ireland — PDF, PNG or AI artwork, proof before engraving, self-inking vs wooden mounts from around €20–€45, with nationwide delivery from Ashbourne for Dublin, Cork and Galway invoices and letterheads.',
+    date: '2026-12-19',
+    readTime: '8 min read',
+    image: '/images/rubber-stamps/RubberStamp_10.jpg',
+    imageAlt:
+      'Company logo stamps Ireland — custom invoice and letterhead rubber stamp for Dublin offices',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'spray-wipe-cleaners-ireland-hard-surface-glass-buying-guide',
     title:
       'Spray & Wipe Cleaners Ireland: Hard Surface vs Glass & Stainless Steel Buying Guide',
