@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'hand-wash-washing-up-liquid-ireland-buying-guide',
+    title:
+      'Hand Wash & Washing-Up Liquid Ireland: Bulk Soap vs Disinfectant Gel Buying Guide',
+    excerpt:
+      'How to buy plain hand wash soap and washing-up liquid in Ireland — DYMAPINK 2×5L from €24.13 ex VAT, Kind Active 2×5L from €25.74, WEPA gel 6×700ml from €53.37, CLEAR VU 900ml dispenser from €31.09, with nationwide delivery from Ashbourne for Dublin, Cork and Galway kitchens.',
+    date: '2026-12-20',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/121533.webp',
+    imageAlt:
+      'DYMAPINK hand wash soap Ireland — 2×5L wholesale for Dublin café sinks',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'company-logo-stamps-ireland-invoice-artwork-buying-guide',
     title:
       'Company Logo Stamps Ireland: Invoice & Letterhead Artwork Buying Guide',
