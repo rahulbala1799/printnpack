@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'vinyl-banners-ireland-indoor-outdoor-mesh-buying-guide',
+    title:
+      'Vinyl Banners Ireland: Indoor 440gsm vs Outdoor 510gsm vs Mesh Buying Guide',
+    excerpt:
+      'How to buy vinyl banners in Ireland — indoor 440gsm vs outdoor 510gsm PVC, mesh wind options, double-sided blackout, sizes from 2×4 to 5×10 and custom to 5m, from €25 with no minimum and nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-21',
+    readTime: '8 min read',
+    image: '/ifa/product/banner/20221019_184306722822_e66498_Promo-banner.webp',
+    imageAlt:
+      'Vinyl banners Ireland — outdoor PVC banner for Dublin shop fronts and events',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'hand-wash-washing-up-liquid-ireland-buying-guide',
     title:
       'Hand Wash & Washing-Up Liquid Ireland: Bulk Soap vs Disinfectant Gel Buying Guide',
