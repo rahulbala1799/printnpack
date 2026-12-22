@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/centrefeed-rolls-ireland-blue-white-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/vinyl-banners-ireland-indoor-outdoor-mesh-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/hand-wash-washing-up-liquid-ireland-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/company-logo-stamps-ireland-invoice-artwork-buying-guide', priority: '0.88', changefreq: 'monthly' },
