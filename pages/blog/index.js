@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'centrefeed-rolls-ireland-blue-white-buying-guide',
+    title:
+      'Centrefeed Rolls Ireland: Blue vs White Metre & Sheet Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain Logic8 centrefeed rolls in Ireland — blue 120m and 150m from €16.39 ex VAT, white 150m from €20.21, 400-sheet packs from €12.40, plus the white LT1 dispenser from €26.77, with nationwide delivery from Ashbourne for Dublin, Cork and Galway kitchens.',
+    date: '2026-12-22',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/L8CFB150.webp',
+    imageAlt:
+      'Centrefeed rolls Ireland — Logic8 blue 150m wholesale for Dublin café kitchens',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'vinyl-banners-ireland-indoor-outdoor-mesh-buying-guide',
     title:
       'Vinyl Banners Ireland: Indoor 440gsm vs Outdoor 510gsm vs Mesh Buying Guide',
