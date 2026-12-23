@@ -6,6 +6,20 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'exhibition-stands-ireland-popup-zipper-inhaker-buying-guide',
+    title:
+      'Exhibition Stands Ireland: Pop-up vs Zipper vs Inhaker Buying Guide',
+    excerpt:
+      'How to choose exhibition stands in Ireland — pop-up walls from €511.65, zipper walls from €491.31, inhaker panels from €97.44, LED frames from €1,098.54 ex VAT, plus fabric stands and table covers, with nationwide delivery from Ashbourne for Dublin, Cork and Galway shows.',
+    date: '2026-12-23',
+    readTime: '8 min read',
+    image:
+      '/images/banners/fabric-banner-stands/fabric-banner-stand-ireland-exhibition-media-wall.jpg',
+    imageAlt:
+      'Exhibition stands Ireland — fabric media wall for Dublin trade shows',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'centrefeed-rolls-ireland-blue-white-buying-guide',
     title:
       'Centrefeed Rolls Ireland: Blue vs White Metre & Sheet Wholesale Buying Guide',
