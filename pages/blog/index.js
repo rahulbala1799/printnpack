@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'banquet-rolls-ireland-100m-vs-25m-tamask-buying-guide',
+    title:
+      'Banquet Rolls Ireland: 100m White vs 25m Tamask Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain white banquet rolls in Ireland — 100m single rolls from €34.03 ex VAT, 25m Tamask 9-packs from €85.85, plus 90×90cm Tamask table covers from €58.38 and 9×14″ placemats from €57.00, with nationwide delivery from Ashbourne for Dublin, Cork and Galway catering.',
+    date: '2026-12-24',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/10360.webp',
+    imageAlt:
+      'Banquet rolls Ireland — 100m white banquet roll wholesale for Dublin catering tables',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'exhibition-stands-ireland-popup-zipper-inhaker-buying-guide',
     title:
       'Exhibition Stands Ireland: Pop-up vs Zipper vs Inhaker Buying Guide',
