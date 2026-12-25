@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'correx-boards-ireland-thickness-sizes-outdoor-buying-guide',
+    title:
+      'Correx Boards Ireland: 2mm–8mm Thickness, Sizes & Outdoor vs Foamex Buying Guide',
+    excerpt:
+      'How to buy Correx / corriboard boards in Ireland — 2mm to 8mm thickness, A0–A2 and site sizes up to 2440×1220 mm, from €10 per board, outdoor vs Foamex, with nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-25',
+    readTime: '8 min read',
+    image: '/ifa/product/corriboard/4-x-8-corrugated-plastic-sheets.jpg',
+    imageAlt:
+      'Correx boards Ireland — outdoor corriboard sheets for Dublin election and site signs',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'banquet-rolls-ireland-100m-vs-25m-tamask-buying-guide',
     title:
       'Banquet Rolls Ireland: 100m White vs 25m Tamask Wholesale Buying Guide',
