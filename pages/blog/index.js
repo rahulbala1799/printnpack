@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'cocktail-stirrers-ireland-bamboo-wooden-black-buying-guide',
+    title:
+      'Cocktail Stirrers Ireland: Bamboo vs Wooden vs Black Wholesale Buying Guide',
+    excerpt:
+      'How to buy plain cocktail and coffee stirrers in Ireland — Greenspirit bamboo 140mm from €26.77 and 178mm from €35.93 ex VAT, wooden 150mm from €34.55, black 178mm from €27.64, with nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-26',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/140080.webp',
+    imageAlt:
+      'Cocktail stirrers Ireland — Greenspirit bamboo coffee stirrers wholesale for Dublin cafés',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'correx-boards-ireland-thickness-sizes-outdoor-buying-guide',
     title:
       'Correx Boards Ireland: 2mm–8mm Thickness, Sizes & Outdoor vs Foamex Buying Guide',

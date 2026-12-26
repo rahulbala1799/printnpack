@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/cocktail-stirrers-ireland-bamboo-wooden-black-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/correx-boards-ireland-thickness-sizes-outdoor-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/banquet-rolls-ireland-100m-vs-25m-tamask-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/exhibition-stands-ireland-popup-zipper-inhaker-buying-guide', priority: '0.88', changefreq: 'monthly' },
