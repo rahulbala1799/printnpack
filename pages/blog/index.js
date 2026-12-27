@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'roll-up-banners-ireland-economy-standard-premium-desktop-buying-guide',
+    title:
+      'Roll-Up Banners Ireland: Economy vs Standard vs Premium vs Desktop Buying Guide',
+    excerpt:
+      'How to choose roll-up / pull-up banners in Ireland — Economy 80×200 cm, Standard 85×200 cm, Premium 85/100 cm with 5-year warranty, Desktop A4/A3, from €80 with heavy cassette, printed in Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-27',
+    readTime: '8 min read',
+    image: '/ifa/product/rollup/1.png',
+    imageAlt:
+      'Roll-up banners Ireland — Economy Standard Premium Desktop pull-up stands for Dublin trade shows',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'cocktail-stirrers-ireland-bamboo-wooden-black-buying-guide',
     title:
       'Cocktail Stirrers Ireland: Bamboo vs Wooden vs Black Wholesale Buying Guide',
