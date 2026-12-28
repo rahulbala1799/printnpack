@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'bamboo-wooden-skewers-ireland-cocktail-sticks-buying-guide',
+    title:
+      'Bamboo & Wooden Skewers Ireland: Looped 90mm vs 180mm vs Cocktail Sticks Buying Guide',
+    excerpt:
+      'How to buy plain bamboo and wooden skewers in Ireland — looped bamboo 90mm from €46.12 ex VAT, 180mm wooden skewers from €87.05, birchwood cocktail sticks from €36.22, with nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-28',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/105463.webp',
+    imageAlt:
+      'Bamboo skewers Ireland — looped bamboo cocktail picks wholesale for Dublin catering',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'roll-up-banners-ireland-economy-standard-premium-desktop-buying-guide',
     title:
       'Roll-Up Banners Ireland: Economy vs Standard vs Premium vs Desktop Buying Guide',
