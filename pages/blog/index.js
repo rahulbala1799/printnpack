@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'vinyl-stickers-ireland-indoor-outdoor-kisscut-buying-guide',
+    title:
+      'Vinyl Stickers Ireland: Indoor vs Outdoor vs Specialty vs Kiss-Cut Buying Guide',
+    excerpt:
+      'How to buy custom vinyl stickers in Ireland — indoor 80-micron vs outdoor laminated, specialty finishes, kiss-cut sheets vs die-cut, from €2 with no minimum, printed in Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-29',
+    readTime: '8 min read',
+    image: '/ifa/product/vinylstk/Window_Sticker_2_01041803202404.png.webp',
+    imageAlt:
+      'Vinyl stickers Ireland — custom window stickers for Dublin shop fronts',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'bamboo-wooden-skewers-ireland-cocktail-sticks-buying-guide',
     title:
       'Bamboo & Wooden Skewers Ireland: Looped 90mm vs 180mm vs Cocktail Sticks Buying Guide',

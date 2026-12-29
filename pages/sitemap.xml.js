@@ -200,6 +200,7 @@ const staticPages = [
   { path: '/services/posters',  priority: '0.8', changefreq: 'monthly' },
   { path: '/services/vinyls',   priority: '0.8', changefreq: 'monthly' },
   { path: '/blog',              priority: '0.8', changefreq: 'weekly'  },
+  { path: '/blog/vinyl-stickers-ireland-indoor-outdoor-kisscut-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/bamboo-wooden-skewers-ireland-cocktail-sticks-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/roll-up-banners-ireland-economy-standard-premium-desktop-buying-guide', priority: '0.88', changefreq: 'monthly' },
   { path: '/blog/cocktail-stirrers-ireland-bamboo-wooden-black-buying-guide', priority: '0.88', changefreq: 'monthly' },
