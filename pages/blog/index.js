@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'paper-watercones-ireland-compostable-vs-cold-cups-buying-guide',
+    title:
+      'Paper Watercones Ireland: Compostable 4.5oz vs Cold Cups Buying Guide',
+    excerpt:
+      'How to buy plain compostable paper watercones in Ireland — 4.5oz (25×200) from €103.98 ex VAT, vs crepe food cones, Chill cold cups, PP plastic cups and flexi glasses, with nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2026-12-30',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/10443.webp',
+    imageAlt:
+      'Paper watercones Ireland — compostable 4.5oz drinking cones wholesale for Dublin gyms',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'vinyl-stickers-ireland-indoor-outdoor-kisscut-buying-guide',
     title:
       'Vinyl Stickers Ireland: Indoor vs Outdoor vs Specialty vs Kiss-Cut Buying Guide',
