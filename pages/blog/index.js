@@ -6,6 +6,18 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'a5-leaflets-ireland-folds-gsm-laminate-buying-guide',
+    title: 'A5 Leaflets Ireland: Folds vs GSM vs Laminate Buying Guide',
+    excerpt:
+      'How to buy A5 leaflets in Ireland — 148×210 mm no-fold vs half fold vs tri-fold/Z-fold, 90–350 gsm stocks, matt or gloss laminate, MOQ 100 from €0.08, printed for Dublin, Cork and Galway from Ashbourne.',
+    date: '2026-12-31',
+    readTime: '8 min read',
+    image: '/ifa/product/nofold/Reppixel_A4_flyer_printing02-1-800x533.jpg',
+    imageAlt:
+      'A5 leaflets Ireland — flat no-fold flyer print for Dublin cafés and door drops',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'paper-watercones-ireland-compostable-vs-cold-cups-buying-guide',
     title:
       'Paper Watercones Ireland: Compostable 4.5oz vs Cold Cups Buying Guide',
