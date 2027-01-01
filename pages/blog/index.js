@@ -6,6 +6,19 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'disposable-glassware-ireland-shot-flute-wine-flexi-buying-guide',
+    title:
+      'Disposable Glassware Ireland: Shot Glasses vs Champagne Flutes vs Wine vs Flexi Pints Buying Guide',
+    excerpt:
+      'How to buy plain disposable glassware in Ireland — EU shot glasses from €32.30 ex VAT, 10cl champagne flutes from €31.95, 200ml PS wine glasses from €123.76, flexi half-pint and pint glasses from €62.94, with nationwide delivery from Ashbourne for Dublin, Cork and Galway.',
+    date: '2027-01-01',
+    readTime: '8 min read',
+    image: '/images/plain-packaging/100349.webp',
+    imageAlt:
+      'Disposable glassware Ireland — EU shot glasses wholesale for Dublin bars and catering',
+    category: 'Wholesale Guide',
+  },
+  {
     slug: 'a5-leaflets-ireland-folds-gsm-laminate-buying-guide',
     title: 'A5 Leaflets Ireland: Folds vs GSM vs Laminate Buying Guide',
     excerpt:
