@@ -6,6 +6,18 @@ import { SITE_URL as siteUrl } from '../../lib/site';
 
 const posts = [
   {
+    slug: 'a4-a6-a3-leaflets-ireland-sizes-buying-guide',
+    title: 'A4 vs A6 vs A3 Leaflets Ireland: Sizes Buying Guide',
+    excerpt:
+      'How to choose leaflet sizes in Ireland — A6 105×148 mm from €0.05, A4 210×297 mm from €0.12, A3 297×420 mm from €0.20, MOQ 100, folds and 90–350 gsm, printed for Dublin, Cork and Galway from Ashbourne.',
+    date: '2027-01-02',
+    readTime: '8 min read',
+    image: '/ifa/product/nofold/Flyer-in-Hand-A4-800x533 A4 size guide.jpg',
+    imageAlt:
+      'A4 leaflets Ireland — full-size flyer print for Dublin menus and service brochures',
+    category: 'Buying Guide',
+  },
+  {
     slug: 'disposable-glassware-ireland-shot-flute-wine-flexi-buying-guide',
     title:
       'Disposable Glassware Ireland: Shot Glasses vs Champagne Flutes vs Wine vs Flexi Pints Buying Guide',
